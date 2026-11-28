@@ -96,7 +96,7 @@
 
        (malus-tab-1                     malus-mode-line)
        (malus-tab-2                     malus-mode-line-inactive)
-       (malus-tab-3                     "#aa4628")
+       (malus-tab-3                     "#5d9773")
 
        (malus-error                     "#d70000")
        (malus-warning                   "#f6d911")
