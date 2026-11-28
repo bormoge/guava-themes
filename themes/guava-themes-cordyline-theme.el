@@ -62,16 +62,16 @@
        (cordyline-alt-light-purple          "#aa82c8")
        (cordyline-purple                    "#7d5ab9")
        (cordyline-alt-purple                "#5a375a")
-       (cordyline-purple-red                "#a03c5a")
+       (cordyline-purple-red                "#aa4664")
 
        ;; Harmonic colors
        (cordyline-complementary-a-0         "#46C8A5")
        (cordyline-complementary-a-1         "#C84669")
 
-       (cordyline-tetradic-a-0              "#78A8CD")
-       (cordyline-tetradic-a-1              "#C778CD")
-       (cordyline-tetradic-a-2              "#7ECD78")
-       (cordyline-tetradic-a-3              "#CD9D78")
+       (cordyline-tetradic-a-0              "#8CB8D7")
+       (cordyline-tetradic-a-1              "#D18CD7")
+       (cordyline-tetradic-a-2              "#92D78C")
+       (cordyline-tetradic-a-3              "#D7AB8C")
 
        (cordyline-tetradic-b-0              "#A646B9")
        (cordyline-tetradic-b-1              "#59B946")
@@ -95,7 +95,7 @@
 
        (cordyline-tab-1                     cordyline-mode-line)
        (cordyline-tab-2                     cordyline-mode-line-inactive)
-       (cordyline-tab-3                     "#785a6e")
+       (cordyline-tab-3                     "#6e4b6e")
 
        (cordyline-error                     "#FF0000")
        (cordyline-warning                   "#f6d909")
