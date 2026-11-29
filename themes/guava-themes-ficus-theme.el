@@ -264,6 +264,7 @@
    `(smerge-base ((,ficus-class (:foreground ,ficus-white :background ,ficus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,ficus-class (:weight bold :foreground ,ficus-mode-line :inherit highlight))))
    `(completions-common-part ((,ficus-class (:foreground ,ficus-warning :weight bold))))
    `(completions-first-difference ((,ficus-class (:foreground ,ficus-error :weight bold))))
 

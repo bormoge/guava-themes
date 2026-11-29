@@ -265,6 +265,7 @@
    `(smerge-base ((,malus-class (:foreground ,malus-white :background ,malus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,malus-class (:weight bold :foreground ,malus-mode-line :inherit highlight))))
    `(completions-common-part ((,malus-class (:foreground ,malus-warning :weight bold))))
    `(completions-first-difference ((,malus-class (:foreground ,malus-error :weight bold))))
 

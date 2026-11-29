@@ -264,6 +264,7 @@
    `(smerge-base ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :inherit highlight))))
    `(completions-common-part ((,eucalyptus-class (:foreground ,eucalyptus-change :weight bold))))
    `(completions-first-difference ((,eucalyptus-class (:foreground ,eucalyptus-error :weight bold))))
 

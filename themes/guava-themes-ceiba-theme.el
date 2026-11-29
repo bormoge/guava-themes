@@ -267,6 +267,7 @@
    `(smerge-base ((,ceiba-class (:foreground ,ceiba-black :background ,ceiba-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :inherit highlight))))
    `(completions-common-part ((,ceiba-class (:foreground ,ceiba-change :weight bold))))
    `(completions-first-difference ((,ceiba-class (:foreground ,ceiba-error :weight bold))))
 

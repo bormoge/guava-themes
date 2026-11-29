@@ -264,6 +264,7 @@
    `(smerge-base ((,solanum-class (:foreground ,solanum-white :background ,solanum-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,solanum-class (:weight bold :foreground ,solanum-mode-line :inherit highlight))))
    `(completions-common-part ((,solanum-class (:foreground ,solanum-warning :weight bold))))
    `(completions-first-difference ((,solanum-class (:foreground ,solanum-error :weight bold))))
 

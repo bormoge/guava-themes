@@ -265,6 +265,7 @@
    `(smerge-base ((,acer-class (:foreground ,acer-black :background ,acer-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,acer-class (:weight bold :foreground ,acer-mode-line :inherit highlight))))
    `(completions-common-part ((,acer-class (:foreground ,acer-change :weight bold))))
    `(completions-first-difference ((,acer-class (:foreground ,acer-error :weight bold))))
 

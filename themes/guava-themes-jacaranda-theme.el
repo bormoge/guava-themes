@@ -264,6 +264,7 @@
    `(smerge-base ((,jacaranda-class (:foreground ,jacaranda-black :background ,jacaranda-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit highlight))))
    `(completions-common-part ((,jacaranda-class (:foreground ,jacaranda-change :weight bold))))
    `(completions-first-difference ((,jacaranda-class (:foreground ,jacaranda-error :weight bold))))
 

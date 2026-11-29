@@ -266,6 +266,7 @@
    `(smerge-base ((,rubus-class (:foreground ,rubus-white :background ,rubus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,rubus-class (:weight bold :foreground ,rubus-mode-line :inherit highlight))))
    `(completions-common-part ((,rubus-class (:foreground ,rubus-warning :weight bold))))
    `(completions-first-difference ((,rubus-class (:foreground ,rubus-error :weight bold))))
 

@@ -262,6 +262,7 @@
    `(smerge-base ((,psidium-class (:foreground ,psidium-black :background ,psidium-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit highlight))))
    `(completions-common-part ((,psidium-class (:foreground ,psidium-change :weight bold))))
    `(completions-first-difference ((,psidium-class (:foreground ,psidium-error :weight bold))))
 

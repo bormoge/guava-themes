@@ -264,6 +264,7 @@
    `(smerge-base ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,cordyline-class (:weight bold :foreground ,cordyline-mode-line :inherit highlight))))
    `(completions-common-part ((,cordyline-class (:foreground ,cordyline-warning :weight bold))))
    `(completions-first-difference ((,cordyline-class (:foreground ,cordyline-error :weight bold))))
 

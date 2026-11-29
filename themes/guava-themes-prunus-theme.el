@@ -269,6 +269,7 @@
    `(smerge-base ((,prunus-class (:foreground ,prunus-white :background ,prunus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,prunus-class (:weight bold :foreground ,prunus-mode-line :inherit highlight))))
    `(completions-common-part ((,prunus-class (:foreground ,prunus-warning :weight bold))))
    `(completions-first-difference ((,prunus-class (:foreground ,prunus-error :weight bold))))
 

@@ -265,6 +265,7 @@
    `(smerge-base ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line :inherit highlight))))
    `(completions-common-part ((,dracaena-class (:foreground ,dracaena-warning :weight bold))))
    `(completions-first-difference ((,dracaena-class (:foreground ,dracaena-error :weight bold))))
 

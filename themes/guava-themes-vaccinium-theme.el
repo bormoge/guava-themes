@@ -264,6 +264,7 @@
    `(smerge-base ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :inherit highlight))))
    `(completions-common-part ((,vaccinium-class (:foreground ,vaccinium-warning :weight bold))))
    `(completions-first-difference ((,vaccinium-class (:foreground ,vaccinium-error :weight bold))))
 

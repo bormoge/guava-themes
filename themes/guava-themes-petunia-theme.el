@@ -261,6 +261,7 @@
    `(smerge-base ((,petunia-class (:foreground ,petunia-white :background ,petunia-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit highlight))))
    `(completions-common-part ((,petunia-class (:foreground ,petunia-warning :weight bold))))
    `(completions-first-difference ((,petunia-class (:foreground ,petunia-error :weight bold))))
 

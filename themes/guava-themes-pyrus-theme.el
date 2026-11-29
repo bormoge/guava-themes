@@ -265,6 +265,7 @@
    `(smerge-base ((,pyrus-class (:foreground ,pyrus-black :background ,pyrus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :inherit highlight))))
    `(completions-common-part ((,pyrus-class (:foreground ,pyrus-change :weight bold))))
    `(completions-first-difference ((,pyrus-class (:foreground ,pyrus-error :weight bold))))
 

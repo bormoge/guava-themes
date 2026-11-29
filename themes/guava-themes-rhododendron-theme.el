@@ -267,6 +267,7 @@
    `(smerge-base ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit highlight))))
    `(completions-common-part ((,rhododendron-class (:foreground ,rhododendron-change :weight bold))))
    `(completions-first-difference ((,rhododendron-class (:foreground ,rhododendron-error :weight bold))))
 

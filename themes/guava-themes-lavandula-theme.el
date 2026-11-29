@@ -264,6 +264,7 @@
    `(smerge-base ((,lavandula-class (:foreground ,lavandula-black :background ,lavandula-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :inherit highlight))))
    `(completions-common-part ((,lavandula-class (:foreground ,lavandula-change :weight bold))))
    `(completions-first-difference ((,lavandula-class (:foreground ,lavandula-error :weight bold))))
 

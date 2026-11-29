@@ -270,6 +270,7 @@
    `(smerge-base ((,citrus-class (:foreground ,citrus-black :background ,citrus-smerge-base :extend t))))
 
    ;; completions
+   `(completions-highlight ((,citrus-class (:weight bold :foreground ,citrus-mode-line :inherit highlight))))
    `(completions-common-part ((,citrus-class (:foreground ,citrus-change :weight bold))))
    `(completions-first-difference ((,citrus-class (:foreground ,citrus-error :weight bold))))
 
