@@ -327,8 +327,8 @@
    `(package-status-dependency ((,rhododendron-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,rhododendron-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,rhododendron-class (:foreground ,rhododendron-mode-line :distant-foreground unspecified))))
@@ -390,6 +390,9 @@
    `(doom-modeline-buffer-minor-mode ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))

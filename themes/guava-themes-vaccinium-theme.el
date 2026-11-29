@@ -324,8 +324,8 @@
    `(package-status-dependency ((,vaccinium-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,vaccinium-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,vaccinium-class (:foreground ,vaccinium-mode-line :distant-foreground unspecified))))
@@ -387,6 +387,9 @@
    `(doom-modeline-buffer-minor-mode ((,vaccinium-class (:foreground ,vaccinium-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,vaccinium-class (:foreground ,vaccinium-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,vaccinium-class (:foreground ,vaccinium-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,vaccinium-class (:foreground ,vaccinium-fg-1 :background ,vaccinium-bg-1))))

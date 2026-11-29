@@ -324,8 +324,8 @@
    `(package-status-dependency ((,jacaranda-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,jacaranda-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,jacaranda-class (:foreground ,jacaranda-mode-line :distant-foreground unspecified))))
@@ -387,6 +387,9 @@
    `(doom-modeline-buffer-minor-mode ((,jacaranda-class (:foreground ,jacaranda-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,jacaranda-class (:foreground ,jacaranda-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,jacaranda-class (:foreground ,jacaranda-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,jacaranda-class (:foreground ,jacaranda-fg-1 :background ,jacaranda-bg-1))))

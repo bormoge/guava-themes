@@ -322,8 +322,8 @@
    `(package-status-dependency ((,psidium-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,psidium-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,psidium-class (:foreground ,psidium-mode-line :distant-foreground unspecified))))
@@ -385,6 +385,9 @@
    `(doom-modeline-buffer-minor-mode ((,psidium-class (:foreground ,psidium-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,psidium-class (:foreground ,psidium-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,psidium-class (:foreground ,psidium-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,psidium-class (:weight bold :foreground ,psidium-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,psidium-class (:foreground ,psidium-fg-1 :background ,psidium-bg-1))))

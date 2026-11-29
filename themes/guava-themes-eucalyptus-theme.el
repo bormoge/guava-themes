@@ -324,8 +324,8 @@
    `(package-status-dependency ((,eucalyptus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,eucalyptus-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :distant-foreground unspecified))))
@@ -387,6 +387,9 @@
    `(doom-modeline-buffer-minor-mode ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))

@@ -321,8 +321,8 @@
    `(package-status-dependency ((,petunia-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-selected-match ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit (highlight)))))
-   `(icomplete-first-match ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit (highlight)))))
+   `(icomplete-first-match ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit highlight))))
+   `(icomplete-selected-match ((,petunia-class (:extend t :inherit icomplete-first-match))))
 
    ;; bookmark
    `(bookmark-face ((,petunia-class (:foreground ,petunia-mode-line :distant-foreground unspecified))))
@@ -384,6 +384,9 @@
    `(doom-modeline-buffer-minor-mode ((,petunia-class (:foreground ,petunia-tetradic-a-1 :inherit (doom-modeline)))))
    `(doom-modeline-buffer-modified ((,petunia-class (:foreground ,petunia-tetradic-a-0 :inherit (doom-modeline warning bold)))))
    `(doom-modeline-overwrite ((,petunia-class (:foreground ,petunia-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+
+   ;; vertico
+   `(vertico-current ((,petunia-class (:weight bold :foreground ,petunia-mode-line :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,petunia-class (:foreground ,petunia-fg-1 :background ,petunia-bg-1))))
