@@ -59,7 +59,7 @@
        (petunia-cyan                      "#00d7d7")
        (petunia-dark-cyan                 "#007373")
 
-       (petunia-purple                    "#8c6ecd")
+       (petunia-purple                    "#8264c3")
 
        ;; Harmonic colors
        (petunia-complementary-a-0         "#46C8A5")
