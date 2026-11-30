@@ -93,6 +93,7 @@
        (rubus-mode-line                 rubus-raspberry)
        (rubus-mode-line-inactive        rubus-alt-raspberry)
        (rubus-mode-line-modified        rubus-tetradic-a-0)
+       (rubus-paren                     rubus-mode-line)
        (rubus-bell                      "#326EAA")
 
        (rubus-tab-1                     rubus-mode-line)
@@ -215,7 +216,7 @@
    `(tab-line-highlight ((,rubus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,rubus-class (:foreground ,rubus-white :background ,rubus-bell))))
+   `(show-paren-match ((,rubus-class (:foreground ,rubus-bg-1 :background ,rubus-paren))))
    `(show-paren-mismatch ((,rubus-class (:background ,rubus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

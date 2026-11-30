@@ -91,6 +91,7 @@
        (eucalyptus-mode-line                 eucalyptus-alt-deep-blue)
        (eucalyptus-mode-line-inactive        eucalyptus-gray-blue)
        (eucalyptus-mode-line-modified        eucalyptus-tetradic-a-0)
+       (eucalyptus-paren                     eucalyptus-mode-line)
        (eucalyptus-bell                      "#5a5f4b")
 
        (eucalyptus-tab-1                     eucalyptus-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,eucalyptus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-bell))))
+   `(show-paren-match ((,eucalyptus-class (:foreground ,eucalyptus-bg-1 :background ,eucalyptus-paren))))
    `(show-paren-mismatch ((,eucalyptus-class (:background ,eucalyptus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

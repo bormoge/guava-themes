@@ -92,6 +92,7 @@
        (acer-mode-line                 acer-orange)
        (acer-mode-line-inactive        acer-light-orange)
        (acer-mode-line-modified        acer-tetradic-a-0)
+       (acer-paren                     acer-mode-line)
        (acer-bell                      "#4478E7")
 
        (acer-tab-1                     acer-mode-line)
@@ -214,7 +215,7 @@
    `(tab-line-highlight ((,acer-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,acer-class (:foreground ,acer-black :background ,acer-bell))))
+   `(show-paren-match ((,acer-class (:foreground ,acer-bg-1 :background ,acer-paren))))
    `(show-paren-mismatch ((,acer-class (:background ,acer-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

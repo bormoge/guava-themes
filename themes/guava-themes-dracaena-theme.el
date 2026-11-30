@@ -92,6 +92,7 @@
        (dracaena-mode-line                 dracaena-red)
        (dracaena-mode-line-inactive        dracaena-gray)
        (dracaena-mode-line-modified        dracaena-tetradic-a-0)
+       (dracaena-paren                     dracaena-mode-line)
        (dracaena-bell                      "#3CB464")
 
        (dracaena-tab-1                     dracaena-mode-line)
@@ -214,7 +215,7 @@
    `(tab-line-highlight ((,dracaena-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-bell))))
+   `(show-paren-match ((,dracaena-class (:foreground ,dracaena-bg-1 :background ,dracaena-paren))))
    `(show-paren-mismatch ((,dracaena-class (:background ,dracaena-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

@@ -94,6 +94,7 @@
        (ceiba-mode-line                 ceiba-green)
        (ceiba-mode-line-inactive        ceiba-alt-brown)
        (ceiba-mode-line-modified        ceiba-tetradic-a-0)
+       (ceiba-paren                     ceiba-mode-line)
        (ceiba-bell                      "#786678")
 
        (ceiba-tab-1                     ceiba-mode-line)
@@ -216,7 +217,7 @@
    `(tab-line-highlight ((,ceiba-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,ceiba-class (:foreground ,ceiba-white :background ,ceiba-bell))))
+   `(show-paren-match ((,ceiba-class (:foreground ,ceiba-bg-1 :background ,ceiba-paren))))
    `(show-paren-mismatch ((,ceiba-class (:background ,ceiba-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

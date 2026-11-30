@@ -91,6 +91,7 @@
        (solanum-mode-line                 solanum-dark-purple)
        (solanum-mode-line-inactive        solanum-alt-dark-purple)
        (solanum-mode-line-modified        solanum-tetradic-a-0)
+       (solanum-paren                     solanum-mode-line)
        (solanum-bell                      "#4b7337")
 
        (solanum-tab-1                     solanum-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,solanum-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,solanum-class (:foreground ,solanum-white :background ,solanum-bell))))
+   `(show-paren-match ((,solanum-class (:foreground ,solanum-bg-1 :background ,solanum-paren))))
    `(show-paren-mismatch ((,solanum-class (:background ,solanum-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

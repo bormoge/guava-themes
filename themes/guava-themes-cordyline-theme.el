@@ -91,6 +91,7 @@
        (cordyline-mode-line                 cordyline-purple-red)
        (cordyline-mode-line-inactive        cordyline-alt-purple)
        (cordyline-mode-line-modified        cordyline-tetradic-a-0)
+       (cordyline-paren                     cordyline-mode-line)
        (cordyline-bell                      "#3C8CA0")
 
        (cordyline-tab-1                     cordyline-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,cordyline-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-bell))))
+   `(show-paren-match ((,cordyline-class (:foreground ,cordyline-bg-1 :background ,cordyline-paren))))
    `(show-paren-mismatch ((,cordyline-class (:background ,cordyline-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

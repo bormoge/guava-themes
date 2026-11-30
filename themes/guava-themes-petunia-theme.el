@@ -88,6 +88,7 @@
        (petunia-mode-line                 petunia-purple)
        (petunia-mode-line-inactive        petunia-green-forest)
        (petunia-mode-line-modified        petunia-tetradic-a-0)
+       (petunia-paren                     petunia-mode-line)
        (petunia-bell                      "#FFDB5A")
 
        (petunia-tab-1                     petunia-mode-line)
@@ -210,7 +211,7 @@
    `(tab-line-highlight ((,petunia-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,petunia-class (:foreground ,petunia-black :background ,petunia-bell))))
+   `(show-paren-match ((,petunia-class (:foreground ,petunia-bg-1 :background ,petunia-paren))))
    `(show-paren-mismatch ((,petunia-class (:background ,petunia-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

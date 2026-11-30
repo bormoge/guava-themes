@@ -92,6 +92,7 @@
        (pyrus-mode-line                 pyrus-alt-green)
        (pyrus-mode-line-inactive        pyrus-green)
        (pyrus-mode-line-modified        pyrus-tetradic-a-0)
+       (pyrus-paren                     pyrus-mode-line)
        (pyrus-bell                      "#532341")
 
        (pyrus-tab-1                     pyrus-mode-line)
@@ -214,7 +215,7 @@
    `(tab-line-highlight ((,pyrus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,pyrus-class (:foreground ,pyrus-white :background ,pyrus-bell))))
+   `(show-paren-match ((,pyrus-class (:foreground ,pyrus-bg-1 :background ,pyrus-paren))))
    `(show-paren-mismatch ((,pyrus-class (:background ,pyrus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

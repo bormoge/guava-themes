@@ -92,6 +92,7 @@
        (malus-mode-line                 malus-red-sweetango)
        (malus-mode-line-inactive        malus-oceanic-blue)
        (malus-mode-line-modified        malus-tetradic-a-0)
+       (malus-paren                     malus-mode-line)
        (malus-bell                      "#5A99CD")
 
        (malus-tab-1                     malus-mode-line)
@@ -214,7 +215,7 @@
    `(tab-line-highlight ((,malus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,malus-class (:foreground ,malus-white :background ,malus-bell))))
+   `(show-paren-match ((,malus-class (:foreground ,malus-bg-1 :background ,malus-paren))))
    `(show-paren-mismatch ((,malus-class (:background ,malus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

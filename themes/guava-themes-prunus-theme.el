@@ -96,6 +96,7 @@
        (prunus-mode-line                 prunus-brown)
        (prunus-mode-line-inactive        prunus-alt-brown)
        (prunus-mode-line-modified        prunus-tetradic-a-0)
+       (prunus-paren                     prunus-mode-line)
        (prunus-bell                      "#465a5a")
 
        (prunus-tab-1                     prunus-mode-line)
@@ -218,7 +219,7 @@
    `(tab-line-highlight ((,prunus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,prunus-class (:foreground ,prunus-white :background ,prunus-bell))))
+   `(show-paren-match ((,prunus-class (:foreground ,prunus-bg-1 :background ,prunus-paren))))
    `(show-paren-mismatch ((,prunus-class (:background ,prunus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

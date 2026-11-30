@@ -89,6 +89,7 @@
        (psidium-mode-line                 psidium-pink)
        (psidium-mode-line-inactive        psidium-guava-green)
        (psidium-mode-line-modified        psidium-tetradic-a-0)
+       (psidium-paren                     psidium-mode-line)
        (psidium-bell                      "#76BEF8")
 
        (psidium-tab-1                     psidium-mode-line)
@@ -211,7 +212,7 @@
    `(tab-line-highlight ((,psidium-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,psidium-class (:foreground ,psidium-black :background ,psidium-bell))))
+   `(show-paren-match ((,psidium-class (:foreground ,psidium-bg-1 :background ,psidium-paren))))
    `(show-paren-mismatch ((,psidium-class (:background ,psidium-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

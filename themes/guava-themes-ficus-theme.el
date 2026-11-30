@@ -91,6 +91,7 @@
        (ficus-mode-line                 ficus-light-red)
        (ficus-mode-line-inactive        ficus-brown)
        (ficus-mode-line-modified        ficus-tetradic-a-0)
+       (ficus-paren                     ficus-mode-line)
        (ficus-bell                      "#5082B0")
 
        (ficus-tab-1                     ficus-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,ficus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,ficus-class (:foreground ,ficus-white :background ,ficus-bell))))
+   `(show-paren-match ((,ficus-class (:foreground ,ficus-bg-1 :background ,ficus-paren))))
    `(show-paren-mismatch ((,ficus-class (:background ,ficus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

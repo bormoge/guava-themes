@@ -91,6 +91,7 @@
        (lavandula-mode-line                 lavandula-lavender)
        (lavandula-mode-line-inactive        lavandula-gray-black)
        (lavandula-mode-line-modified        lavandula-tetradic-a-0)
+       (lavandula-paren                     lavandula-mode-line)
        (lavandula-bell                      "#6EB861")
 
        (lavandula-tab-1                     lavandula-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,lavandula-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,lavandula-class (:foreground ,lavandula-black :background ,lavandula-bell))))
+   `(show-paren-match ((,lavandula-class (:foreground ,lavandula-bg-1 :background ,lavandula-paren))))
    `(show-paren-mismatch ((,lavandula-class (:background ,lavandula-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

@@ -91,6 +91,7 @@
        (vaccinium-mode-line                 vaccinium-blueberry)
        (vaccinium-mode-line-inactive        vaccinium-steel-blue)
        (vaccinium-mode-line-modified        vaccinium-tetradic-a-0)
+       (vaccinium-paren                     vaccinium-mode-line)
        (vaccinium-bell                      "#D76955")
 
        (vaccinium-tab-1                     vaccinium-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,vaccinium-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-bell))))
+   `(show-paren-match ((,vaccinium-class (:foreground ,vaccinium-bg-1 :background ,vaccinium-paren))))
    `(show-paren-mismatch ((,vaccinium-class (:background ,vaccinium-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

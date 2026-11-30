@@ -97,6 +97,7 @@
        (citrus-mode-line                 citrus-green-lime)
        (citrus-mode-line-inactive        citrus-light-green)
        (citrus-mode-line-modified        citrus-tetradic-a-0)
+       (citrus-paren                     citrus-mode-line)
        (citrus-bell                      "#933787")
 
        (citrus-tab-1                     citrus-orange-red)
@@ -219,7 +220,7 @@
    `(tab-line-highlight ((,citrus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,citrus-class (:foreground ,citrus-white :background ,citrus-bell))))
+   `(show-paren-match ((,citrus-class (:foreground ,citrus-bg-1 :background ,citrus-paren))))
    `(show-paren-mismatch ((,citrus-class (:background ,citrus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

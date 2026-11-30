@@ -94,6 +94,7 @@
        (rhododendron-mode-line                 rhododendron-red)
        (rhododendron-mode-line-inactive        rhododendron-bright-pink)
        (rhododendron-mode-line-modified        rhododendron-tetradic-a-0)
+       (rhododendron-paren                     rhododendron-mode-line)
        (rhododendron-bell                      "#03C013")
 
        (rhododendron-tab-1                     rhododendron-mode-line)
@@ -216,7 +217,7 @@
    `(tab-line-highlight ((,rhododendron-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-bell))))
+   `(show-paren-match ((,rhododendron-class (:foreground ,rhododendron-bg-1 :background ,rhododendron-paren))))
    `(show-paren-mismatch ((,rhododendron-class (:background ,rhododendron-error :inherit show-paren-match))))
 
    ;; trailing whitespaces

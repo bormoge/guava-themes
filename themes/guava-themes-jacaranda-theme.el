@@ -91,6 +91,7 @@
        (jacaranda-mode-line                 jacaranda-purple-blue)
        (jacaranda-mode-line-inactive        jacaranda-purple)
        (jacaranda-mode-line-modified        jacaranda-tetradic-a-0)
+       (jacaranda-paren                     jacaranda-mode-line)
        (jacaranda-bell                      "#7EB05D")
 
        (jacaranda-tab-1                     jacaranda-mode-line)
@@ -213,7 +214,7 @@
    `(tab-line-highlight ((,jacaranda-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,jacaranda-class (:foreground ,jacaranda-black :background ,jacaranda-bell))))
+   `(show-paren-match ((,jacaranda-class (:foreground ,jacaranda-bg-1 :background ,jacaranda-paren))))
    `(show-paren-mismatch ((,jacaranda-class (:background ,jacaranda-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
