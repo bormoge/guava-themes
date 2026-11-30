@@ -55,12 +55,10 @@
 
        (vaccinium-blueberry                 "#5582d7")
        (vaccinium-blue                      "#0f5fb4")
-       ;; (vaccinium-deep-blue                 "#1c5367")
        (vaccinium-steel-blue                "#6a7e98")
        (vaccinium-cyan                      "#00c3c3")
        (vaccinium-dark-cyan                 "#007373")
 
-       (vaccinium-light-purple              "#8282af")
        (vaccinium-purple                    "#6464af")
        (vaccinium-purple-pink               "#aa78cf")
 
@@ -359,7 +357,7 @@
    ;; third-party packages
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,vaccinium-class (:foreground ,vaccinium-light-purple))))
+   `(elfeed-search-tag-face ((,vaccinium-class (:foreground ,vaccinium-purple))))
    `(elfeed-search-date-face ((,vaccinium-class (:foreground ,vaccinium-steel-blue))))
    `(elfeed-search-feed-face ((,vaccinium-class (:foreground ,vaccinium-blueberry))))
    `(elfeed-search-title-face ((,vaccinium-class (:foreground ,vaccinium-orange))))
