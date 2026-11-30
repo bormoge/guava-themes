@@ -44,27 +44,25 @@
        (rhododendron-black                     "#000000")
        (rhododendron-white                     "#FFFFFF")
 
-       (rhododendron-forest-green              "#228b22")
-       (rhododendron-deep-green                "#3e7411")
+       (rhododendron-light-green               "#418769")
+       (rhododendron-green                     "#0f5f0f")
 
        (rhododendron-red                       "#c00353")
        (rhododendron-red-orange                "#cd605f")
-       (rhododendron-light-orange              "#ff967c")
-       (rhododendron-bright-orange             "#ff5b4c")
+       (rhododendron-orange                    "#cd645f")
        (rhododendron-cream                     "#fcbdb2")
 
-       (rhododendron-blue                      "#3c3cee")
-       (rhododendron-deep-blue                 "#3e3d8b")
+       (rhododendron-deep-blue                 "#55558b")
        (rhododendron-cyan                      "#009bcd")
        (rhododendron-dark-cyan                 "#00699b")
 
-       (rhododendron-bright-pink               "#fd3aae")
-       (rhododendron-deep-pink                 "#c00e88")
+       (rhododendron-bright-pink               "#e9589a")
+       (rhododendron-deep-pink                 "#ca1892")
 
        (rhododendron-light-purple              "#e0bde7")
        (rhododendron-purple                    "#826ec0")
        (rhododendron-purple-blue               "#5346cc")
-       (rhododendron-purple-red                "#a8206f")
+       (rhododendron-purple-red                "#940c5b")
        (rhododendron-dark-purple-red           "#7d2061")
 
        ;; Harmonic colors
@@ -99,7 +97,7 @@
 
        (rhododendron-tab-1                     rhododendron-mode-line)
        (rhododendron-tab-2                     rhododendron-mode-line-inactive)
-       (rhododendron-tab-3                     "#e78deb")
+       (rhododendron-tab-3                     "#fd6cae")
 
        (rhododendron-error                     "#FF0000")
        (rhododendron-warning                   "#F68511")
@@ -115,14 +113,14 @@
        (rhododendron-diff-context              "#dcdcdc")
        (rhododendron-smerge-base               "#C8C8F0")
 
-       (rhododendron-fl-comment                rhododendron-deep-green)
+       (rhododendron-fl-comment                rhododendron-green)
        (rhododendron-fl-string                 rhododendron-purple-red)
        (rhododendron-fl-keyword                rhododendron-deep-blue)
        (rhododendron-fl-builtin                rhododendron-red)
-       (rhododendron-fl-type                   rhododendron-forest-green)
+       (rhododendron-fl-type                   rhododendron-light-green)
        (rhododendron-fl-function-name          rhododendron-deep-pink)
-       (rhododendron-fl-variable-name          rhododendron-bright-orange)
-       (rhododendron-fl-constant               rhododendron-bright-pink)
+       (rhododendron-fl-variable-name          rhododendron-bright-pink)
+       (rhododendron-fl-constant               rhododendron-orange)
        (rhododendron-fl-warning                rhododendron-warning)
        (rhododendron-fl-punctuation            rhododendron-fg-2)
        (rhododendron-fl-negation-char          rhododendron-red-orange))
@@ -229,8 +227,8 @@
 
    ;; outline
    `(outline-1 ((,rhododendron-class (:foreground ,rhododendron-purple-red :weight medium))))
-   `(outline-2 ((,rhododendron-class (:foreground ,rhododendron-deep-green :weight medium))))
-   `(outline-3 ((,rhododendron-class (:foreground ,rhododendron-bright-orange :weight medium))))
+   `(outline-2 ((,rhododendron-class (:foreground ,rhododendron-green :weight medium))))
+   `(outline-3 ((,rhododendron-class (:foreground ,rhododendron-orange :weight medium))))
    `(outline-4 ((,rhododendron-class (:foreground ,rhododendron-purple-blue :weight medium))))
    `(outline-5 ((,rhododendron-class (:inherit outline-1))))
    `(outline-6 ((,rhododendron-class (:inherit outline-2))))
