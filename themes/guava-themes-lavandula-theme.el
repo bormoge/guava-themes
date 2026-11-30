@@ -395,7 +395,7 @@
 
    ;; corfu
    `(corfu-default ((,lavandula-class (:foreground ,lavandula-fg-1 :background ,lavandula-bg-1))))
-   `(corfu-current ((,lavandula-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,lavandula-class (:background ,lavandula-shadow))))
    `(corfu-border ((,lavandula-class (:background ,lavandula-shadow))))
 

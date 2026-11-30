@@ -395,7 +395,7 @@
 
    ;; corfu
    `(corfu-default ((,solanum-class (:foreground ,solanum-fg-1 :background ,solanum-bg-1))))
-   `(corfu-current ((,solanum-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,solanum-class (:weight bold :foreground ,solanum-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,solanum-class (:background ,solanum-shadow))))
    `(corfu-border ((,solanum-class (:background ,solanum-shadow))))
 

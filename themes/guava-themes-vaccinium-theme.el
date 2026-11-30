@@ -55,7 +55,7 @@
 
        (vaccinium-blueberry                 "#5582d7")
        (vaccinium-blue                      "#0f5fb4")
-       (vaccinium-deep-blue                 "#1c5367")
+       ;; (vaccinium-deep-blue                 "#1c5367")
        (vaccinium-steel-blue                "#6a7e98")
        (vaccinium-cyan                      "#00c3c3")
        (vaccinium-dark-cyan                 "#007373")
@@ -395,7 +395,7 @@
 
    ;; corfu
    `(corfu-default ((,vaccinium-class (:foreground ,vaccinium-fg-1 :background ,vaccinium-bg-1))))
-   `(corfu-current ((,vaccinium-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,vaccinium-class (:background ,vaccinium-shadow))))
    `(corfu-border ((,vaccinium-class (:background ,vaccinium-shadow))))
 

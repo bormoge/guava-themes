@@ -400,7 +400,7 @@
 
    ;; corfu
    `(corfu-default ((,prunus-class (:foreground ,prunus-fg-1 :background ,prunus-bg-1))))
-   `(corfu-current ((,prunus-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,prunus-class (:weight bold :foreground ,prunus-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,prunus-class (:background ,prunus-shadow))))
    `(corfu-border ((,prunus-class (:background ,prunus-shadow))))
 

@@ -395,7 +395,7 @@
 
    ;; corfu
    `(corfu-default ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))
-   `(corfu-current ((,eucalyptus-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,eucalyptus-class (:background ,eucalyptus-shadow))))
    `(corfu-border ((,eucalyptus-class (:background ,eucalyptus-shadow))))
 
@@ -432,6 +432,7 @@
    ;; nerd-icons
    ;; nerd-icons-completion
    `(nerd-icons-completion-dir-face ((,eucalyptus-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+
 
 (provide-theme 'guava-themes-eucalyptus)
 

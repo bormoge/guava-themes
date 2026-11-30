@@ -396,7 +396,7 @@
 
    ;; corfu
    `(corfu-default ((,malus-class (:foreground ,malus-fg-1 :background ,malus-bg-1))))
-   `(corfu-current ((,malus-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,malus-class (:weight bold :foreground ,malus-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,malus-class (:background ,malus-shadow))))
    `(corfu-border ((,malus-class (:background ,malus-shadow))))
 

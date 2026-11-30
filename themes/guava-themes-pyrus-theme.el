@@ -396,7 +396,7 @@
 
    ;; corfu
    `(corfu-default ((,pyrus-class (:foreground ,pyrus-fg-1 :background ,pyrus-bg-1))))
-   `(corfu-current ((,pyrus-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,pyrus-class (:background ,pyrus-shadow))))
    `(corfu-border ((,pyrus-class (:background ,pyrus-shadow))))
 

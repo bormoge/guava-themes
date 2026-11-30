@@ -401,7 +401,7 @@
 
    ;; corfu
    `(corfu-default ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
-   `(corfu-current ((,citrus-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,citrus-class (:weight bold :foreground ,citrus-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,citrus-class (:background ,citrus-shadow))))
    `(corfu-border ((,citrus-class (:background ,citrus-shadow))))
 

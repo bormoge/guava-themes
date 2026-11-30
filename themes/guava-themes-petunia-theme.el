@@ -392,7 +392,7 @@
 
    ;; corfu
    `(corfu-default ((,petunia-class (:foreground ,petunia-fg-1 :background ,petunia-bg-1))))
-   `(corfu-current ((,petunia-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,petunia-class (:weight bold :foreground ,petunia-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,petunia-class (:background ,petunia-shadow))))
    `(corfu-border ((,petunia-class (:background ,petunia-shadow))))
 

@@ -393,7 +393,7 @@
 
    ;; corfu
    `(corfu-default ((,psidium-class (:foreground ,psidium-fg-1 :background ,psidium-bg-1))))
-   `(corfu-current ((,psidium-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,psidium-class (:weight bold :foreground ,psidium-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,psidium-class (:background ,psidium-shadow))))
    `(corfu-border ((,psidium-class (:background ,psidium-shadow))))
 

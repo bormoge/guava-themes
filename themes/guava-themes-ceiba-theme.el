@@ -398,7 +398,7 @@
 
    ;; corfu
    `(corfu-default ((,ceiba-class (:foreground ,ceiba-fg-1 :background ,ceiba-bg-1))))
-   `(corfu-current ((,ceiba-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,ceiba-class (:background ,ceiba-shadow))))
    `(corfu-border ((,ceiba-class (:background ,ceiba-shadow))))
 

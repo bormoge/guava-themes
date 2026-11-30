@@ -396,7 +396,7 @@
 
    ;; corfu
    `(corfu-default ((,acer-class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
-   `(corfu-current ((,acer-class (:foreground unspecified :background unspecified :extend t :inherit highlight))))
+   `(corfu-current ((,acer-class (:weight bold :foreground ,acer-mode-line :background unspecified  :extend t :inherit highlight))))
    `(corfu-bar ((,acer-class (:background ,acer-shadow))))
    `(corfu-border ((,acer-class (:background ,acer-shadow))))
 
