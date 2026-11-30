@@ -68,10 +68,10 @@
        (eucalyptus-complementary-a-0         "#4680DE")
        (eucalyptus-complementary-a-1         "#DE4680")
 
-       (eucalyptus-tetradic-a-0              "#aa5956")
-       (eucalyptus-tetradic-a-1              "#7DAA56")
-       (eucalyptus-tetradic-a-2              "#8356AA")
-       (eucalyptus-tetradic-a-3              "#56A7AA")
+       (eucalyptus-tetradic-a-0              "#E68282")
+       (eucalyptus-tetradic-a-1              "#B4E682")
+       (eucalyptus-tetradic-a-2              "#B482E6")
+       (eucalyptus-tetradic-a-3              "#82E6E6")
 
        (eucalyptus-tetradic-b-0              "#7F3C8C")
        (eucalyptus-tetradic-b-1              "#498C3C")
@@ -96,7 +96,7 @@
 
        (eucalyptus-tab-1                     eucalyptus-mode-line)
        (eucalyptus-tab-2                     eucalyptus-mode-line-inactive)
-       (eucalyptus-tab-3                     "#9196a5")
+       (eucalyptus-tab-3                     "#878c9b")
 
        (eucalyptus-error                     "#e10000")
        (eucalyptus-warning                   "#f6c911")
