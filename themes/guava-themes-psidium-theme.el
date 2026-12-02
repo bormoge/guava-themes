@@ -46,7 +46,7 @@
 
        (psidium-green                     "#599b48")
        (psidium-light-green               "#28bb6b")
-       (psidium-guava-green               "#aecd34")
+       (psidium-guava-green               "#9ab920")
        (psidium-deep-green                "#097d2c")
 
        (psidium-red-orange                "#cd605f")
@@ -95,7 +95,7 @@
 
        (psidium-tab-1                     psidium-mode-line)
        (psidium-tab-2                     psidium-mode-line-inactive)
-       (psidium-tab-3                     "#28bb6b")
+       (psidium-tab-3                     "#aecd34")
 
        (psidium-error                     "#FF0000")
        (psidium-warning                   "#d6c800")
