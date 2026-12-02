@@ -82,7 +82,7 @@
        (lavandula-fg-1                      "#505050")
        (lavandula-fg-2                      "#a5a5a5")
        (lavandula-bg-1                      "#eee8d9")
-       (lavandula-highlight                 "#dad4c5")
+       (lavandula-hl-1                      "#dad4c5")
        (lavandula-shadow                    "#898989")
        (lavandula-tooltip                   "#ffffe0")
        (lavandula-region-1                  "#E4C5B1")
@@ -138,7 +138,7 @@
    `(success ((,lavandula-class (:foreground ,lavandula-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,lavandula-class (:background ,lavandula-highlight))))
+   `(highlight ((,lavandula-class (:background ,lavandula-hl-1))))
 
    ;; shadow
    `(shadow ((,lavandula-class (:foreground ,lavandula-shadow))))
@@ -417,7 +417,7 @@
    `(envrc-mode-line-running-face ((,lavandula-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,lavandula-class (:weight bold :background ,lavandula-highlight :extend t))))
+   `(devdocs-code-block ((,lavandula-class (:weight bold :background ,lavandula-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,lavandula-class (:foreground ,lavandula-white :background ,lavandula-tetradic-b-3 :inherit region))))

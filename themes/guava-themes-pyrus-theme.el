@@ -83,7 +83,7 @@
        (pyrus-fg-1                      "#6e0000")
        (pyrus-fg-2                      "#b43c3c")
        (pyrus-bg-1                      "#f9fefd")
-       (pyrus-highlight                 "#e5eae9")
+       (pyrus-hl-1                      "#e5eae9")
        (pyrus-shadow                    "#898989")
        (pyrus-tooltip                   "#ffffe0")
        (pyrus-region-1                  "#c8c887")
@@ -139,7 +139,7 @@
    `(success ((,pyrus-class (:foreground ,pyrus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,pyrus-class (:background ,pyrus-highlight))))
+   `(highlight ((,pyrus-class (:background ,pyrus-hl-1))))
 
    ;; shadow
    `(shadow ((,pyrus-class (:foreground ,pyrus-shadow))))
@@ -418,7 +418,7 @@
    `(envrc-mode-line-running-face ((,pyrus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,pyrus-class (:weight bold :background ,pyrus-highlight :extend t))))
+   `(devdocs-code-block ((,pyrus-class (:weight bold :background ,pyrus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,pyrus-class (:foreground ,pyrus-white :background ,pyrus-tetradic-b-3 :inherit region))))

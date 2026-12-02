@@ -85,7 +85,7 @@
        (ceiba-fg-1                      "#000000")
        (ceiba-fg-2                      "#3c3c3c")
        (ceiba-bg-1                      "#bab49e")
-       (ceiba-highlight                 "#a6a08a")
+       (ceiba-hl-1                      "#a6a08a")
        (ceiba-shadow                    "#7f7f7f")
        (ceiba-tooltip                   "#ffffe0")
        (ceiba-region-1                  "#a08c6e")
@@ -141,7 +141,7 @@
    `(success ((,ceiba-class (:foreground ,ceiba-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,ceiba-class (:background ,ceiba-highlight))))
+   `(highlight ((,ceiba-class (:background ,ceiba-hl-1))))
 
    ;; shadow
    `(shadow ((,ceiba-class (:foreground ,ceiba-shadow))))
@@ -420,7 +420,7 @@
    `(envrc-mode-line-running-face ((,ceiba-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,ceiba-class (:weight bold :background ,ceiba-highlight :extend t))))
+   `(devdocs-code-block ((,ceiba-class (:weight bold :background ,ceiba-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,ceiba-class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-3 :inherit region))))

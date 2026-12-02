@@ -88,7 +88,7 @@
        (citrus-fg-1                      "#000000")
        (citrus-fg-2                      "#3c3c3c")
        (citrus-bg-1                      "#edf2ed")
-       (citrus-highlight                 "#d9ded9")
+       (citrus-hl-1                      "#d9ded9")
        (citrus-shadow                    "#6b6b6b")
        (citrus-tooltip                   "#ffffe0")
        (citrus-region-1                  "#f5d49b")
@@ -144,7 +144,7 @@
    `(success ((,citrus-class (:foreground ,citrus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,citrus-class (:background ,citrus-highlight))))
+   `(highlight ((,citrus-class (:background ,citrus-hl-1))))
 
    ;; shadow
    `(shadow ((,citrus-class (:foreground ,citrus-shadow))))
@@ -423,7 +423,7 @@
    `(envrc-mode-line-running-face ((,citrus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,citrus-class (:weight bold :background ,citrus-highlight :extend t))))
+   `(devdocs-code-block ((,citrus-class (:weight bold :background ,citrus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-3 :inherit region))))

@@ -82,7 +82,7 @@
        (cordyline-fg-1                      "#FFFFFF")
        (cordyline-fg-2                      "#c3c3c3")
        (cordyline-bg-1                      "#2f212e")
-       (cordyline-highlight                 "#3e303d")
+       (cordyline-hl-1                      "#3e303d")
        (cordyline-shadow                    "#b3b3b3")
        (cordyline-tooltip                   "#ffffe0")
        (cordyline-region-1                  "#6e1551")
@@ -138,7 +138,7 @@
    `(success ((,cordyline-class (:foreground ,cordyline-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,cordyline-class (:background ,cordyline-highlight))))
+   `(highlight ((,cordyline-class (:background ,cordyline-hl-1))))
 
    ;; shadow
    `(shadow ((,cordyline-class (:foreground ,cordyline-shadow))))
@@ -417,7 +417,7 @@
    `(envrc-mode-line-running-face ((,cordyline-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,cordyline-class (:weight bold :background ,cordyline-highlight :extend t))))
+   `(devdocs-code-block ((,cordyline-class (:weight bold :background ,cordyline-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3 :inherit region))))

@@ -83,7 +83,7 @@
        (acer-fg-1                      "#000000")
        (acer-fg-2                      "#3c3c3c")
        (acer-bg-1                      "#f0bb78")
-       (acer-highlight                 "#ffca87")
+       (acer-hl-1                      "#ffca87")
        (acer-shadow                    "#717171")
        (acer-tooltip                   "#ffffe0")
        (acer-region-1                  "#c89964")
@@ -139,7 +139,7 @@
    `(success ((,acer-class (:foreground ,acer-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,acer-class (:background ,acer-highlight))))
+   `(highlight ((,acer-class (:background ,acer-hl-1))))
 
    ;; shadow
    `(shadow ((,acer-class (:foreground ,acer-shadow))))
@@ -418,7 +418,7 @@
    `(envrc-mode-line-running-face ((,acer-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,acer-class (:weight bold :background ,acer-highlight :extend t))))
+   `(devdocs-code-block ((,acer-class (:weight bold :background ,acer-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-3 :inherit region))))

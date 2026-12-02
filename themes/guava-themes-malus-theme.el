@@ -83,7 +83,7 @@
        (malus-fg-1                      "#fafbb7")
        (malus-fg-2                      "#bebf7b")
        (malus-bg-1                      "#1e0910")
-       (malus-highlight                 "#321d24")
+       (malus-hl-1                      "#321d24")
        (malus-shadow                    "#b3b3b3")
        (malus-tooltip                   "#ffffe0")
        (malus-region-1                  "#788250")
@@ -139,7 +139,7 @@
    `(success ((,malus-class (:foreground ,malus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,malus-class (:background ,malus-highlight))))
+   `(highlight ((,malus-class (:background ,malus-hl-1))))
 
    ;; shadow
    `(shadow ((,malus-class (:foreground ,malus-shadow))))
@@ -418,7 +418,7 @@
    `(envrc-mode-line-running-face ((,malus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,malus-class (:weight bold :background ,malus-highlight :extend t))))
+   `(devdocs-code-block ((,malus-class (:weight bold :background ,malus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,malus-class (:foreground ,malus-white :background ,malus-tetradic-b-3 :inherit region))))

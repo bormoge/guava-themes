@@ -82,7 +82,7 @@
        (ficus-fg-1                      "#d7d7d7")
        (ficus-fg-2                      "#878787")
        (ficus-bg-1                      "#232020")
-       (ficus-highlight                 "#322f2f")
+       (ficus-hl-1                      "#322f2f")
        (ficus-shadow                    "#7b7b7b")
        (ficus-tooltip                   "#ffffe0")
        (ficus-region-1                  "#464b50")
@@ -138,7 +138,7 @@
    `(success ((,ficus-class (:foreground ,ficus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,ficus-class (:background ,ficus-highlight))))
+   `(highlight ((,ficus-class (:background ,ficus-hl-1))))
 
    ;; shadow
    `(shadow ((,ficus-class (:foreground ,ficus-shadow))))
@@ -417,7 +417,7 @@
    `(envrc-mode-line-running-face ((,ficus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,ficus-class (:weight bold :background ,ficus-highlight :extend t))))
+   `(devdocs-code-block ((,ficus-class (:weight bold :background ,ficus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-3 :inherit region))))

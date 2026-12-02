@@ -82,7 +82,7 @@
        (eucalyptus-fg-1                      "#2d3241")
        (eucalyptus-fg-2                      "#696e7d")
        (eucalyptus-bg-1                      "#a5aa96")
-       (eucalyptus-highlight                 "#9ba08c")
+       (eucalyptus-hl-1                      "#9ba08c")
        (eucalyptus-shadow                    "#717171")
        (eucalyptus-tooltip                   "#ffffe0")
        (eucalyptus-region-1                  "#b9beaa")
@@ -138,7 +138,7 @@
    `(success ((,eucalyptus-class (:foreground ,eucalyptus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,eucalyptus-class (:background ,eucalyptus-highlight))))
+   `(highlight ((,eucalyptus-class (:background ,eucalyptus-hl-1))))
 
    ;; shadow
    `(shadow ((,eucalyptus-class (:foreground ,eucalyptus-shadow))))
@@ -417,7 +417,7 @@
    `(envrc-mode-line-running-face ((,eucalyptus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,eucalyptus-class (:weight bold :background ,eucalyptus-highlight :extend t))))
+   `(devdocs-code-block ((,eucalyptus-class (:weight bold :background ,eucalyptus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3 :inherit region))))

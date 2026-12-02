@@ -80,7 +80,7 @@
        (vaccinium-fg-1                      "#FFFFFF")
        (vaccinium-fg-2                      "#c3c3c3")
        (vaccinium-bg-1                      "#1c1c26")
-       (vaccinium-highlight                 "#30303a")
+       (vaccinium-hl-1                      "#30303a")
        (vaccinium-shadow                    "#b3b3b3")
        (vaccinium-tooltip                   "#ffffe0")
        (vaccinium-region-1                  "#1c5367")
@@ -136,7 +136,7 @@
    `(success ((,vaccinium-class (:foreground ,vaccinium-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,vaccinium-class (:background ,vaccinium-highlight))))
+   `(highlight ((,vaccinium-class (:background ,vaccinium-hl-1))))
 
    ;; shadow
    `(shadow ((,vaccinium-class (:foreground ,vaccinium-shadow))))
@@ -415,7 +415,7 @@
    `(envrc-mode-line-running-face ((,vaccinium-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,vaccinium-class (:weight bold :background ,vaccinium-highlight :extend t))))
+   `(devdocs-code-block ((,vaccinium-class (:weight bold :background ,vaccinium-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-tetradic-b-3 :inherit region))))

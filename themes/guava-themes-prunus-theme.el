@@ -87,7 +87,7 @@
        (prunus-fg-1                      "#ebafc8")
        (prunus-fg-2                      "#af738c")
        (prunus-bg-1                      "#190f05")
-       (prunus-highlight                 "#2d2319")
+       (prunus-hl-1                      "#2d2319")
        (prunus-shadow                    "#b3b3b3")
        (prunus-tooltip                   "#ffffe0")
        (prunus-region-1                  "#3c3228")
@@ -143,7 +143,7 @@
    `(success ((,prunus-class (:foreground ,prunus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,prunus-class (:background ,prunus-highlight))))
+   `(highlight ((,prunus-class (:background ,prunus-hl-1))))
 
    ;; shadow
    `(shadow ((,prunus-class (:foreground ,prunus-shadow))))
@@ -422,7 +422,7 @@
    `(envrc-mode-line-running-face ((,prunus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,prunus-class (:weight bold :background ,prunus-highlight :extend t))))
+   `(devdocs-code-block ((,prunus-class (:weight bold :background ,prunus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,prunus-class (:foreground ,prunus-white :background ,prunus-tetradic-b-3 :inherit region))))

@@ -79,7 +79,7 @@
        (petunia-fg-1                      "#FFFFFF")
        (petunia-fg-2                      "#c3c3c3")
        (petunia-bg-1                      "#000000")
-       (petunia-highlight                 "#1e1e1e")
+       (petunia-hl-1                      "#1e1e1e")
        (petunia-shadow                    "#b3b3b3")
        (petunia-tooltip                   "#ffffe0")
        (petunia-region-1                  "#3246cd")
@@ -135,7 +135,7 @@
    `(success ((,petunia-class (:foreground ,petunia-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,petunia-class (:background ,petunia-highlight))))
+   `(highlight ((,petunia-class (:background ,petunia-hl-1))))
 
    ;; shadow
    `(shadow ((,petunia-class (:foreground ,petunia-shadow))))
@@ -414,7 +414,7 @@
    `(envrc-mode-line-running-face ((,petunia-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,petunia-class (:weight bold :background ,petunia-highlight :extend t))))
+   `(devdocs-code-block ((,petunia-class (:weight bold :background ,petunia-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,petunia-class (:foreground ,petunia-white :background ,petunia-tetradic-b-3 :inherit region))))

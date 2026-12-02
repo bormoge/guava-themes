@@ -84,7 +84,7 @@
        (rubus-fg-1                      "#FFFFFF")
        (rubus-fg-2                      "#c3c3c3")
        (rubus-bg-1                      "#0e1216")
-       (rubus-highlight                 "#22262a")
+       (rubus-hl-1                      "#22262a")
        (rubus-shadow                    "#b3b3b3")
        (rubus-tooltip                   "#ffffe0")
        (rubus-region-1                  "#663a43")
@@ -140,7 +140,7 @@
    `(success ((,rubus-class (:foreground ,rubus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,rubus-class (:background ,rubus-highlight))))
+   `(highlight ((,rubus-class (:background ,rubus-hl-1))))
 
    ;; shadow
    `(shadow ((,rubus-class (:foreground ,rubus-shadow))))
@@ -419,7 +419,7 @@
    `(envrc-mode-line-running-face ((,rubus-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,rubus-class (:weight bold :background ,rubus-highlight :extend t))))
+   `(devdocs-code-block ((,rubus-class (:weight bold :background ,rubus-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-3 :inherit region))))

@@ -83,7 +83,7 @@
        (dracaena-fg-1                      "#becee6")
        (dracaena-fg-2                      "#8292aa")
        (dracaena-bg-1                      "#343a37")
-       (dracaena-highlight                 "#252b28")
+       (dracaena-hl-1                      "#252b28")
        (dracaena-shadow                    "#b3b3b3")
        (dracaena-tooltip                   "#ffffe0")
        (dracaena-region-1                  "#883634")
@@ -139,7 +139,7 @@
    `(success ((,dracaena-class (:foreground ,dracaena-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,dracaena-class (:background ,dracaena-highlight))))
+   `(highlight ((,dracaena-class (:background ,dracaena-hl-1))))
 
    ;; shadow
    `(shadow ((,dracaena-class (:foreground ,dracaena-shadow))))
@@ -418,7 +418,7 @@
    `(envrc-mode-line-running-face ((,dracaena-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,dracaena-class (:weight bold :background ,dracaena-highlight :extend t))))
+   `(devdocs-code-block ((,dracaena-class (:weight bold :background ,dracaena-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3 :inherit region))))

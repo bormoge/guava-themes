@@ -83,7 +83,7 @@
        (rhododendron-fg-1                      "#000000")
        (rhododendron-fg-2                      "#3c3c3c")
        (rhododendron-bg-1                      "#e8c7e3")
-       (rhododendron-highlight                 "#d4b3cf")
+       (rhododendron-hl-1                      "#d4b3cf")
        (rhododendron-shadow                    "#898989")
        (rhododendron-tooltip                   "#ffffe0")
        (rhododendron-region-1                  "#e78deb")
@@ -139,7 +139,7 @@
    `(success ((,rhododendron-class (:foreground ,rhododendron-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,rhododendron-class (:background ,rhododendron-highlight))))
+   `(highlight ((,rhododendron-class (:background ,rhododendron-hl-1))))
 
    ;; shadow
    `(shadow ((,rhododendron-class (:foreground ,rhododendron-shadow))))
@@ -418,7 +418,7 @@
    `(envrc-mode-line-running-face ((,rhododendron-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,rhododendron-class (:weight bold :background ,rhododendron-highlight :extend t))))
+   `(devdocs-code-block ((,rhododendron-class (:weight bold :background ,rhododendron-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3 :inherit region))))

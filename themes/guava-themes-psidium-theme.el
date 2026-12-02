@@ -80,7 +80,7 @@
        (psidium-fg-1                      "#000000")
        (psidium-fg-2                      "#3c3c3c")
        (psidium-bg-1                      "#F1EECE")
-       (psidium-highlight                 "#dddaba")
+       (psidium-hl-1                      "#dddaba")
        (psidium-shadow                    "#7f7f7f")
        (psidium-tooltip                   "#ffffe0")
        (psidium-region-1                  "#ffbe9b")
@@ -136,7 +136,7 @@
    `(success ((,psidium-class (:foreground ,psidium-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,psidium-class (:background ,psidium-highlight))))
+   `(highlight ((,psidium-class (:background ,psidium-hl-1))))
 
    ;; shadow
    `(shadow ((,psidium-class (:foreground ,psidium-shadow))))
@@ -415,7 +415,7 @@
    `(envrc-mode-line-running-face ((,psidium-class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,psidium-class (:weight bold :background ,psidium-highlight :extend t))))
+   `(devdocs-code-block ((,psidium-class (:weight bold :background ,psidium-hl-1 :extend t))))
 
    ;; pdf-tools
    `(pdf-view-region ((,psidium-class (:foreground ,psidium-white :background ,psidium-tetradic-b-3 :inherit region))))
