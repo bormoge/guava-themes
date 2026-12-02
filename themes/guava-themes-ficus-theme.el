@@ -424,7 +424,7 @@
    `(pdf-view-region ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,ficus-class (:foreground ,ficus-white :background ,ficus-fl-builtin :inherit region))))
+   `(idle-highlight ((,ficus-class (:foreground ,ficus-white :background ,ficus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,ficus-class (:weight bold))))

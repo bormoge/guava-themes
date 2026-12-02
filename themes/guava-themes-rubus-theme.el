@@ -426,7 +426,7 @@
    `(pdf-view-region ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,rubus-class (:foreground ,rubus-white :background ,rubus-fl-builtin :inherit region))))
+   `(idle-highlight ((,rubus-class (:foreground ,rubus-white :background ,rubus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,rubus-class (:weight bold))))

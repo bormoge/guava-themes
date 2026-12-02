@@ -425,7 +425,7 @@
    `(pdf-view-region ((,pyrus-class (:foreground ,pyrus-white :background ,pyrus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,pyrus-class (:foreground ,pyrus-white :background ,pyrus-fl-builtin :inherit region))))
+   `(idle-highlight ((,pyrus-class (:foreground ,pyrus-fg-1 :background ,pyrus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,pyrus-class (:weight bold))))

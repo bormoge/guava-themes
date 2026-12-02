@@ -92,7 +92,7 @@
        (prunus-fg-2                      "#af738c")
        (prunus-bg-1                      "#190f05")
        (prunus-hl-1                      "#2d2319")
-       (prunus-hl-2                      (guava-themes-color-interpolation prunus-bg-1 prunus-mode-line 0.25))
+       (prunus-hl-2                      (guava-themes-color-interpolation prunus-bg-1 prunus-mode-line 0.35))
        (prunus-shadow                    "#b3b3b3")
        (prunus-tooltip                   "#ffffe0")
        (prunus-region-1                  "#3c3228")
@@ -429,7 +429,7 @@
    `(pdf-view-region ((,prunus-class (:foreground ,prunus-white :background ,prunus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,prunus-class (:foreground ,prunus-white :background ,prunus-fl-builtin :inherit region))))
+   `(idle-highlight ((,prunus-class (:foreground ,prunus-white :background ,prunus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,prunus-class (:weight bold))))

@@ -422,7 +422,7 @@
    `(pdf-view-region ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-fl-builtin :inherit region))))
+   `(idle-highlight ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,vaccinium-class (:weight bold))))

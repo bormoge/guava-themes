@@ -425,7 +425,7 @@
    `(pdf-view-region ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,acer-class (:foreground ,acer-white :background ,acer-fl-builtin :inherit region))))
+   `(idle-highlight ((,acer-class (:foreground ,acer-fg-1 :background ,acer-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,acer-class (:weight bold))))

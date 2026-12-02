@@ -424,7 +424,7 @@
    `(pdf-view-region ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-fl-builtin :inherit region))))
+   `(idle-highlight ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,eucalyptus-class (:weight bold))))

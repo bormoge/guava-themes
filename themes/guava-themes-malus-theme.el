@@ -425,7 +425,7 @@
    `(pdf-view-region ((,malus-class (:foreground ,malus-white :background ,malus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,malus-class (:foreground ,malus-white :background ,malus-fl-builtin :inherit region))))
+   `(idle-highlight ((,malus-class (:foreground ,malus-white :background ,malus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,malus-class (:weight bold))))

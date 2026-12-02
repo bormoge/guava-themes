@@ -425,7 +425,7 @@
    `(pdf-view-region ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-fl-builtin :inherit region))))
+   `(idle-highlight ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,rhododendron-class (:weight bold))))

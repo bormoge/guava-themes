@@ -424,7 +424,7 @@
    `(pdf-view-region ((,lavandula-class (:foreground ,lavandula-white :background ,lavandula-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,lavandula-class (:foreground ,lavandula-white :background ,lavandula-fl-builtin :inherit region))))
+   `(idle-highlight ((,lavandula-class (:foreground ,lavandula-fg-1 :background ,lavandula-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,lavandula-class (:weight bold))))

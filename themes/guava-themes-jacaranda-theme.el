@@ -424,7 +424,7 @@
    `(pdf-view-region ((,jacaranda-class (:foreground ,jacaranda-white :background ,jacaranda-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,jacaranda-class (:foreground ,jacaranda-white :background ,jacaranda-fl-builtin :inherit region))))
+   `(idle-highlight ((,jacaranda-class (:foreground ,jacaranda-fg-1 :background ,jacaranda-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,jacaranda-class (:weight bold))))

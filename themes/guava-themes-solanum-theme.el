@@ -424,7 +424,7 @@
    `(pdf-view-region ((,solanum-class (:foreground ,solanum-white :background ,solanum-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,solanum-class (:foreground ,solanum-white :background ,solanum-fl-builtin :inherit region))))
+   `(idle-highlight ((,solanum-class (:foreground ,solanum-white :background ,solanum-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,solanum-class (:weight bold))))

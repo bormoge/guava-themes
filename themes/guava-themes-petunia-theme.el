@@ -84,7 +84,7 @@
        (petunia-fg-2                      "#c3c3c3")
        (petunia-bg-1                      "#000000")
        (petunia-hl-1                      "#1e1e1e")
-       (petunia-hl-2                      (guava-themes-color-interpolation petunia-bg-1 petunia-mode-line 0.25))
+       (petunia-hl-2                      (guava-themes-color-interpolation petunia-bg-1 petunia-mode-line 0.35))
        (petunia-shadow                    "#b3b3b3")
        (petunia-tooltip                   "#ffffe0")
        (petunia-region-1                  "#3246cd")
@@ -421,7 +421,7 @@
    `(pdf-view-region ((,petunia-class (:foreground ,petunia-white :background ,petunia-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,petunia-class (:foreground ,petunia-white :background ,petunia-fl-builtin :inherit region))))
+   `(idle-highlight ((,petunia-class (:foreground ,petunia-white :background ,petunia-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,petunia-class (:weight bold))))

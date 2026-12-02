@@ -422,7 +422,7 @@
    `(pdf-view-region ((,psidium-class (:foreground ,psidium-white :background ,psidium-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,psidium-class (:foreground ,psidium-white :background ,psidium-fl-builtin :inherit region))))
+   `(idle-highlight ((,psidium-class (:foreground ,psidium-fg-1 :background ,psidium-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,psidium-class (:weight bold))))

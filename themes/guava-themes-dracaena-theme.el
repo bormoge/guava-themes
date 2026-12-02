@@ -425,7 +425,7 @@
    `(pdf-view-region ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-fl-builtin :inherit region))))
+   `(idle-highlight ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,dracaena-class (:weight bold))))

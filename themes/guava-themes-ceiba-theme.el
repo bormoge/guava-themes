@@ -427,7 +427,7 @@
    `(pdf-view-region ((,ceiba-class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,ceiba-class (:foreground ,ceiba-white :background ,ceiba-fl-builtin :inherit region))))
+   `(idle-highlight ((,ceiba-class (:foreground ,ceiba-fg-1 :background ,ceiba-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,ceiba-class (:weight bold))))

@@ -87,7 +87,7 @@
        (cordyline-fg-2                      "#c3c3c3")
        (cordyline-bg-1                      "#2f212e")
        (cordyline-hl-1                      "#3e303d")
-       (cordyline-hl-2                      (guava-themes-color-interpolation cordyline-bg-1 cordyline-mode-line 0.25))
+       (cordyline-hl-2                      (guava-themes-color-interpolation cordyline-bg-1 cordyline-mode-line 0.3))
        (cordyline-shadow                    "#b3b3b3")
        (cordyline-tooltip                   "#ffffe0")
        (cordyline-region-1                  "#6e1551")
@@ -424,7 +424,7 @@
    `(pdf-view-region ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-fl-builtin :inherit region))))
+   `(idle-highlight ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,cordyline-class (:weight bold))))

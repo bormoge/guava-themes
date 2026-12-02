@@ -430,7 +430,7 @@
    `(pdf-view-region ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,citrus-class (:foreground ,citrus-white :background ,citrus-fl-builtin :inherit region))))
+   `(idle-highlight ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,citrus-class (:weight bold))))
