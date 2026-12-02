@@ -30,6 +30,7 @@
 ;;; Code:
 
 (require 'face-remap)
+(require 'cl-lib)
 
 (unless (>= emacs-major-version 24.3)
   (error "A version of Emacs equal or superior to 24.3 is required"))
@@ -131,6 +132,28 @@ will blink when this function is called."
                         (mapc #'face-remap-remove-relative cookies)
                         (force-mode-line-update)))))
   (run-hooks 'guava-themes-after-change-visible-bell-hook))
+
+
+
+(defun guava-themes-color-interpolation (original-color target-color amount)
+  "Interpolate between ORIGINAL-COLOR and TARGET-COLOR by AMOUNT.
+
+ORIGINAL-COLOR and TARGET-COLOR are strings representing hexadecimal numbers.
+AMOUNT ranges from 0.0 to 1.0."
+  (let* ((rgb1 (color-name-to-rgb original-color))
+         (rgb2 (color-name-to-rgb target-color))
+         (interpolated
+          (cl-mapcar
+           (lambda (a b)
+             (+ a (* amount (- b a))))
+           rgb1 rgb2)))
+    (apply
+     #'format
+     "#%02x%02x%02x"
+     (mapcar
+      (lambda (component)
+        (round (* component 255)))
+      interpolated))))
 
 
 
