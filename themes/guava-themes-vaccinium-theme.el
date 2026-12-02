@@ -45,7 +45,7 @@
        (vaccinium-white                     "#FFFFFF")
 
        (vaccinium-red                       "#b92e33")
-       (vaccinium-pink                      "#df7ce7")
+       (vaccinium-pink                      "#cb7cd3")
        (vaccinium-orange                    "#ffa07a")
 
        (vaccinium-yellow                    "#fde8b9")
