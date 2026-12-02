@@ -7,7 +7,7 @@
 ;; Version: 0.19.0
 ;; Keywords: themes, faces, color
 ;; URL: http://github.com/bormoge/guava-themes
-;; Package-Requires: ((emacs "24.1"))
+;; Package-Requires: ((emacs "24.3"))
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;; This program is free software; you can redistribute it and/or modify
@@ -31,8 +31,8 @@
 
 (require 'face-remap)
 
-(unless (>= emacs-major-version 24)
-  (error "A version of Emacs equal or superior to 24 is required"))
+(unless (>= emacs-major-version 24.3)
+  (error "A version of Emacs equal or superior to 24.3 is required"))
 
 (defgroup guava-themes nil
   "Options for guava-themes.
