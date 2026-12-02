@@ -81,18 +81,19 @@
        (rubus-tetradic-b-3              "#46A7CD")
 
        ;; Symbolic colors
+       (rubus-mode-line                 rubus-raspberry)
+       (rubus-mode-line-inactive        rubus-alt-raspberry)
+       (rubus-mode-line-modified        rubus-tetradic-a-0)
+
        (rubus-fg-1                      "#FFFFFF")
        (rubus-fg-2                      "#c3c3c3")
        (rubus-bg-1                      "#0e1216")
        (rubus-hl-1                      "#22262a")
+       (rubus-hl-2                      (guava-themes-color-interpolation rubus-bg-1 rubus-mode-line 0.25))
        (rubus-shadow                    "#b3b3b3")
        (rubus-tooltip                   "#ffffe0")
        (rubus-region-1                  "#663a43")
        (rubus-region-2                  "#6e504b")
-
-       (rubus-mode-line                 rubus-raspberry)
-       (rubus-mode-line-inactive        rubus-alt-raspberry)
-       (rubus-mode-line-modified        rubus-tetradic-a-0)
        (rubus-paren                     rubus-mode-line)
        (rubus-bell                      "#326EAA")
 
@@ -267,7 +268,7 @@
    `(smerge-base ((,rubus-class (:foreground ,rubus-white :background ,rubus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,rubus-class (:weight bold :foreground ,rubus-mode-line :inherit highlight))))
+   `(completions-highlight ((,rubus-class (:weight medium :background ,rubus-hl-2 :inherit highlight))))
    `(completions-common-part ((,rubus-class (:foreground ,rubus-warning :weight bold))))
    `(completions-first-difference ((,rubus-class (:foreground ,rubus-error :weight bold))))
 
@@ -328,8 +329,8 @@
    `(package-status-dependency ((,rubus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,rubus-class (:weight bold :foreground ,rubus-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,rubus-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,rubus-class (:foreground ,rubus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,rubus-class (:foreground ,rubus-mode-line :distant-foreground unspecified))))
@@ -393,11 +394,11 @@
    `(doom-modeline-overwrite ((,rubus-class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,rubus-class (:weight bold :foreground ,rubus-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-bg-1))))
-   `(corfu-current ((,rubus-class (:weight bold :foreground ,rubus-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,rubus-class (:background ,rubus-shadow))))
    `(corfu-border ((,rubus-class (:background ,rubus-shadow))))
 

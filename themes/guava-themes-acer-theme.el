@@ -80,18 +80,19 @@
        (acer-tetradic-b-3              "#508AAA")
 
        ;; Symbolic colors
+       (acer-mode-line                 acer-orange)
+       (acer-mode-line-inactive        acer-light-orange)
+       (acer-mode-line-modified        acer-tetradic-a-0)
+
        (acer-fg-1                      "#000000")
        (acer-fg-2                      "#3c3c3c")
        (acer-bg-1                      "#f0bb78")
        (acer-hl-1                      "#ffca87")
+       (acer-hl-2                      (guava-themes-color-interpolation acer-bg-1 acer-mode-line 0.25))
        (acer-shadow                    "#717171")
        (acer-tooltip                   "#ffffe0")
        (acer-region-1                  "#c89964")
        (acer-region-2                  "#b49978")
-
-       (acer-mode-line                 acer-orange)
-       (acer-mode-line-inactive        acer-light-orange)
-       (acer-mode-line-modified        acer-tetradic-a-0)
        (acer-paren                     acer-mode-line)
        (acer-bell                      "#4478E7")
 
@@ -266,7 +267,7 @@
    `(smerge-base ((,acer-class (:foreground ,acer-black :background ,acer-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,acer-class (:weight bold :foreground ,acer-mode-line :inherit highlight))))
+   `(completions-highlight ((,acer-class (:weight medium :background ,acer-hl-2 :inherit highlight))))
    `(completions-common-part ((,acer-class (:foreground ,acer-change :weight bold))))
    `(completions-first-difference ((,acer-class (:foreground ,acer-error :weight bold))))
 
@@ -327,8 +328,8 @@
    `(package-status-dependency ((,acer-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,acer-class (:weight bold :foreground ,acer-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,acer-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,acer-class (:foreground ,acer-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,acer-class (:foreground ,acer-mode-line :distant-foreground unspecified))))
@@ -392,11 +393,11 @@
    `(doom-modeline-overwrite ((,acer-class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,acer-class (:weight bold :foreground ,acer-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,acer-class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
-   `(corfu-current ((,acer-class (:weight bold :foreground ,acer-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,acer-class (:background ,acer-shadow))))
    `(corfu-border ((,acer-class (:background ,acer-shadow))))
 

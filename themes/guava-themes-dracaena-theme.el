@@ -80,18 +80,19 @@
        (dracaena-tetradic-b-3              "#5AA7CD")
 
        ;; Symbolic colors
+       (dracaena-mode-line                 dracaena-red)
+       (dracaena-mode-line-inactive        dracaena-gray)
+       (dracaena-mode-line-modified        dracaena-tetradic-a-0)
+
        (dracaena-fg-1                      "#becee6")
        (dracaena-fg-2                      "#8292aa")
        (dracaena-bg-1                      "#343a37")
        (dracaena-hl-1                      "#252b28")
+       (dracaena-hl-2                      (guava-themes-color-interpolation dracaena-bg-1 dracaena-mode-line 0.3))
        (dracaena-shadow                    "#b3b3b3")
        (dracaena-tooltip                   "#ffffe0")
        (dracaena-region-1                  "#883634")
        (dracaena-region-2                  "#005f55")
-
-       (dracaena-mode-line                 dracaena-red)
-       (dracaena-mode-line-inactive        dracaena-gray)
-       (dracaena-mode-line-modified        dracaena-tetradic-a-0)
        (dracaena-paren                     dracaena-mode-line)
        (dracaena-bell                      "#3CB464")
 
@@ -266,7 +267,7 @@
    `(smerge-base ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line :inherit highlight))))
+   `(completions-highlight ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :inherit highlight))))
    `(completions-common-part ((,dracaena-class (:foreground ,dracaena-warning :weight bold))))
    `(completions-first-difference ((,dracaena-class (:foreground ,dracaena-error :weight bold))))
 
@@ -327,8 +328,8 @@
    `(package-status-dependency ((,dracaena-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,dracaena-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,dracaena-class (:foreground ,dracaena-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,dracaena-class (:foreground ,dracaena-mode-line :distant-foreground unspecified))))
@@ -392,11 +393,11 @@
    `(doom-modeline-overwrite ((,dracaena-class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-bg-1))))
-   `(corfu-current ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,dracaena-class (:background ,dracaena-shadow))))
    `(corfu-border ((,dracaena-class (:background ,dracaena-shadow))))
 

@@ -79,18 +79,19 @@
        (lavandula-tetradic-b-3              "#64A8BE")
 
        ;; Symbolic colors
+       (lavandula-mode-line                 lavandula-lavender)
+       (lavandula-mode-line-inactive        lavandula-gray-black)
+       (lavandula-mode-line-modified        lavandula-tetradic-a-0)
+
        (lavandula-fg-1                      "#505050")
        (lavandula-fg-2                      "#a5a5a5")
        (lavandula-bg-1                      "#eee8d9")
        (lavandula-hl-1                      "#dad4c5")
+       (lavandula-hl-2                      (guava-themes-color-interpolation lavandula-bg-1 lavandula-mode-line 0.25))
        (lavandula-shadow                    "#898989")
        (lavandula-tooltip                   "#ffffe0")
        (lavandula-region-1                  "#E4C5B1")
        (lavandula-region-2                  "#b1e4de")
-
-       (lavandula-mode-line                 lavandula-lavender)
-       (lavandula-mode-line-inactive        lavandula-gray-black)
-       (lavandula-mode-line-modified        lavandula-tetradic-a-0)
        (lavandula-paren                     lavandula-mode-line)
        (lavandula-bell                      "#6EB861")
 
@@ -265,7 +266,7 @@
    `(smerge-base ((,lavandula-class (:foreground ,lavandula-black :background ,lavandula-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :inherit highlight))))
+   `(completions-highlight ((,lavandula-class (:weight medium :background ,lavandula-hl-2 :inherit highlight))))
    `(completions-common-part ((,lavandula-class (:foreground ,lavandula-change :weight bold))))
    `(completions-first-difference ((,lavandula-class (:foreground ,lavandula-error :weight bold))))
 
@@ -326,8 +327,8 @@
    `(package-status-dependency ((,lavandula-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,lavandula-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,lavandula-class (:foreground ,lavandula-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,lavandula-class (:weight medium :background ,lavandula-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,lavandula-class (:foreground ,lavandula-mode-line :distant-foreground unspecified))))
@@ -391,11 +392,11 @@
    `(doom-modeline-overwrite ((,lavandula-class (:foreground ,lavandula-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,lavandula-class (:weight medium :background ,lavandula-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,lavandula-class (:foreground ,lavandula-fg-1 :background ,lavandula-bg-1))))
-   `(corfu-current ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,lavandula-class (:weight medium :background ,lavandula-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,lavandula-class (:background ,lavandula-shadow))))
    `(corfu-border ((,lavandula-class (:background ,lavandula-shadow))))
 

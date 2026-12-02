@@ -76,18 +76,19 @@
        (petunia-tetradic-b-3              "#4693B9")
 
        ;; Symbolic colors
+       (petunia-mode-line                 petunia-purple)
+       (petunia-mode-line-inactive        petunia-green-forest)
+       (petunia-mode-line-modified        petunia-tetradic-a-0)
+
        (petunia-fg-1                      "#FFFFFF")
        (petunia-fg-2                      "#c3c3c3")
        (petunia-bg-1                      "#000000")
        (petunia-hl-1                      "#1e1e1e")
+       (petunia-hl-2                      (guava-themes-color-interpolation petunia-bg-1 petunia-mode-line 0.25))
        (petunia-shadow                    "#b3b3b3")
        (petunia-tooltip                   "#ffffe0")
        (petunia-region-1                  "#3246cd")
        (petunia-region-2                  "#32a0cd")
-
-       (petunia-mode-line                 petunia-purple)
-       (petunia-mode-line-inactive        petunia-green-forest)
-       (petunia-mode-line-modified        petunia-tetradic-a-0)
        (petunia-paren                     petunia-mode-line)
        (petunia-bell                      "#FFDB5A")
 
@@ -262,7 +263,7 @@
    `(smerge-base ((,petunia-class (:foreground ,petunia-white :background ,petunia-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit highlight))))
+   `(completions-highlight ((,petunia-class (:weight medium :background ,petunia-hl-2 :inherit highlight))))
    `(completions-common-part ((,petunia-class (:foreground ,petunia-warning :weight bold))))
    `(completions-first-difference ((,petunia-class (:foreground ,petunia-error :weight bold))))
 
@@ -323,8 +324,8 @@
    `(package-status-dependency ((,petunia-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,petunia-class (:weight bold :foreground ,petunia-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,petunia-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,petunia-class (:foreground ,petunia-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,petunia-class (:weight medium :background ,petunia-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,petunia-class (:foreground ,petunia-mode-line :distant-foreground unspecified))))
@@ -388,11 +389,11 @@
    `(doom-modeline-overwrite ((,petunia-class (:foreground ,petunia-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,petunia-class (:weight bold :foreground ,petunia-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,petunia-class (:weight medium :background ,petunia-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,petunia-class (:foreground ,petunia-fg-1 :background ,petunia-bg-1))))
-   `(corfu-current ((,petunia-class (:weight bold :foreground ,petunia-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,petunia-class (:weight medium :background ,petunia-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,petunia-class (:background ,petunia-shadow))))
    `(corfu-border ((,petunia-class (:background ,petunia-shadow))))
 

@@ -79,18 +79,19 @@
        (solanum-tetradic-b-3              "#46A7CD")
 
        ;; Symbolic colors
+       (solanum-mode-line                 solanum-dark-purple)
+       (solanum-mode-line-inactive        solanum-alt-dark-purple)
+       (solanum-mode-line-modified        solanum-tetradic-a-0)
+
        (solanum-fg-1                      "#FFFFFF")
        (solanum-fg-2                      "#c3c3c3")
        (solanum-bg-1                      "#130d1a")
        (solanum-hl-1                      "#27212e")
+       (solanum-hl-2                      (guava-themes-color-interpolation solanum-bg-1 solanum-mode-line 0.25))
        (solanum-shadow                    "#b3b3b3")
        (solanum-tooltip                   "#ffffe0")
        (solanum-region-1                  "#492b87")
        (solanum-region-2                  "#3a6b43")
-
-       (solanum-mode-line                 solanum-dark-purple)
-       (solanum-mode-line-inactive        solanum-alt-dark-purple)
-       (solanum-mode-line-modified        solanum-tetradic-a-0)
        (solanum-paren                     solanum-mode-line)
        (solanum-bell                      "#4b7337")
 
@@ -265,7 +266,7 @@
    `(smerge-base ((,solanum-class (:foreground ,solanum-white :background ,solanum-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,solanum-class (:weight bold :foreground ,solanum-mode-line :inherit highlight))))
+   `(completions-highlight ((,solanum-class (:weight medium :background ,solanum-hl-2 :inherit highlight))))
    `(completions-common-part ((,solanum-class (:foreground ,solanum-warning :weight bold))))
    `(completions-first-difference ((,solanum-class (:foreground ,solanum-error :weight bold))))
 
@@ -326,8 +327,8 @@
    `(package-status-dependency ((,solanum-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,solanum-class (:weight bold :foreground ,solanum-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,solanum-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,solanum-class (:foreground ,solanum-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,solanum-class (:weight medium :background ,solanum-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,solanum-class (:foreground ,solanum-mode-line :distant-foreground unspecified))))
@@ -391,11 +392,11 @@
    `(doom-modeline-overwrite ((,solanum-class (:foreground ,solanum-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,solanum-class (:weight bold :foreground ,solanum-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,solanum-class (:weight medium :background ,solanum-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,solanum-class (:foreground ,solanum-fg-1 :background ,solanum-bg-1))))
-   `(corfu-current ((,solanum-class (:weight bold :foreground ,solanum-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,solanum-class (:weight medium :background ,solanum-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,solanum-class (:background ,solanum-shadow))))
    `(corfu-border ((,solanum-class (:background ,solanum-shadow))))
 

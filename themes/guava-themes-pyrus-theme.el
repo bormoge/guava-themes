@@ -80,18 +80,19 @@
        (pyrus-tetradic-b-3              "#82BEAD")
 
        ;; Symbolic colors
+       (pyrus-mode-line                 pyrus-alt-green)
+       (pyrus-mode-line-inactive        pyrus-green)
+       (pyrus-mode-line-modified        pyrus-tetradic-a-0)
+
        (pyrus-fg-1                      "#6e0000")
        (pyrus-fg-2                      "#b43c3c")
        (pyrus-bg-1                      "#f9fefd")
        (pyrus-hl-1                      "#e5eae9")
+       (pyrus-hl-2                      (guava-themes-color-interpolation pyrus-bg-1 pyrus-mode-line 0.25))
        (pyrus-shadow                    "#898989")
        (pyrus-tooltip                   "#ffffe0")
        (pyrus-region-1                  "#c8c887")
        (pyrus-region-2                  "#e5e73b")
-
-       (pyrus-mode-line                 pyrus-alt-green)
-       (pyrus-mode-line-inactive        pyrus-green)
-       (pyrus-mode-line-modified        pyrus-tetradic-a-0)
        (pyrus-paren                     pyrus-mode-line)
        (pyrus-bell                      "#532341")
 
@@ -266,7 +267,7 @@
    `(smerge-base ((,pyrus-class (:foreground ,pyrus-black :background ,pyrus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :inherit highlight))))
+   `(completions-highlight ((,pyrus-class (:weight medium :background ,pyrus-hl-2 :inherit highlight))))
    `(completions-common-part ((,pyrus-class (:foreground ,pyrus-change :weight bold))))
    `(completions-first-difference ((,pyrus-class (:foreground ,pyrus-error :weight bold))))
 
@@ -327,8 +328,8 @@
    `(package-status-dependency ((,pyrus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,pyrus-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,pyrus-class (:foreground ,pyrus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,pyrus-class (:weight medium :background ,pyrus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,pyrus-class (:foreground ,pyrus-mode-line :distant-foreground unspecified))))
@@ -392,11 +393,11 @@
    `(doom-modeline-overwrite ((,pyrus-class (:foreground ,pyrus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,pyrus-class (:weight medium :background ,pyrus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,pyrus-class (:foreground ,pyrus-fg-1 :background ,pyrus-bg-1))))
-   `(corfu-current ((,pyrus-class (:weight bold :foreground ,pyrus-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,pyrus-class (:weight medium :background ,pyrus-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,pyrus-class (:background ,pyrus-shadow))))
    `(corfu-border ((,pyrus-class (:background ,pyrus-shadow))))
 

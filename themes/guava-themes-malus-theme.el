@@ -80,18 +80,19 @@
        (malus-tetradic-b-3              "#5AA7CD")
 
        ;; Symbolic colors
+       (malus-mode-line                 malus-red-sweetango)
+       (malus-mode-line-inactive        malus-oceanic-blue)
+       (malus-mode-line-modified        malus-tetradic-a-0)
+
        (malus-fg-1                      "#fafbb7")
        (malus-fg-2                      "#bebf7b")
        (malus-bg-1                      "#1e0910")
        (malus-hl-1                      "#321d24")
+       (malus-hl-2                      (guava-themes-color-interpolation malus-bg-1 malus-mode-line 0.25))
        (malus-shadow                    "#b3b3b3")
        (malus-tooltip                   "#ffffe0")
        (malus-region-1                  "#788250")
        (malus-region-2                  "#8c9632")
-
-       (malus-mode-line                 malus-red-sweetango)
-       (malus-mode-line-inactive        malus-oceanic-blue)
-       (malus-mode-line-modified        malus-tetradic-a-0)
        (malus-paren                     malus-mode-line)
        (malus-bell                      "#5A99CD")
 
@@ -266,7 +267,7 @@
    `(smerge-base ((,malus-class (:foreground ,malus-white :background ,malus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,malus-class (:weight bold :foreground ,malus-mode-line :inherit highlight))))
+   `(completions-highlight ((,malus-class (:weight medium :background ,malus-hl-2 :inherit highlight))))
    `(completions-common-part ((,malus-class (:foreground ,malus-warning :weight bold))))
    `(completions-first-difference ((,malus-class (:foreground ,malus-error :weight bold))))
 
@@ -327,8 +328,8 @@
    `(package-status-dependency ((,malus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,malus-class (:weight bold :foreground ,malus-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,malus-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,malus-class (:foreground ,malus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,malus-class (:weight medium :background ,malus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,malus-class (:foreground ,malus-mode-line :distant-foreground unspecified))))
@@ -392,11 +393,11 @@
    `(doom-modeline-overwrite ((,malus-class (:foreground ,malus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,malus-class (:weight bold :foreground ,malus-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,malus-class (:weight medium :background ,malus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,malus-class (:foreground ,malus-fg-1 :background ,malus-bg-1))))
-   `(corfu-current ((,malus-class (:weight bold :foreground ,malus-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,malus-class (:weight medium :background ,malus-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,malus-class (:background ,malus-shadow))))
    `(corfu-border ((,malus-class (:background ,malus-shadow))))
 

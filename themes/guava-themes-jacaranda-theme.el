@@ -79,18 +79,19 @@
        (jacaranda-tetradic-b-3              "#5099B4")
 
        ;; Symbolic colors
+       (jacaranda-mode-line                 jacaranda-purple-blue)
+       (jacaranda-mode-line-inactive        jacaranda-purple)
+       (jacaranda-mode-line-modified        jacaranda-tetradic-a-0)
+
        (jacaranda-fg-1                      "#000000")
        (jacaranda-fg-2                      "#3c3c3c")
        (jacaranda-bg-1                      "#e9d9f9")
        (jacaranda-hl-1                      "#d5c5e5")
+       (jacaranda-hl-2                      (guava-themes-color-interpolation jacaranda-bg-1 jacaranda-mode-line 0.20))
        (jacaranda-shadow                    "#898989")
        (jacaranda-tooltip                   "#ffffe0")
        (jacaranda-region-1                  "#be87e6")
        (jacaranda-region-2                  "#ff9f79")
-
-       (jacaranda-mode-line                 jacaranda-purple-blue)
-       (jacaranda-mode-line-inactive        jacaranda-purple)
-       (jacaranda-mode-line-modified        jacaranda-tetradic-a-0)
        (jacaranda-paren                     jacaranda-mode-line)
        (jacaranda-bell                      "#7EB05D")
 
@@ -265,7 +266,7 @@
    `(smerge-base ((,jacaranda-class (:foreground ,jacaranda-black :background ,jacaranda-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit highlight))))
+   `(completions-highlight ((,jacaranda-class (:weight medium :background ,jacaranda-hl-2 :inherit highlight))))
    `(completions-common-part ((,jacaranda-class (:foreground ,jacaranda-change :weight bold))))
    `(completions-first-difference ((,jacaranda-class (:foreground ,jacaranda-error :weight bold))))
 
@@ -326,8 +327,8 @@
    `(package-status-dependency ((,jacaranda-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,jacaranda-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,jacaranda-class (:foreground ,jacaranda-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,jacaranda-class (:weight medium :background ,jacaranda-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,jacaranda-class (:foreground ,jacaranda-mode-line :distant-foreground unspecified))))
@@ -391,11 +392,11 @@
    `(doom-modeline-overwrite ((,jacaranda-class (:foreground ,jacaranda-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,jacaranda-class (:weight medium :background ,jacaranda-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,jacaranda-class (:foreground ,jacaranda-fg-1 :background ,jacaranda-bg-1))))
-   `(corfu-current ((,jacaranda-class (:weight bold :foreground ,jacaranda-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,jacaranda-class (:weight medium :background ,jacaranda-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,jacaranda-class (:background ,jacaranda-shadow))))
    `(corfu-border ((,jacaranda-class (:background ,jacaranda-shadow))))
 

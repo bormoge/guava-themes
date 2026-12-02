@@ -85,18 +85,19 @@
        (citrus-tetradic-b-3              "#6EAA99")
 
        ;; Symbolic colors
+       (citrus-mode-line                 citrus-green-lime)
+       (citrus-mode-line-inactive        citrus-light-green)
+       (citrus-mode-line-modified        citrus-tetradic-a-0)
+
        (citrus-fg-1                      "#000000")
        (citrus-fg-2                      "#3c3c3c")
        (citrus-bg-1                      "#edf2ed")
        (citrus-hl-1                      "#d9ded9")
+       (citrus-hl-2                      (guava-themes-color-interpolation citrus-bg-1 citrus-mode-line 0.25))
        (citrus-shadow                    "#6b6b6b")
        (citrus-tooltip                   "#ffffe0")
        (citrus-region-1                  "#f5d49b")
        (citrus-region-2                  "#f29a43")
-
-       (citrus-mode-line                 citrus-green-lime)
-       (citrus-mode-line-inactive        citrus-light-green)
-       (citrus-mode-line-modified        citrus-tetradic-a-0)
        (citrus-paren                     citrus-mode-line)
        (citrus-bell                      "#933787")
 
@@ -271,7 +272,7 @@
    `(smerge-base ((,citrus-class (:foreground ,citrus-black :background ,citrus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,citrus-class (:weight bold :foreground ,citrus-mode-line :inherit highlight))))
+   `(completions-highlight ((,citrus-class (:weight medium :background ,citrus-hl-2 :inherit highlight))))
    `(completions-common-part ((,citrus-class (:foreground ,citrus-change :weight bold))))
    `(completions-first-difference ((,citrus-class (:foreground ,citrus-error :weight bold))))
 
@@ -332,8 +333,8 @@
    `(package-status-dependency ((,citrus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,citrus-class (:weight bold :foreground ,citrus-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,citrus-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,citrus-class (:foreground ,citrus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,citrus-class (:foreground ,citrus-mode-line :distant-foreground unspecified))))
@@ -397,11 +398,11 @@
    `(doom-modeline-overwrite ((,citrus-class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,citrus-class (:weight bold :foreground ,citrus-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
-   `(corfu-current ((,citrus-class (:weight bold :foreground ,citrus-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,citrus-class (:background ,citrus-shadow))))
    `(corfu-border ((,citrus-class (:background ,citrus-shadow))))
 

@@ -80,18 +80,19 @@
        (rhododendron-tetradic-b-3              "#4699AA")
 
        ;; Symbolic colors
+       (rhododendron-mode-line                 rhododendron-red)
+       (rhododendron-mode-line-inactive        rhododendron-bright-pink)
+       (rhododendron-mode-line-modified        rhododendron-tetradic-a-0)
+
        (rhododendron-fg-1                      "#000000")
        (rhododendron-fg-2                      "#3c3c3c")
        (rhododendron-bg-1                      "#e8c7e3")
        (rhododendron-hl-1                      "#d4b3cf")
+       (rhododendron-hl-2                      (guava-themes-color-interpolation rhododendron-bg-1 rhododendron-mode-line 0.15))
        (rhododendron-shadow                    "#898989")
        (rhododendron-tooltip                   "#ffffe0")
        (rhododendron-region-1                  "#e78deb")
        (rhododendron-region-2                  "#64d264")
-
-       (rhododendron-mode-line                 rhododendron-red)
-       (rhododendron-mode-line-inactive        rhododendron-bright-pink)
-       (rhododendron-mode-line-modified        rhododendron-tetradic-a-0)
        (rhododendron-paren                     rhododendron-mode-line)
        (rhododendron-bell                      "#03C013")
 
@@ -266,7 +267,7 @@
    `(smerge-base ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit highlight))))
+   `(completions-highlight ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :inherit highlight))))
    `(completions-common-part ((,rhododendron-class (:foreground ,rhododendron-change :weight bold))))
    `(completions-first-difference ((,rhododendron-class (:foreground ,rhododendron-error :weight bold))))
 
@@ -327,8 +328,8 @@
    `(package-status-dependency ((,rhododendron-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,rhododendron-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,rhododendron-class (:foreground ,rhododendron-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,rhododendron-class (:foreground ,rhododendron-mode-line :distant-foreground unspecified))))
@@ -392,11 +393,11 @@
    `(doom-modeline-overwrite ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))
-   `(corfu-current ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,rhododendron-class (:background ,rhododendron-shadow))))
    `(corfu-border ((,rhododendron-class (:background ,rhododendron-shadow))))
 

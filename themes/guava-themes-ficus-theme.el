@@ -79,18 +79,19 @@
        (ficus-tetradic-b-3              "#5AA7CD")
 
        ;; Symbolic colors
+       (ficus-mode-line                 ficus-light-red)
+       (ficus-mode-line-inactive        ficus-brown)
+       (ficus-mode-line-modified        ficus-tetradic-a-0)
+
        (ficus-fg-1                      "#d7d7d7")
        (ficus-fg-2                      "#878787")
        (ficus-bg-1                      "#232020")
        (ficus-hl-1                      "#322f2f")
+       (ficus-hl-2                      (guava-themes-color-interpolation ficus-bg-1 ficus-mode-line 0.25))
        (ficus-shadow                    "#7b7b7b")
        (ficus-tooltip                   "#ffffe0")
        (ficus-region-1                  "#464b50")
        (ficus-region-2                  "#46504b")
-
-       (ficus-mode-line                 ficus-light-red)
-       (ficus-mode-line-inactive        ficus-brown)
-       (ficus-mode-line-modified        ficus-tetradic-a-0)
        (ficus-paren                     ficus-mode-line)
        (ficus-bell                      "#5082B0")
 
@@ -265,7 +266,7 @@
    `(smerge-base ((,ficus-class (:foreground ,ficus-white :background ,ficus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,ficus-class (:weight bold :foreground ,ficus-mode-line :inherit highlight))))
+   `(completions-highlight ((,ficus-class (:weight medium :background ,ficus-hl-2 :inherit highlight))))
    `(completions-common-part ((,ficus-class (:foreground ,ficus-warning :weight bold))))
    `(completions-first-difference ((,ficus-class (:foreground ,ficus-error :weight bold))))
 
@@ -326,8 +327,8 @@
    `(package-status-dependency ((,ficus-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,ficus-class (:weight bold :foreground ,ficus-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,ficus-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,ficus-class (:foreground ,ficus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,ficus-class (:foreground ,ficus-mode-line :distant-foreground unspecified))))
@@ -391,11 +392,11 @@
    `(doom-modeline-overwrite ((,ficus-class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,ficus-class (:weight bold :foreground ,ficus-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-bg-1))))
-   `(corfu-current ((,ficus-class (:weight bold :foreground ,ficus-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,ficus-class (:background ,ficus-shadow))))
    `(corfu-border ((,ficus-class (:background ,ficus-shadow))))
 

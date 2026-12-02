@@ -82,18 +82,19 @@
        (ceiba-tetradic-b-3              "#3C8096")
 
        ;; Symbolic colors
+       (ceiba-mode-line                 ceiba-green)
+       (ceiba-mode-line-inactive        ceiba-alt-brown)
+       (ceiba-mode-line-modified        ceiba-tetradic-a-0)
+
        (ceiba-fg-1                      "#000000")
        (ceiba-fg-2                      "#3c3c3c")
        (ceiba-bg-1                      "#bab49e")
        (ceiba-hl-1                      "#a6a08a")
+       (ceiba-hl-2                      (guava-themes-color-interpolation ceiba-bg-1 ceiba-mode-line 0.25))
        (ceiba-shadow                    "#7f7f7f")
        (ceiba-tooltip                   "#ffffe0")
        (ceiba-region-1                  "#a08c6e")
        (ceiba-region-2                  "#798585")
-
-       (ceiba-mode-line                 ceiba-green)
-       (ceiba-mode-line-inactive        ceiba-alt-brown)
-       (ceiba-mode-line-modified        ceiba-tetradic-a-0)
        (ceiba-paren                     ceiba-mode-line)
        (ceiba-bell                      "#786678")
 
@@ -268,7 +269,7 @@
    `(smerge-base ((,ceiba-class (:foreground ,ceiba-black :background ,ceiba-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :inherit highlight))))
+   `(completions-highlight ((,ceiba-class (:weight medium :background ,ceiba-hl-2 :inherit highlight))))
    `(completions-common-part ((,ceiba-class (:foreground ,ceiba-change :weight bold))))
    `(completions-first-difference ((,ceiba-class (:foreground ,ceiba-error :weight bold))))
 
@@ -329,8 +330,8 @@
    `(package-status-dependency ((,ceiba-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,ceiba-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,ceiba-class (:foreground ,ceiba-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,ceiba-class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,ceiba-class (:foreground ,ceiba-mode-line :distant-foreground unspecified))))
@@ -394,11 +395,11 @@
    `(doom-modeline-overwrite ((,ceiba-class (:foreground ,ceiba-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,ceiba-class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,ceiba-class (:foreground ,ceiba-fg-1 :background ,ceiba-bg-1))))
-   `(corfu-current ((,ceiba-class (:weight bold :foreground ,ceiba-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,ceiba-class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,ceiba-class (:background ,ceiba-shadow))))
    `(corfu-border ((,ceiba-class (:background ,ceiba-shadow))))
 

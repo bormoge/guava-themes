@@ -77,18 +77,19 @@
        (psidium-tetradic-b-3              "#4E8CBC")
 
        ;; Symbolic colors
+       (psidium-mode-line                 psidium-pink)
+       (psidium-mode-line-inactive        psidium-guava-green)
+       (psidium-mode-line-modified        psidium-tetradic-a-0)
+
        (psidium-fg-1                      "#000000")
        (psidium-fg-2                      "#3c3c3c")
        (psidium-bg-1                      "#F1EECE")
        (psidium-hl-1                      "#dddaba")
+       (psidium-hl-2                      (guava-themes-color-interpolation psidium-bg-1 psidium-mode-line 0.25))
        (psidium-shadow                    "#7f7f7f")
        (psidium-tooltip                   "#ffffe0")
        (psidium-region-1                  "#ffbe9b")
        (psidium-region-2                  "#8cb4d1")
-
-       (psidium-mode-line                 psidium-pink)
-       (psidium-mode-line-inactive        psidium-guava-green)
-       (psidium-mode-line-modified        psidium-tetradic-a-0)
        (psidium-paren                     psidium-mode-line)
        (psidium-bell                      "#76BEF8")
 
@@ -263,7 +264,7 @@
    `(smerge-base ((,psidium-class (:foreground ,psidium-black :background ,psidium-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit highlight))))
+   `(completions-highlight ((,psidium-class (:weight medium :background ,psidium-hl-2 :inherit highlight))))
    `(completions-common-part ((,psidium-class (:foreground ,psidium-change :weight bold))))
    `(completions-first-difference ((,psidium-class (:foreground ,psidium-error :weight bold))))
 
@@ -324,8 +325,8 @@
    `(package-status-dependency ((,psidium-class (:inherit (font-lock-string-face)))))
 
    ;; icomplete
-   `(icomplete-first-match ((,psidium-class (:weight bold :foreground ,psidium-mode-line :inherit highlight))))
-   `(icomplete-selected-match ((,psidium-class (:extend t :inherit icomplete-first-match))))
+   `(icomplete-first-match ((,psidium-class (:foreground ,psidium-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,psidium-class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
    `(bookmark-face ((,psidium-class (:foreground ,psidium-mode-line :distant-foreground unspecified))))
@@ -389,11 +390,11 @@
    `(doom-modeline-overwrite ((,psidium-class (:foreground ,psidium-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,psidium-class (:weight bold :foreground ,psidium-mode-line :extend t :inherit highlight))))
+   `(vertico-current ((,psidium-class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
    `(corfu-default ((,psidium-class (:foreground ,psidium-fg-1 :background ,psidium-bg-1))))
-   `(corfu-current ((,psidium-class (:weight bold :foreground ,psidium-mode-line :background unspecified  :extend t :inherit highlight))))
+   `(corfu-current ((,psidium-class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
    `(corfu-bar ((,psidium-class (:background ,psidium-shadow))))
    `(corfu-border ((,psidium-class (:background ,psidium-shadow))))
 
