@@ -45,9 +45,8 @@
        (pyrus-white                     "#FFFFFF")
 
        (pyrus-light-green               "#97ad24")
-       (pyrus-green                     "#228b22")
-       (pyrus-alt-green                 "#295323")
-       (pyrus-green-subdued             "#316355")
+       (pyrus-green-grass               "#4f8b13")
+       (pyrus-deep-green                "#295323")
 
        (pyrus-deep-orange               "#eb4b37")
        (pyrus-orange-subdued            "#c06747")
@@ -60,6 +59,7 @@
        (pyrus-deep-blue                 "#483d8b")
        (pyrus-cyan                      "#00a5a5")
        (pyrus-dark-cyan                 "#005f5f")
+       (pyrus-blue-green                "#13774f")
 
        (pyrus-light-purple              "#8787e1")
        (pyrus-purple                    "#874be1")
@@ -80,8 +80,8 @@
        (pyrus-tetradic-b-3              "#82BEAD")
 
        ;; Symbolic colors
-       (pyrus-mode-line                 pyrus-alt-green)
-       (pyrus-mode-line-inactive        pyrus-green)
+       (pyrus-mode-line                 pyrus-deep-green)
+       (pyrus-mode-line-inactive        pyrus-green-grass)
        (pyrus-mode-line-modified        pyrus-tetradic-a-0)
 
        (pyrus-fg-1                      "#6e0000")
@@ -98,7 +98,7 @@
 
        (pyrus-tab-1                     pyrus-mode-line)
        (pyrus-tab-2                     pyrus-mode-line-inactive)
-       (pyrus-tab-3                     "#316355")
+       (pyrus-tab-3                     "#6da931")
 
        (pyrus-error                     "#ff0000")
        (pyrus-warning                   "#ffd200")
@@ -116,9 +116,9 @@
 
        (pyrus-fl-comment                pyrus-light-green)
        (pyrus-fl-string                 pyrus-orange-pink)
-       (pyrus-fl-keyword                pyrus-green-subdued)
-       (pyrus-fl-builtin                pyrus-alt-green)
-       (pyrus-fl-type                   pyrus-green)
+       (pyrus-fl-keyword                pyrus-blue-green)
+       (pyrus-fl-builtin                pyrus-deep-green)
+       (pyrus-fl-type                   pyrus-green-grass)
        (pyrus-fl-function-name          pyrus-red-pink)
        (pyrus-fl-variable-name          pyrus-deep-orange)
        (pyrus-fl-constant               pyrus-deep-blue)
@@ -227,7 +227,7 @@
    `(link-visited ((,pyrus-class (:foreground ,pyrus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,pyrus-class (:foreground ,pyrus-green :weight medium))))
+   `(outline-1 ((,pyrus-class (:foreground ,pyrus-green-grass :weight medium))))
    `(outline-2 ((,pyrus-class (:foreground ,pyrus-light-blue :weight medium))))
    `(outline-3 ((,pyrus-class (:foreground ,pyrus-deep-orange :weight medium))))
    `(outline-4 ((,pyrus-class (:foreground ,pyrus-purple :weight medium))))
@@ -275,7 +275,7 @@
    `(org-todo ((,pyrus-class (:foreground ,pyrus-error :weight bold))))
    `(org-done ((,pyrus-class (:foreground ,pyrus-success :weight bold))))
    `(org-hide ((,pyrus-class (:foreground ,pyrus-bg-1))))
-   `(org-table ((,pyrus-class (:foreground ,pyrus-green))))
+   `(org-table ((,pyrus-class (:foreground ,pyrus-green-grass))))
    `(org-table-header ((,pyrus-class (:inverse-video t :inherit org-table))))
    `(org-date ((,pyrus-class (:foreground ,pyrus-orange-subdued))))
    `(org-date-selected ((,pyrus-class (:foreground unspecified :inverse-video t :inherit org-date))))
@@ -364,8 +364,8 @@
    `(elfeed-search-tag-face ((,pyrus-class (:foreground ,pyrus-light-purple))))
    `(elfeed-search-date-face ((,pyrus-class (:foreground ,pyrus-deep-blue))))
    `(elfeed-search-feed-face ((,pyrus-class (:foreground ,pyrus-cyan))))
-   `(elfeed-search-title-face ((,pyrus-class (:foreground ,pyrus-green-subdued))))
-   `(elfeed-search-unread-title-face ((,pyrus-class (:weight bold :foreground ,pyrus-green))))
+   `(elfeed-search-title-face ((,pyrus-class (:foreground ,pyrus-blue-green))))
+   `(elfeed-search-unread-title-face ((,pyrus-class (:weight bold :foreground ,pyrus-green-grass))))
    `(elfeed-search-filter-face ((,pyrus-class (:weight bold :foreground ,pyrus-tetradic-a-1))))
    `(elfeed-search-last-update-face ((,pyrus-class (:weight bold :foreground ,pyrus-tetradic-a-1))))
    `(elfeed-search-unread-count-face ((,pyrus-class (:weight bold :foreground ,pyrus-tetradic-a-1))))
