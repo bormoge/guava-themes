@@ -32,7 +32,7 @@
 (require 'face-remap)
 (require 'cl-lib)
 
-(unless (>= emacs-major-version 24.3)
+(unless (version<= "24.3" emacs-version)
   (error "A version of Emacs equal or superior to 24.3 is required"))
 
 (defgroup guava-themes nil
