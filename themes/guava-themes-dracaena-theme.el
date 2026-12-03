@@ -88,7 +88,7 @@
        (dracaena-fg-2                      "#8292aa")
        (dracaena-bg-1                      "#343a37")
        (dracaena-hl-1                      "#252b28")
-       (dracaena-hl-2                      (guava-themes-color-interpolation dracaena-bg-1 dracaena-mode-line 0.3))
+       (dracaena-hl-2                      (guava-themes--color-interpolation dracaena-bg-1 dracaena-mode-line 0.3))
        (dracaena-shadow                    "#b3b3b3")
        (dracaena-tooltip                   "#ffffe0")
        (dracaena-region-1                  "#883634")

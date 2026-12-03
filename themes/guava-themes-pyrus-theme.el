@@ -88,7 +88,7 @@
        (pyrus-fg-2                      "#b43c3c")
        (pyrus-bg-1                      "#f9fefd")
        (pyrus-hl-1                      "#e5eae9")
-       (pyrus-hl-2                      (guava-themes-color-interpolation pyrus-bg-1 pyrus-mode-line 0.25))
+       (pyrus-hl-2                      (guava-themes--color-interpolation pyrus-bg-1 pyrus-mode-line 0.25))
        (pyrus-shadow                    "#898989")
        (pyrus-tooltip                   "#ffffe0")
        (pyrus-region-1                  "#c8c887")

@@ -85,7 +85,7 @@
        (psidium-fg-2                      "#3c3c3c")
        (psidium-bg-1                      "#F1EECE")
        (psidium-hl-1                      "#dddaba")
-       (psidium-hl-2                      (guava-themes-color-interpolation psidium-bg-1 psidium-mode-line 0.25))
+       (psidium-hl-2                      (guava-themes--color-interpolation psidium-bg-1 psidium-mode-line 0.25))
        (psidium-shadow                    "#7f7f7f")
        (psidium-tooltip                   "#ffffe0")
        (psidium-region-1                  "#ffbe9b")

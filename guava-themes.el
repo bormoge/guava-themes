@@ -135,7 +135,7 @@ will blink when this function is called."
 
 
 
-(defun guava-themes-color-interpolation (original-color target-color amount)
+(defun guava-themes--color-interpolation (original-color target-color amount)
   "Interpolate between ORIGINAL-COLOR and TARGET-COLOR by AMOUNT.
 
 ORIGINAL-COLOR and TARGET-COLOR are strings representing hexadecimal numbers.

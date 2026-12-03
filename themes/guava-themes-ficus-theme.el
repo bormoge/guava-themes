@@ -87,7 +87,7 @@
        (ficus-fg-2                      "#878787")
        (ficus-bg-1                      "#232020")
        (ficus-hl-1                      "#322f2f")
-       (ficus-hl-2                      (guava-themes-color-interpolation ficus-bg-1 ficus-mode-line 0.25))
+       (ficus-hl-2                      (guava-themes--color-interpolation ficus-bg-1 ficus-mode-line 0.25))
        (ficus-shadow                    "#7b7b7b")
        (ficus-tooltip                   "#ffffe0")
        (ficus-region-1                  "#464b50")

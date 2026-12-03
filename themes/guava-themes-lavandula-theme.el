@@ -87,7 +87,7 @@
        (lavandula-fg-2                      "#a5a5a5")
        (lavandula-bg-1                      "#eee8d9")
        (lavandula-hl-1                      "#dad4c5")
-       (lavandula-hl-2                      (guava-themes-color-interpolation lavandula-bg-1 lavandula-mode-line 0.25))
+       (lavandula-hl-2                      (guava-themes--color-interpolation lavandula-bg-1 lavandula-mode-line 0.25))
        (lavandula-shadow                    "#898989")
        (lavandula-tooltip                   "#ffffe0")
        (lavandula-region-1                  "#E4C5B1")

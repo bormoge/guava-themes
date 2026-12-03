@@ -87,7 +87,7 @@
        (solanum-fg-2                      "#c3c3c3")
        (solanum-bg-1                      "#130d1a")
        (solanum-hl-1                      "#27212e")
-       (solanum-hl-2                      (guava-themes-color-interpolation solanum-bg-1 solanum-mode-line 0.25))
+       (solanum-hl-2                      (guava-themes--color-interpolation solanum-bg-1 solanum-mode-line 0.25))
        (solanum-shadow                    "#b3b3b3")
        (solanum-tooltip                   "#ffffe0")
        (solanum-region-1                  "#492b87")

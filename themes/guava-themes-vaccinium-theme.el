@@ -85,7 +85,7 @@
        (vaccinium-fg-2                      "#c3c3c3")
        (vaccinium-bg-1                      "#1c1c26")
        (vaccinium-hl-1                      "#30303a")
-       (vaccinium-hl-2                      (guava-themes-color-interpolation vaccinium-bg-1 vaccinium-mode-line 0.25))
+       (vaccinium-hl-2                      (guava-themes--color-interpolation vaccinium-bg-1 vaccinium-mode-line 0.25))
        (vaccinium-shadow                    "#b3b3b3")
        (vaccinium-tooltip                   "#ffffe0")
        (vaccinium-region-1                  "#1c5367")
