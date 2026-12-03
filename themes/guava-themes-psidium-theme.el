@@ -323,6 +323,8 @@
 
    ;; package
    `(package-status-dependency ((,psidium-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,psidium-class (:foreground ,psidium-success :background ,psidium-hl-2 :extend t))))
+   `(package-mark-delete-line ((,psidium-class (:foreground ,psidium-error :background ,psidium-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,psidium-class (:foreground ,psidium-mode-line :inherit bold))))

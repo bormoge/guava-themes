@@ -322,6 +322,8 @@
 
    ;; package
    `(package-status-dependency ((,petunia-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,petunia-class (:foreground ,petunia-success :background ,petunia-hl-2 :extend t))))
+   `(package-mark-delete-line ((,petunia-class (:foreground ,petunia-error :background ,petunia-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,petunia-class (:foreground ,petunia-mode-line :inherit bold))))

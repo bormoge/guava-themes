@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,lavandula-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,lavandula-class (:foreground ,lavandula-success :background ,lavandula-hl-2 :extend t))))
+   `(package-mark-delete-line ((,lavandula-class (:foreground ,lavandula-error :background ,lavandula-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,lavandula-class (:foreground ,lavandula-mode-line :inherit bold))))

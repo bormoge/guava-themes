@@ -326,6 +326,8 @@
 
    ;; package
    `(package-status-dependency ((,acer-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,acer-class (:foreground ,acer-success :background ,acer-hl-2 :extend t))))
+   `(package-mark-delete-line ((,acer-class (:foreground ,acer-error :background ,acer-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,acer-class (:foreground ,acer-mode-line :inherit bold))))

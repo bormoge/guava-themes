@@ -326,6 +326,8 @@
 
    ;; package
    `(package-status-dependency ((,pyrus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,pyrus-class (:foreground ,pyrus-success :background ,pyrus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,pyrus-class (:foreground ,pyrus-error :background ,pyrus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,pyrus-class (:foreground ,pyrus-mode-line :inherit bold))))

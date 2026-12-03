@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,eucalyptus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,eucalyptus-class (:foreground ,eucalyptus-success :background ,eucalyptus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,eucalyptus-class (:foreground ,eucalyptus-error :background ,eucalyptus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :inherit bold))))

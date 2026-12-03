@@ -326,6 +326,8 @@
 
    ;; package
    `(package-status-dependency ((,malus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,malus-class (:foreground ,malus-success :background ,malus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,malus-class (:foreground ,malus-error :background ,malus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,malus-class (:foreground ,malus-mode-line :inherit bold))))

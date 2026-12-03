@@ -326,6 +326,8 @@
 
    ;; package
    `(package-status-dependency ((,rhododendron-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,rhododendron-class (:foreground ,rhododendron-success :background ,rhododendron-hl-2 :extend t))))
+   `(package-mark-delete-line ((,rhododendron-class (:foreground ,rhododendron-error :background ,rhododendron-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,rhododendron-class (:foreground ,rhododendron-mode-line :inherit bold))))

@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,solanum-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,solanum-class (:foreground ,solanum-success :background ,solanum-hl-2 :extend t))))
+   `(package-mark-delete-line ((,solanum-class (:foreground ,solanum-error :background ,solanum-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,solanum-class (:foreground ,solanum-mode-line :inherit bold))))

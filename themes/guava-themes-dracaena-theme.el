@@ -326,6 +326,8 @@
 
    ;; package
    `(package-status-dependency ((,dracaena-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,dracaena-class (:foreground ,dracaena-success :background ,dracaena-hl-2 :extend t))))
+   `(package-mark-delete-line ((,dracaena-class (:foreground ,dracaena-error :background ,dracaena-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,dracaena-class (:foreground ,dracaena-mode-line :inherit bold))))

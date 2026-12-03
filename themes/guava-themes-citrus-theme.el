@@ -331,6 +331,8 @@
 
    ;; package
    `(package-status-dependency ((,citrus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,citrus-class (:foreground ,citrus-success :background ,citrus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,citrus-class (:foreground ,citrus-error :background ,citrus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,citrus-class (:foreground ,citrus-mode-line :inherit bold))))

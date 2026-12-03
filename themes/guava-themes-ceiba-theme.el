@@ -328,6 +328,8 @@
 
    ;; package
    `(package-status-dependency ((,ceiba-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,ceiba-class (:foreground ,ceiba-success :background ,ceiba-hl-2 :extend t))))
+   `(package-mark-delete-line ((,ceiba-class (:foreground ,ceiba-error :background ,ceiba-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,ceiba-class (:foreground ,ceiba-mode-line :inherit bold))))

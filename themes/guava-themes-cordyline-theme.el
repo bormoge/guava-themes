@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,cordyline-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,cordyline-class (:foreground ,cordyline-success :background ,cordyline-hl-2 :extend t))))
+   `(package-mark-delete-line ((,cordyline-class (:foreground ,cordyline-error :background ,cordyline-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,cordyline-class (:foreground ,cordyline-mode-line :inherit bold))))

@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,ficus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,ficus-class (:foreground ,ficus-success :background ,ficus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,ficus-class (:foreground ,ficus-error :background ,ficus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,ficus-class (:foreground ,ficus-mode-line :inherit bold))))

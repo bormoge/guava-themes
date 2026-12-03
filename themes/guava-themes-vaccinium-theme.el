@@ -323,6 +323,8 @@
 
    ;; package
    `(package-status-dependency ((,vaccinium-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,vaccinium-class (:foreground ,vaccinium-success :background ,vaccinium-hl-2 :extend t))))
+   `(package-mark-delete-line ((,vaccinium-class (:foreground ,vaccinium-error :background ,vaccinium-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,vaccinium-class (:foreground ,vaccinium-mode-line :inherit bold))))

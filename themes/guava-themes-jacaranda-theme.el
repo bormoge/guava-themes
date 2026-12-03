@@ -325,6 +325,8 @@
 
    ;; package
    `(package-status-dependency ((,jacaranda-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,jacaranda-class (:foreground ,jacaranda-success :background ,jacaranda-hl-2 :extend t))))
+   `(package-mark-delete-line ((,jacaranda-class (:foreground ,jacaranda-error :background ,jacaranda-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,jacaranda-class (:foreground ,jacaranda-mode-line :inherit bold))))

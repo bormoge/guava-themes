@@ -327,6 +327,8 @@
 
    ;; package
    `(package-status-dependency ((,rubus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,rubus-class (:foreground ,rubus-success :background ,rubus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,rubus-class (:foreground ,rubus-error :background ,rubus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,rubus-class (:foreground ,rubus-mode-line :inherit bold))))

@@ -330,6 +330,8 @@
 
    ;; package
    `(package-status-dependency ((,prunus-class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,prunus-class (:foreground ,prunus-success :background ,prunus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,prunus-class (:foreground ,prunus-error :background ,prunus-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,prunus-class (:foreground ,prunus-mode-line :inherit bold))))
