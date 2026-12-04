@@ -47,7 +47,7 @@
        (solanum-red-tomato                "#b91f29")
        (solanum-orange                    "#e98c85")
 
-       (solanum-yellow-potato             "#fde8b9")
+       (solanum-yellow-potato             "#e9d4a5")
 
        (solanum-light-green               "#39b982")
        (solanum-alt-light-green           "#61ff96")
