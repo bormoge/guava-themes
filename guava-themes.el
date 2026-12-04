@@ -155,6 +155,22 @@ AMOUNT ranges from 0.0 to 1.0."
         (round (* component 255)))
       interpolated))))
 
+(defun guava-themes--add-offsets-to-hex (hex red green blue)
+  "Add RED, GREEN and BLUE offsets to HEX color.
+HEX color is a string that needs to start with a number sign (#).
+RED, GREEN and BLUE are integers.
+
+This function returns a new hex color as a string, after adding the offsets."
+  (let* ((r (string-to-number (substring hex 1 3) 16))
+         (g (string-to-number (substring hex 3 5) 16))
+         (b (string-to-number (substring hex 5 7) 16))
+         (hex-limiter (lambda (n)
+                        (max 0 (min 255 n)))))
+    (format "#%02x%02x%02x"
+            (funcall hex-limiter (+ r red))
+            (funcall hex-limiter (+ g green))
+            (funcall hex-limiter (+ b blue)))))
+
 
 
 ;;;###autoload
