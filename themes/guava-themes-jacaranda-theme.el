@@ -53,7 +53,7 @@
        (jacaranda-orange                    "#ff9f79")
        (jacaranda-red                       "#af2a36")
 
-       (jacaranda-light-blue                "#73a5eb")
+       (jacaranda-light-blue                "#699be1")
        (jacaranda-blue                      "#4b7dc3")
        (jacaranda-deep-blue                 "#3246e3")
        (jacaranda-cyan                      "#00afaf")
