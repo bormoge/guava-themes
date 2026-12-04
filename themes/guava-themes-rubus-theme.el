@@ -49,7 +49,7 @@
        (rubus-red-pink                  "#c8466e")
        (rubus-orange                    "#ffa07a")
 
-       (rubus-yellow                    "#fde8b9")
+       (rubus-yellow                    "#e9d4a5")
 
        (rubus-light-green               "#4ecd75")
        (rubus-green                     "#1e8264")
