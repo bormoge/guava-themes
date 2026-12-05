@@ -44,25 +44,24 @@
        (eucalyptus-black                     "#000000")
        (eucalyptus-white                     "#FFFFFF")
 
-       (eucalyptus-gray                      "#646464")
-       (eucalyptus-gray-green                "#505a46")
+       (eucalyptus-gray                      "#5a5a5a")
+       (eucalyptus-brown                     "#6e644b")
        (eucalyptus-gray-blue                 "#737887")
 
-       (eucalyptus-green                     "#465f32")
-       (eucalyptus-alt-green                 "#307d0f")
+       (eucalyptus-green                     "#285532")
+       (eucalyptus-alt-green                 "#1c7355")
 
        (eucalyptus-red                       "#82312e")
        (eucalyptus-deep-red                  "#693c50")
 
-       (eucalyptus-light-blue                "#2d8296")
-       (eucalyptus-blue                      "#2327dc")
-       (eucalyptus-deep-blue                 "#46466e")
+       (eucalyptus-light-blue                "#2d7896")
+       (eucalyptus-deep-blue                 "#3c5a96")
        (eucalyptus-alt-deep-blue             "#373c4b")
        (eucalyptus-cyan                      "#007daf")
        (eucalyptus-dark-cyan                 "#005f91")
 
-       (eucalyptus-purple                    "#825a91")
-       (eucalyptus-purple-red                "#874164")
+       (eucalyptus-pink-purple               "#965a7d")
+       (eucalyptus-deep-purple               "#644b6e") ;644b6e,644682
 
        ;; Harmonic colors
        (eucalyptus-complementary-a-0         "#4680DE")
@@ -114,16 +113,16 @@
        (eucalyptus-smerge-base               "#C8C8F0")
 
        (eucalyptus-fl-comment                eucalyptus-green)
-       (eucalyptus-fl-string                 eucalyptus-purple-red)
-       (eucalyptus-fl-keyword                eucalyptus-red)
+       (eucalyptus-fl-string                 eucalyptus-gray)
+       (eucalyptus-fl-keyword                eucalyptus-deep-purple)
        (eucalyptus-fl-builtin                eucalyptus-alt-deep-blue)
-       (eucalyptus-fl-type                   eucalyptus-alt-green)
-       (eucalyptus-fl-function-name          eucalyptus-gray)
-       (eucalyptus-fl-variable-name          eucalyptus-gray-green)
-       (eucalyptus-fl-constant               eucalyptus-light-blue)
+       (eucalyptus-fl-type                   eucalyptus-deep-blue)
+       (eucalyptus-fl-function-name          eucalyptus-alt-green)
+       (eucalyptus-fl-variable-name          eucalyptus-light-blue)
+       (eucalyptus-fl-constant               eucalyptus-red)
        (eucalyptus-fl-warning                eucalyptus-warning)
        (eucalyptus-fl-punctuation            eucalyptus-fg-2)
-       (eucalyptus-fl-negation-char          eucalyptus-purple))
+       (eucalyptus-fl-negation-char          eucalyptus-brown))
 
   (custom-theme-set-faces
    'guava-themes-eucalyptus
@@ -226,10 +225,10 @@
    `(link-visited ((,eucalyptus-class (:foreground ,eucalyptus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue :weight medium))))
-   `(outline-2 ((,eucalyptus-class (:foreground ,eucalyptus-gray :weight medium))))
-   `(outline-3 ((,eucalyptus-class (:foreground ,eucalyptus-red :weight medium))))
-   `(outline-4 ((,eucalyptus-class (:foreground ,eucalyptus-gray-green :weight medium))))
+   `(outline-1 ((,eucalyptus-class (:foreground ,eucalyptus-alt-deep-blue :weight medium))))
+   `(outline-2 ((,eucalyptus-class (:foreground ,eucalyptus-alt-green :weight medium))))
+   `(outline-3 ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue :weight medium))))
+   `(outline-4 ((,eucalyptus-class (:foreground ,eucalyptus-deep-red :weight medium))))
    `(outline-5 ((,eucalyptus-class (:inherit outline-1))))
    `(outline-6 ((,eucalyptus-class (:inherit outline-2))))
    `(outline-7 ((,eucalyptus-class (:inherit outline-3))))
@@ -276,7 +275,7 @@
    `(org-hide ((,eucalyptus-class (:foreground ,eucalyptus-bg-1))))
    `(org-table ((,eucalyptus-class (:foreground ,eucalyptus-alt-deep-blue))))
    `(org-table-header ((,eucalyptus-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,eucalyptus-class (:foreground ,eucalyptus-purple-red))))
+   `(org-date ((,eucalyptus-class (:foreground ,eucalyptus-deep-purple))))
    `(org-date-selected ((,eucalyptus-class (:foreground unspecified :inverse-video t :inherit org-date))))
    `(org-headline-todo ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-2))))
    `(org-headline-done ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-1))))
@@ -362,11 +361,11 @@
    ;; third-party packages
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,eucalyptus-class (:foreground ,eucalyptus-gray-green))))
-   `(elfeed-search-date-face ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue))))
-   `(elfeed-search-feed-face ((,eucalyptus-class (:foreground ,eucalyptus-deep-red))))
+   `(elfeed-search-tag-face ((,eucalyptus-class (:foreground ,eucalyptus-light-blue))))
+   `(elfeed-search-date-face ((,eucalyptus-class (:foreground ,eucalyptus-fg-1))))
+   `(elfeed-search-feed-face ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue))))
    `(elfeed-search-title-face ((,eucalyptus-class (:foreground ,eucalyptus-gray))))
-   `(elfeed-search-unread-title-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-fg-1))))
+   `(elfeed-search-unread-title-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-green))))
    `(elfeed-search-filter-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
    `(elfeed-search-last-update-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
    `(elfeed-search-unread-count-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
