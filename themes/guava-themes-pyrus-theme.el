@@ -87,7 +87,7 @@
        (pyrus-fg-1                      "#6e0000")
        (pyrus-fg-2                      "#b43c3c")
        (pyrus-bg-1                      "#f9fefd")
-       (pyrus-hl-1                      "#e5eae9")
+       (pyrus-hl-1                      (guava-themes--add-offsets-to-hex pyrus-bg-1 -15 -15 -15))
        (pyrus-hl-2                      (guava-themes--color-interpolation pyrus-bg-1 pyrus-mode-line 0.25))
        (pyrus-shadow                    "#898989")
        (pyrus-tooltip                   "#ffffe0")

@@ -88,7 +88,7 @@
        (rubus-fg-1                      "#FFFFFF")
        (rubus-fg-2                      "#c3c3c3")
        (rubus-bg-1                      "#0e1216")
-       (rubus-hl-1                      "#22262a")
+       (rubus-hl-1                      (guava-themes--add-offsets-to-hex rubus-bg-1 15 15 15))
        (rubus-hl-2                      (guava-themes--color-interpolation rubus-bg-1 rubus-mode-line 0.25))
        (rubus-shadow                    "#b3b3b3")
        (rubus-tooltip                   "#ffffe0")

@@ -87,7 +87,7 @@
        (acer-fg-1                      "#000000")
        (acer-fg-2                      "#3c3c3c")
        (acer-bg-1                      "#f0bb78")
-       (acer-hl-1                      "#ffca87")
+       (acer-hl-1                      (guava-themes--add-offsets-to-hex acer-bg-1 15 15 15))
        (acer-hl-2                      (guava-themes--color-interpolation acer-bg-1 acer-mode-line 0.25))
        (acer-shadow                    "#717171")
        (acer-tooltip                   "#ffffe0")

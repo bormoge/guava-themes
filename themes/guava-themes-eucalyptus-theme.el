@@ -86,7 +86,7 @@
        (eucalyptus-fg-1                      "#2d3241")
        (eucalyptus-fg-2                      "#696e7d")
        (eucalyptus-bg-1                      "#a5aa96")
-       (eucalyptus-hl-1                      "#9ba08c")
+       (eucalyptus-hl-1                      (guava-themes--add-offsets-to-hex eucalyptus-bg-1 -15 -15 -15))
        (eucalyptus-hl-2                      (guava-themes--color-interpolation eucalyptus-bg-1 eucalyptus-mode-line 0.15))
        (eucalyptus-shadow                    "#717171")
        (eucalyptus-tooltip                   "#ffffe0")

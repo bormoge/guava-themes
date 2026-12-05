@@ -92,7 +92,7 @@
        (citrus-fg-1                      "#000000")
        (citrus-fg-2                      "#3c3c3c")
        (citrus-bg-1                      "#edf2ed")
-       (citrus-hl-1                      "#d9ded9")
+       (citrus-hl-1                      (guava-themes--add-offsets-to-hex citrus-bg-1 -20 -20 -20))
        (citrus-hl-2                      (guava-themes--color-interpolation citrus-bg-1 citrus-mode-line 0.25))
        (citrus-shadow                    "#6b6b6b")
        (citrus-tooltip                   "#ffffe0")

@@ -87,7 +87,7 @@
        (malus-fg-1                      "#fafbb7")
        (malus-fg-2                      "#bebf7b")
        (malus-bg-1                      "#1e0910")
-       (malus-hl-1                      "#321d24")
+       (malus-hl-1                      (guava-themes--add-offsets-to-hex malus-bg-1 20 20 20))
        (malus-hl-2                      (guava-themes--color-interpolation malus-bg-1 malus-mode-line 0.25))
        (malus-shadow                    "#b3b3b3")
        (malus-tooltip                   "#ffffe0")

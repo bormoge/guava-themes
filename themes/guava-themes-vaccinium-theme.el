@@ -48,7 +48,7 @@
        (vaccinium-pink                      "#cb7cd3")
        (vaccinium-orange                    "#ffa07a")
 
-       (vaccinium-yellow                    "#fde8b9")
+       ;; (vaccinium-yellow                    "#fde8b9")
 
        (vaccinium-light-green               "#41aa64")
        (vaccinium-green-forest              "#006e41")
@@ -84,7 +84,7 @@
        (vaccinium-fg-1                      "#FFFFFF")
        (vaccinium-fg-2                      "#c3c3c3")
        (vaccinium-bg-1                      "#1c1c26")
-       (vaccinium-hl-1                      "#30303a")
+       (vaccinium-hl-1                      (guava-themes--add-offsets-to-hex vaccinium-bg-1 15 15 15))
        (vaccinium-hl-2                      (guava-themes--color-interpolation vaccinium-bg-1 vaccinium-mode-line 0.25))
        (vaccinium-shadow                    "#b3b3b3")
        (vaccinium-tooltip                   "#ffffe0")

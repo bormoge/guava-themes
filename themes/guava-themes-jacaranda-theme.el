@@ -86,7 +86,7 @@
        (jacaranda-fg-1                      "#000000")
        (jacaranda-fg-2                      "#3c3c3c")
        (jacaranda-bg-1                      "#e9d9f9")
-       (jacaranda-hl-1                      "#d5c5e5")
+       (jacaranda-hl-1                      (guava-themes--add-offsets-to-hex jacaranda-bg-1 -20 -20 -20))
        (jacaranda-hl-2                      (guava-themes--color-interpolation jacaranda-bg-1 jacaranda-mode-line 0.20))
        (jacaranda-shadow                    "#898989")
        (jacaranda-tooltip                   "#ffffe0")

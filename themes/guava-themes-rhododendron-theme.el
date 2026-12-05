@@ -87,7 +87,7 @@
        (rhododendron-fg-1                      "#000000")
        (rhododendron-fg-2                      "#3c3c3c")
        (rhododendron-bg-1                      "#e8c7e3")
-       (rhododendron-hl-1                      "#d4b3cf")
+       (rhododendron-hl-1                      (guava-themes--add-offsets-to-hex rhododendron-bg-1 -20 -20 -20))
        (rhododendron-hl-2                      (guava-themes--color-interpolation rhododendron-bg-1 rhododendron-mode-line 0.15))
        (rhododendron-shadow                    "#898989")
        (rhododendron-tooltip                   "#ffffe0")

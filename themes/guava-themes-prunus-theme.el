@@ -91,7 +91,7 @@
        (prunus-fg-1                      "#ebafc8")
        (prunus-fg-2                      "#af738c")
        (prunus-bg-1                      "#190f05")
-       (prunus-hl-1                      "#2d2319")
+       (prunus-hl-1                      (guava-themes--add-offsets-to-hex prunus-bg-1 20 20 20))
        (prunus-hl-2                      (guava-themes--color-interpolation prunus-bg-1 prunus-mode-line 0.35))
        (prunus-shadow                    "#b3b3b3")
        (prunus-tooltip                   "#ffffe0")

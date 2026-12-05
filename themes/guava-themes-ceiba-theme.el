@@ -89,7 +89,7 @@
        (ceiba-fg-1                      "#000000")
        (ceiba-fg-2                      "#3c3c3c")
        (ceiba-bg-1                      "#bab49e")
-       (ceiba-hl-1                      "#a6a08a")
+       (ceiba-hl-1                      (guava-themes--add-offsets-to-hex ceiba-bg-1 -20 -20 -20))
        (ceiba-hl-2                      (guava-themes--color-interpolation ceiba-bg-1 ceiba-mode-line 0.25))
        (ceiba-shadow                    "#7f7f7f")
        (ceiba-tooltip                   "#ffffe0")

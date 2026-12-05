@@ -83,7 +83,7 @@
        (petunia-fg-1                      "#FFFFFF")
        (petunia-fg-2                      "#c3c3c3")
        (petunia-bg-1                      "#000000")
-       (petunia-hl-1                      "#1e1e1e")
+       (petunia-hl-1                      (guava-themes--add-offsets-to-hex petunia-bg-1 30 30 30))
        (petunia-hl-2                      (guava-themes--color-interpolation petunia-bg-1 petunia-mode-line 0.35))
        (petunia-shadow                    "#b3b3b3")
        (petunia-tooltip                   "#ffffe0")
