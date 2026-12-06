@@ -41,92 +41,92 @@
        (class '((class color) (min-colors 257)))
 
        ;; Effective colors
-       (ceiba-black                     "#000000")
-       (ceiba-white                     "#FFFFFF")
+       (gt-black                     "#000000")
+       (gt-white                     "#FFFFFF")
 
-       (ceiba-light-green               "#64786e")
-       (ceiba-green                     "#5b6452")
-       (ceiba-deep-green                "#2b5535")
-       (ceiba-green-forest              "#006441")
-       (ceiba-green-blue                "#11645a")
+       (gt-light-green               "#64786e")
+       (gt-green                     "#5b6452")
+       (gt-deep-green                "#2b5535")
+       (gt-green-forest              "#006441")
+       (gt-green-blue                "#11645a")
 
-       (ceiba-light-orange              "#f1a147")
-       (ceiba-orange                    "#ca6f39")
-       (ceiba-deep-orange               "#a85639")
+       (gt-light-orange              "#f1a147")
+       (gt-orange                    "#ca6f39")
+       (gt-deep-orange               "#a85639")
 
-       (ceiba-blue                      "#2327dc")
-       (ceiba-alt-blue                  "#2268a7")
-       (ceiba-cyan                      "#008787")
-       (ceiba-dark-cyan                 "#005f5f")
+       (gt-blue                      "#2327dc")
+       (gt-alt-blue                  "#2268a7")
+       (gt-cyan                      "#008787")
+       (gt-dark-cyan                 "#005f5f")
 
-       (ceiba-light-purple              "#bec8ff")
-       (ceiba-purple                    "#4e466d")
-       (ceiba-purple-red                "#762362")
+       (gt-light-purple              "#bec8ff")
+       (gt-purple                    "#4e466d")
+       (gt-purple-red                "#762362")
 
-       (ceiba-brown                     "#6d4b30")
-       (ceiba-alt-brown                 "#826e51")
-       (ceiba-brown-wood                "#53453d")
+       (gt-brown                     "#6d4b30")
+       (gt-alt-brown                 "#826e51")
+       (gt-brown-wood                "#53453d")
 
        ;; Harmonic colors
-       (ceiba-complementary-a-0         "#4680DE")
-       (ceiba-complementary-a-1         "#DE4680")
+       (gt-complementary-a-0         "#4680DE")
+       (gt-complementary-a-1         "#DE4680")
 
-       (ceiba-tetradic-a-0              "#aa98aa")
-       (ceiba-tetradic-a-1              "#AAA198")
-       (ceiba-tetradic-a-2              "#98AA98")
-       (ceiba-tetradic-a-3              "#98A1AA")
+       (gt-tetradic-a-0              "#aa98aa")
+       (gt-tetradic-a-1              "#AAA198")
+       (gt-tetradic-a-2              "#98AA98")
+       (gt-tetradic-a-3              "#98A1AA")
 
-       (ceiba-tetradic-b-0              "#803C96")
-       (ceiba-tetradic-b-1              "#53963C")
-       (ceiba-tetradic-b-2              "#96533C")
-       (ceiba-tetradic-b-3              "#3C8096")
+       (gt-tetradic-b-0              "#803C96")
+       (gt-tetradic-b-1              "#53963C")
+       (gt-tetradic-b-2              "#96533C")
+       (gt-tetradic-b-3              "#3C8096")
 
        ;; Symbolic colors
-       (ceiba-mode-line                 ceiba-green)
-       (ceiba-mode-line-inactive        ceiba-alt-brown)
-       (ceiba-mode-line-modified        ceiba-tetradic-a-0)
+       (gt-mode-line                 gt-green)
+       (gt-mode-line-inactive        gt-alt-brown)
+       (gt-mode-line-modified        gt-tetradic-a-0)
 
-       (ceiba-fg-1                      "#000000")
-       (ceiba-fg-2                      "#3c3c3c")
-       (ceiba-bg-1                      "#bab49e")
-       (ceiba-hl-1                      (guava-themes--add-offsets-to-hex ceiba-bg-1 -20 -20 -20))
-       (ceiba-hl-2                      (guava-themes--color-interpolation ceiba-bg-1 ceiba-mode-line 0.25))
-       (ceiba-shadow                    "#7f7f7f")
-       (ceiba-tooltip                   "#ffffe0")
-       (ceiba-region-1                  "#a08c6e")
-       (ceiba-region-2                  "#798585")
-       (ceiba-paren                     ceiba-mode-line)
-       (ceiba-bell                      "#786678")
+       (gt-fg-1                      "#000000")
+       (gt-fg-2                      "#3c3c3c")
+       (gt-bg-1                      "#bab49e")
+       (gt-hl-1                      (guava-themes--add-offsets-to-hex gt-bg-1 -20 -20 -20))
+       (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line 0.25))
+       (gt-shadow                    "#7f7f7f")
+       (gt-tooltip                   "#ffffe0")
+       (gt-region-1                  "#a08c6e")
+       (gt-region-2                  "#798585")
+       (gt-paren                     gt-mode-line)
+       (gt-bell                      "#786678")
 
-       (ceiba-tab-1                     ceiba-mode-line)
-       (ceiba-tab-2                     ceiba-mode-line-inactive)
-       (ceiba-tab-3                     "#a08c6e")
+       (gt-tab-1                     gt-mode-line)
+       (gt-tab-2                     gt-mode-line-inactive)
+       (gt-tab-3                     "#a08c6e")
 
-       (ceiba-error                     "#ff0000")
-       (ceiba-warning                   "#f6c911")
-       (ceiba-success                   "#1ea01e")
-       (ceiba-change                    "#2327dc")
+       (gt-error                     "#ff0000")
+       (gt-warning                   "#f6c911")
+       (gt-success                   "#1ea01e")
+       (gt-change                    "#2327dc")
 
-       (ceiba-diff-added                "#c8f0c8")
-       (ceiba-diff-removed              "#f0c8c8")
-       (ceiba-diff-refine-added         "#78f078")
-       (ceiba-diff-refine-removed       "#f07878")
-       (ceiba-diff-header               "#b4b4b4")
-       (ceiba-diff-file-header          "#8c8c8c")
-       (ceiba-diff-context              "#dcdcdc")
-       (ceiba-smerge-base               "#C8C8F0")
+       (gt-diff-added                "#c8f0c8")
+       (gt-diff-removed              "#f0c8c8")
+       (gt-diff-refine-added         "#78f078")
+       (gt-diff-refine-removed       "#f07878")
+       (gt-diff-header               "#b4b4b4")
+       (gt-diff-file-header          "#8c8c8c")
+       (gt-diff-context              "#dcdcdc")
+       (gt-smerge-base               "#C8C8F0")
 
-       (ceiba-fl-comment                ceiba-deep-green)
-       (ceiba-fl-string                 ceiba-brown)
-       (ceiba-fl-keyword                ceiba-purple)
-       (ceiba-fl-builtin                ceiba-green)
-       (ceiba-fl-type                   ceiba-green-blue)
-       (ceiba-fl-function-name          ceiba-brown-wood)
-       (ceiba-fl-variable-name          ceiba-alt-blue)
-       (ceiba-fl-constant               ceiba-deep-orange)
-       (ceiba-fl-warning                ceiba-warning)
-       (ceiba-fl-punctuation            ceiba-fg-2)
-       (ceiba-fl-negation-char          ceiba-orange))
+       (gt-fl-comment                gt-deep-green)
+       (gt-fl-string                 gt-brown)
+       (gt-fl-keyword                gt-purple)
+       (gt-fl-builtin                gt-green)
+       (gt-fl-type                   gt-green-blue)
+       (gt-fl-function-name          gt-brown-wood)
+       (gt-fl-variable-name          gt-alt-blue)
+       (gt-fl-constant               gt-deep-orange)
+       (gt-fl-warning                gt-warning)
+       (gt-fl-punctuation            gt-fg-2)
+       (gt-fl-negation-char          gt-orange))
 
   (custom-theme-set-faces
    'guava-themes-ceiba
@@ -134,127 +134,127 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-bg-1))))
+   `(default ((,class (:foreground ,gt-fg-1 :background ,gt-bg-1))))
 
    ;; error, warning, success
-   `(error ((,class (:foreground ,ceiba-error :weight bold))))
-   `(warning ((,class (:foreground ,ceiba-warning :weight bold))))
-   `(success ((,class (:foreground ,ceiba-success :weight bold))))
+   `(error ((,class (:foreground ,gt-error :weight bold))))
+   `(warning ((,class (:foreground ,gt-warning :weight bold))))
+   `(success ((,class (:foreground ,gt-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,class (:background ,ceiba-hl-1))))
+   `(highlight ((,class (:background ,gt-hl-1))))
 
    ;; shadow
-   `(shadow ((,class (:foreground ,ceiba-shadow))))
+   `(shadow ((,class (:foreground ,gt-shadow))))
 
    ;; tooltip
-   `(tooltip ((,class (:weight bold :foreground ,ceiba-black :background ,ceiba-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,gt-black :background ,gt-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,class (:background ,ceiba-region-1 :extend t))))
-   `(secondary-selection ((,class (:background ,ceiba-region-2 :extend t))))
+   `(region ((,class (:background ,gt-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,gt-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,class (:foreground ,ceiba-fl-comment :weight medium))))
-   `(font-lock-string-face ((,class (:foreground ,ceiba-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,class (:foreground ,ceiba-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,class (:foreground ,ceiba-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,class (:foreground ,ceiba-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,class (:foreground ,ceiba-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,class (:foreground ,ceiba-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,class (:foreground ,ceiba-fl-constant :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,gt-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,gt-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,gt-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,gt-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,gt-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,gt-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,gt-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,gt-fl-constant :weight medium))))
    `(font-lock-warning-face ((,class (:inherit warning))))
-   `(font-lock-punctuation-face ((,class (:foreground ,ceiba-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,class (:foreground ,ceiba-fl-negation-char :weight medium))))
+   `(font-lock-punctuation-face ((,class (:foreground ,gt-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,gt-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,class (:foreground ,ceiba-white :background ,ceiba-mode-line))))
+   `(cursor ((,class (:foreground ,gt-white :background ,gt-mode-line))))
 
    ;; fringe
-   `(fringe ((,class (:foreground ,ceiba-fl-builtin :background ,ceiba-bg-1))))
+   `(fringe ((,class (:foreground ,gt-fl-builtin :background ,gt-bg-1))))
 
    ;; line-number
-   `(line-number ((,class (:foreground ,ceiba-fg-1 :inherit default))))
-   `(line-number-current-line ((,class (:foreground ,ceiba-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,class (:foreground ,ceiba-white :background ,ceiba-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,gt-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,gt-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,class (:foreground ,ceiba-white :background ,ceiba-mode-line
+   `(mode-line ((,class (:foreground ,gt-white :background ,gt-mode-line
                                            :box ,(if guava-themes-boxed-mode-line
                                                      '(:line-width -1 :style released-button)
                                                    'unspecified)))))
-   `(mode-line-inactive ((,class (:background ,ceiba-mode-line-inactive :inherit mode-line))))
+   `(mode-line-inactive ((,class (:background ,gt-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,class (:weight bold))))
    `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,class (:weight bold :foreground ,ceiba-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,gt-mode-line))))
 
    ;; borders
-   `(vertical-border ((,class (:foreground ,ceiba-mode-line))))
+   `(vertical-border ((,class (:foreground ,gt-mode-line))))
 
    ;; header-line
-   `(header-line ((,class (:background ,ceiba-tab-1 :inherit mode-line))))
-   `(which-func ((,class (:weight bold :foreground ,ceiba-mode-line-modified))))
+   `(header-line ((,class (:background ,gt-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,class (:foreground ,ceiba-white :background ,ceiba-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,class (:foreground ,ceiba-white :background ,ceiba-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,class (:foreground ,ceiba-white :background ,ceiba-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,class (:foreground ,ceiba-white :background ,ceiba-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,class (:foreground ,ceiba-mode-line-modified :weight bold))))
+   `(tab-line ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-modified :weight bold))))
    `(tab-line-tab-special ((,class (:slant italic :weight bold))))
    `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,class (:foreground ,ceiba-bg-1 :background ,ceiba-paren))))
-   `(show-paren-mismatch ((,class (:background ,ceiba-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,gt-bg-1 :background ,gt-paren))))
+   `(show-paren-mismatch ((,class (:background ,gt-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,class (:background ,ceiba-error))))
+   `(trailing-whitespace ((,class (:background ,gt-error))))
 
    ;; links
-   `(link ((,class (:foreground ,ceiba-cyan :underline t :weight bold))))
-   `(link-visited ((,class (:foreground ,ceiba-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,gt-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,gt-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,class (:foreground ,ceiba-alt-blue :weight medium))))
-   `(outline-2 ((,class (:foreground ,ceiba-purple-red :weight medium))))
-   `(outline-3 ((,class (:foreground ,ceiba-green-blue :weight medium))))
-   `(outline-4 ((,class (:foreground ,ceiba-purple :weight medium))))
+   `(outline-1 ((,class (:foreground ,gt-alt-blue :weight medium))))
+   `(outline-2 ((,class (:foreground ,gt-purple-red :weight medium))))
+   `(outline-3 ((,class (:foreground ,gt-green-blue :weight medium))))
+   `(outline-4 ((,class (:foreground ,gt-purple :weight medium))))
    `(outline-5 ((,class (:inherit outline-1))))
    `(outline-6 ((,class (:inherit outline-2))))
    `(outline-7 ((,class (:inherit outline-3))))
    `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,class (:foreground ,ceiba-cyan))))
+   `(homoglyph ((,class (:foreground ,gt-cyan))))
    `(escape-glyph ((,class (:inherit homoglyph))))
    `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
    `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,class (:background ,ceiba-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,gt-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,class (:foreground ,ceiba-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,gt-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,class (:foreground ,ceiba-black :background ,ceiba-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,class (:foreground ,ceiba-black :background ,ceiba-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,class (:foreground ,ceiba-black :background ,ceiba-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,class (:foreground ,ceiba-black :background ,ceiba-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,class (:foreground ,ceiba-black :background ,ceiba-diff-header :extend t))))
-   `(diff-file-header ((,class (:weight bold :foreground ,ceiba-black :background ,ceiba-diff-file-header :extend t))))
-   `(diff-context ((,class (:foreground ,ceiba-black :background ,ceiba-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,gt-black :background ,gt-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,gt-black :background ,gt-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,gt-black :background ,gt-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,gt-black :background ,gt-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,gt-black :background ,gt-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,gt-black :background ,gt-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,gt-black :background ,gt-diff-context :extend t))))
 
    ;; smerge
    `(smerge-lower ((,class (:extend t :inherit diff-added))))
@@ -262,121 +262,121 @@
    `(smerge-markers ((,class (:extend t :inherit diff-context))))
    `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
    `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,class (:foreground ,ceiba-black :background ,ceiba-smerge-base :extend t))))
+   `(smerge-base ((,class (:foreground ,gt-black :background ,gt-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,class (:weight medium :background ,ceiba-hl-2 :inherit highlight))))
-   `(completions-common-part ((,class (:foreground ,ceiba-change :weight bold))))
-   `(completions-first-difference ((,class (:foreground ,ceiba-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,gt-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,gt-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,gt-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,class (:foreground ,ceiba-error :weight bold))))
-   `(org-done ((,class (:foreground ,ceiba-success :weight bold))))
-   `(org-hide ((,class (:foreground ,ceiba-bg-1))))
-   `(org-table ((,class (:foreground ,ceiba-brown-wood))))
+   `(org-todo ((,class (:foreground ,gt-error :weight bold))))
+   `(org-done ((,class (:foreground ,gt-success :weight bold))))
+   `(org-hide ((,class (:foreground ,gt-bg-1))))
+   `(org-table ((,class (:foreground ,gt-brown-wood))))
    `(org-table-header ((,class (:inverse-video t :inherit org-table))))
-   `(org-date ((,class (:foreground ,ceiba-orange))))
+   `(org-date ((,class (:foreground ,gt-orange))))
    `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,class (:foreground ,ceiba-tetradic-b-2))))
-   `(org-headline-done ((,class (:foreground ,ceiba-tetradic-b-1))))
+   `(org-headline-todo ((,class (:foreground ,gt-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,gt-tetradic-b-1))))
    `(org-document-title ((,class (:inherit font-lock-keyword-face))))
    `(org-document-info-keyword ((,class (:inherit shadow))))
    `(org-meta-line ((,class (:inherit font-lock-comment-face))))
    `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,class (:foreground ,ceiba-tab-3))))
+   `(window-divider ((,class (:foreground ,gt-tab-3))))
    `(window-divider-first-pixel ((,class (:inherit window-divider))))
    `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-2))))
-   `(isearch-fail ((,class (:foreground ,ceiba-white :background ,ceiba-error))))
-   `(lazy-highlight ((,class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-3))))
-   `(isearch-group-1 ((,class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-0))))
-   `(isearch-group-2 ((,class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,gt-white :background ,gt-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,gt-white :background ,gt-error))))
+   `(lazy-highlight ((,class (:foreground ,gt-white :background ,gt-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
    `(query-replace ((,class (:inherit isearch))))
    `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,class (:background ,ceiba-tetradic-b-0 :foreground ,ceiba-white))))
-   `(reb-match-1 ((,class (:background ,ceiba-tetradic-b-1 :foreground ,ceiba-white))))
-   `(reb-match-2 ((,class (:background ,ceiba-tetradic-b-2 :foreground ,ceiba-white))))
-   `(reb-match-3 ((,class (:background ,ceiba-tetradic-b-3 :foreground ,ceiba-white))))
+   `(reb-match-0 ((,class (:background ,gt-tetradic-b-0 :foreground ,gt-white))))
+   `(reb-match-1 ((,class (:background ,gt-tetradic-b-1 :foreground ,gt-white))))
+   `(reb-match-2 ((,class (:background ,gt-tetradic-b-2 :foreground ,gt-white))))
+   `(reb-match-3 ((,class (:background ,gt-tetradic-b-3 :foreground ,gt-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,class (:foreground ,ceiba-white :background ,ceiba-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,class (:foreground ,ceiba-white :background ,ceiba-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,class (:foreground ,ceiba-white :background ,ceiba-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,class (:foreground ,ceiba-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,class (:foreground ,ceiba-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,class (:background ,ceiba-tab-3))))
-   `(custom-variable-tag ((,class (:weight bold :foreground ,ceiba-tab-2))))
+   `(custom-button ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,gt-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,gt-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,gt-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,gt-tab-2))))
    `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,class (:foreground ,ceiba-fl-keyword))))
+   `(custom-state ((,class (:foreground ,gt-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,class (:background ,ceiba-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,class (:background ,ceiba-tab-3))))
+   `(widget-field ((,class (:background ,gt-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,gt-tab-3))))
 
    ;; package
    `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,class (:foreground ,ceiba-success :background ,ceiba-hl-2 :extend t))))
-   `(package-mark-delete-line ((,class (:foreground ,ceiba-error :background ,ceiba-hl-2 :extend t))))
+   `(package-mark-install-line ((,class (:foreground ,gt-success :background ,gt-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,gt-error :background ,gt-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,class (:foreground ,ceiba-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,gt-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,class (:foreground ,ceiba-mode-line :distant-foreground unspecified))))
+   `(bookmark-face ((,class (:foreground ,gt-mode-line :distant-foreground unspecified))))
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,class (:underline (:style wave :color ,ceiba-success)))))
-   `(flymake-warning ((,class (:underline (:style wave :color ,ceiba-warning)))))
-   `(flymake-error ((,class (:underline (:style wave :color ,ceiba-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,gt-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,gt-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,gt-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,class (:weight bold :foreground ,ceiba-success))))
-   `(eww-invalid-certificate ((,class (:weight bold :foreground ,ceiba-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,gt-fg-1 :background ,gt-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,gt-fg-1 :background ,gt-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,gt-fg-1 :background ,gt-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,gt-fg-1 :background ,gt-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-tab-3 :box (:line-width 1 :color ,ceiba-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1 :color ,gt-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,class (:foreground ,ceiba-white :background ,ceiba-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,gt-white :background ,gt-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,class (:foreground ,ceiba-shadow :background ,ceiba-change))))
-   `(diff-hl-insert ((,class (:foreground ,ceiba-shadow :background ,ceiba-success))))
-   `(diff-hl-delete ((,class (:foreground ,ceiba-shadow :background ,ceiba-error))))
+   `(diff-hl-change ((,class (:foreground ,gt-shadow :background ,gt-change))))
+   `(diff-hl-insert ((,class (:foreground ,gt-shadow :background ,gt-success))))
+   `(diff-hl-delete ((,class (:foreground ,gt-shadow :background ,gt-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,class (:foreground ,ceiba-alt-blue))))
-   `(elfeed-search-date-face ((,class (:foreground ,ceiba-brown-wood))))
-   `(elfeed-search-feed-face ((,class (:foreground ,ceiba-green-blue))))
-   `(elfeed-search-title-face ((,class (:foreground ,ceiba-light-green))))
-   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,ceiba-deep-green))))
-   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,ceiba-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,ceiba-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,ceiba-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,gt-alt-blue))))
+   `(elfeed-search-date-face ((,class (:foreground ,gt-brown-wood))))
+   `(elfeed-search-feed-face ((,class (:foreground ,gt-green-blue))))
+   `(elfeed-search-title-face ((,class (:foreground ,gt-light-green))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,gt-deep-green))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
 
    `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
    `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
@@ -385,39 +385,39 @@
    `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
    `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,class (:foreground ,ceiba-success))))
-   `(elfeed-log-debug-level-face ((,class (:foreground ,ceiba-change))))
-   `(elfeed-log-warn-level-face ((,class (:foreground ,ceiba-warning))))
-   `(elfeed-log-error-level-face ((,class (:foreground ,ceiba-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,gt-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,gt-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,gt-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,gt-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,class (:foreground ,ceiba-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,class (:foreground ,ceiba-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,class (:foreground ,ceiba-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,class (:foreground ,ceiba-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,ceiba-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,class (:foreground ,ceiba-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,class (:foreground ,ceiba-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,gt-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,gt-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-bg-1))))
-   `(corfu-current ((,class (:weight medium :background ,ceiba-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,class (:background ,ceiba-shadow))))
-   `(corfu-border ((,class (:background ,ceiba-shadow))))
+   `(corfu-default ((,class (:foreground ,gt-fg-1 :background ,gt-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,gt-shadow))))
+   `(corfu-border ((,class (:background ,gt-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,class (:foreground ,ceiba-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,class (:foreground ,ceiba-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,class (:foreground ,ceiba-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,class (:foreground ,ceiba-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,gt-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,gt-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,gt-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,gt-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,class (:foreground ,ceiba-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,class (:foreground ,ceiba-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,gt-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,gt-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
    `(envrc-mode-line-error-face ((,class (:inherit error))))
@@ -427,17 +427,17 @@
    `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,class (:weight bold :background ,ceiba-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,gt-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,class (:foreground ,ceiba-white :background ,ceiba-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,gt-white :background ,gt-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,class (:foreground ,ceiba-fg-1 :background ,ceiba-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,gt-fg-1 :background ,gt-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,class (:weight bold))))
-   `(keycast-key ((,class (:foreground ,ceiba-white :background ,ceiba-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-key ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion

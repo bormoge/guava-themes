@@ -41,87 +41,87 @@
        (class '((class color) (min-colors 257)))
 
        ;; Effective colors
-       (psidium-black                     "#000000")
-       (psidium-white                     "#FFFFFF")
+       (gt-black                     "#000000")
+       (gt-white                     "#FFFFFF")
 
-       (psidium-green                     "#599b48")
-       (psidium-light-green               "#28bb6b")
-       (psidium-guava-green               "#9ab920")
-       (psidium-deep-green                "#097d2c")
+       (gt-green                     "#599b48")
+       (gt-light-green               "#28bb6b")
+       (gt-guava-green               "#9ab920")
+       (gt-deep-green                "#097d2c")
 
-       (psidium-red-orange                "#cd605f")
-       (psidium-red                       "#c1153b")
-       (psidium-pink                      "#F8767C")
+       (gt-red-orange                "#cd605f")
+       (gt-red                       "#c1153b")
+       (gt-pink                      "#F8767C")
 
-       (psidium-brown                     "#785f46")
+       (gt-brown                     "#785f46")
 
-       (psidium-blue                      "#2a4ad9")
-       (psidium-deep-blue                 "#483d8b")
-       (psidium-cyan                      "#00afaf")
-       (psidium-dark-cyan                 "#006969")
+       (gt-blue                      "#2a4ad9")
+       (gt-deep-blue                 "#483d8b")
+       (gt-cyan                      "#00afaf")
+       (gt-dark-cyan                 "#006969")
 
-       (psidium-purple                    "#812db2")
+       (gt-purple                    "#812db2")
 
        ;; Harmonic colors
-       (psidium-complementary-a-0         "#4680DE")
-       (psidium-complementary-a-1         "#DE4680")
+       (gt-complementary-a-0         "#4680DE")
+       (gt-complementary-a-1         "#DE4680")
 
-       (psidium-tetradic-a-0              "#F8EDC6")
-       (psidium-tetradic-a-1              "#F8C6EA")
-       (psidium-tetradic-a-2              "#C6D1F8")
-       (psidium-tetradic-a-3              "#C6F8D4")
+       (gt-tetradic-a-0              "#F8EDC6")
+       (gt-tetradic-a-1              "#F8C6EA")
+       (gt-tetradic-a-2              "#C6D1F8")
+       (gt-tetradic-a-3              "#C6F8D4")
 
-       (psidium-tetradic-b-0              "#B54EBC")
-       (psidium-tetradic-b-1              "#55BC4E")
-       (psidium-tetradic-b-2              "#BC7E4E")
-       (psidium-tetradic-b-3              "#4E8CBC")
+       (gt-tetradic-b-0              "#B54EBC")
+       (gt-tetradic-b-1              "#55BC4E")
+       (gt-tetradic-b-2              "#BC7E4E")
+       (gt-tetradic-b-3              "#4E8CBC")
 
        ;; Symbolic colors
-       (psidium-mode-line                 psidium-pink)
-       (psidium-mode-line-inactive        psidium-guava-green)
-       (psidium-mode-line-modified        psidium-tetradic-a-0)
+       (gt-mode-line                 gt-pink)
+       (gt-mode-line-inactive        gt-guava-green)
+       (gt-mode-line-modified        gt-tetradic-a-0)
 
-       (psidium-fg-1                      "#000000")
-       (psidium-fg-2                      "#3c3c3c")
-       (psidium-bg-1                      "#F1EECE")
-       (psidium-hl-1                      (guava-themes--add-offsets-to-hex psidium-bg-1 -20 -20 -20))
-       (psidium-hl-2                      (guava-themes--color-interpolation psidium-bg-1 psidium-mode-line 0.25))
-       (psidium-shadow                    "#7f7f7f")
-       (psidium-tooltip                   "#ffffe0")
-       (psidium-region-1                  "#ffbe9b")
-       (psidium-region-2                  "#8cb4d1")
-       (psidium-paren                     psidium-mode-line)
-       (psidium-bell                      "#76BEF8")
+       (gt-fg-1                      "#000000")
+       (gt-fg-2                      "#3c3c3c")
+       (gt-bg-1                      "#F1EECE")
+       (gt-hl-1                      (guava-themes--add-offsets-to-hex gt-bg-1 -20 -20 -20))
+       (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line 0.25))
+       (gt-shadow                    "#7f7f7f")
+       (gt-tooltip                   "#ffffe0")
+       (gt-region-1                  "#ffbe9b")
+       (gt-region-2                  "#8cb4d1")
+       (gt-paren                     gt-mode-line)
+       (gt-bell                      "#76BEF8")
 
-       (psidium-tab-1                     psidium-mode-line)
-       (psidium-tab-2                     psidium-mode-line-inactive)
-       (psidium-tab-3                     "#aecd34")
+       (gt-tab-1                     gt-mode-line)
+       (gt-tab-2                     gt-mode-line-inactive)
+       (gt-tab-3                     "#aecd34")
 
-       (psidium-error                     "#FF0000")
-       (psidium-warning                   "#d6c800")
-       (psidium-success                   "#228B22")
-       (psidium-change                    "#2a4ad9")
+       (gt-error                     "#FF0000")
+       (gt-warning                   "#d6c800")
+       (gt-success                   "#228B22")
+       (gt-change                    "#2a4ad9")
 
-       (psidium-diff-added                "#c8f0c8")
-       (psidium-diff-removed              "#f0c8c8")
-       (psidium-diff-refine-added         "#78f078")
-       (psidium-diff-refine-removed       "#f07878")
-       (psidium-diff-header               "#b4b4b4")
-       (psidium-diff-file-header          "#8c8c8c")
-       (psidium-diff-context              "#dcdcdc")
-       (psidium-smerge-base               "#C8C8F0")
+       (gt-diff-added                "#c8f0c8")
+       (gt-diff-removed              "#f0c8c8")
+       (gt-diff-refine-added         "#78f078")
+       (gt-diff-refine-removed       "#f07878")
+       (gt-diff-header               "#b4b4b4")
+       (gt-diff-file-header          "#8c8c8c")
+       (gt-diff-context              "#dcdcdc")
+       (gt-smerge-base               "#C8C8F0")
 
-       (psidium-fl-comment                psidium-green)
-       (psidium-fl-string                 psidium-brown)
-       (psidium-fl-keyword                psidium-red)
-       (psidium-fl-builtin                psidium-pink)
-       (psidium-fl-type                   psidium-deep-green)
-       (psidium-fl-function-name          psidium-light-green)
-       (psidium-fl-variable-name          psidium-purple)
-       (psidium-fl-constant               psidium-blue)
-       (psidium-fl-warning                psidium-warning)
-       (psidium-fl-punctuation            psidium-fg-2)
-       (psidium-fl-negation-char          psidium-deep-blue))
+       (gt-fl-comment                gt-green)
+       (gt-fl-string                 gt-brown)
+       (gt-fl-keyword                gt-red)
+       (gt-fl-builtin                gt-pink)
+       (gt-fl-type                   gt-deep-green)
+       (gt-fl-function-name          gt-light-green)
+       (gt-fl-variable-name          gt-purple)
+       (gt-fl-constant               gt-blue)
+       (gt-fl-warning                gt-warning)
+       (gt-fl-punctuation            gt-fg-2)
+       (gt-fl-negation-char          gt-deep-blue))
 
   (custom-theme-set-faces
    'guava-themes-psidium
@@ -129,127 +129,127 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,class (:foreground ,psidium-fg-1 :background ,psidium-bg-1))))
+   `(default ((,class (:foreground ,gt-fg-1 :background ,gt-bg-1))))
 
    ;; error, warning, success
-   `(error ((,class (:foreground ,psidium-error :weight bold))))
-   `(warning ((,class (:foreground ,psidium-warning :weight bold))))
-   `(success ((,class (:foreground ,psidium-success :weight bold))))
+   `(error ((,class (:foreground ,gt-error :weight bold))))
+   `(warning ((,class (:foreground ,gt-warning :weight bold))))
+   `(success ((,class (:foreground ,gt-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,class (:background ,psidium-hl-1))))
+   `(highlight ((,class (:background ,gt-hl-1))))
 
    ;; shadow
-   `(shadow ((,class (:foreground ,psidium-shadow))))
+   `(shadow ((,class (:foreground ,gt-shadow))))
 
    ;; tooltip
-   `(tooltip ((,class (:weight bold :foreground ,psidium-black :background ,psidium-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,gt-black :background ,gt-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,class (:background ,psidium-region-1 :extend t))))
-   `(secondary-selection ((,class (:background ,psidium-region-2 :extend t))))
+   `(region ((,class (:background ,gt-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,gt-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,class (:foreground ,psidium-fl-comment :weight medium))))
-   `(font-lock-string-face ((,class (:foreground ,psidium-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,class (:foreground ,psidium-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,class (:foreground ,psidium-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,class (:foreground ,psidium-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,class (:foreground ,psidium-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,class (:foreground ,psidium-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,class (:foreground ,psidium-fl-constant :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,gt-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,gt-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,gt-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,gt-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,gt-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,gt-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,gt-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,gt-fl-constant :weight medium))))
    `(font-lock-warning-face ((,class (:inherit warning))))
-   `(font-lock-punctuation-face ((,class (:foreground ,psidium-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,class (:foreground ,psidium-fl-negation-char :weight medium))))
+   `(font-lock-punctuation-face ((,class (:foreground ,gt-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,gt-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,class (:foreground ,psidium-black :background ,psidium-mode-line))))
+   `(cursor ((,class (:foreground ,gt-black :background ,gt-mode-line))))
 
    ;; fringe
-   `(fringe ((,class (:foreground ,psidium-fl-builtin :background ,psidium-bg-1))))
+   `(fringe ((,class (:foreground ,gt-fl-builtin :background ,gt-bg-1))))
 
    ;; line-number
-   `(line-number ((,class (:foreground ,psidium-fg-1 :inherit default))))
-   `(line-number-current-line ((,class (:foreground ,psidium-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,class (:foreground ,psidium-white :background ,psidium-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,gt-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,gt-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,class (:foreground ,psidium-white :background ,psidium-mode-line
+   `(mode-line ((,class (:foreground ,gt-white :background ,gt-mode-line
                                              :box ,(if guava-themes-boxed-mode-line
                                                        '(:line-width -1 :style released-button)
                                                      'unspecified)))))
-   `(mode-line-inactive ((,class (:background ,psidium-mode-line-inactive :inherit mode-line))))
+   `(mode-line-inactive ((,class (:background ,gt-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,class (:weight bold))))
    `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,class (:weight bold :foreground ,psidium-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,gt-mode-line))))
 
    ;; borders
-   `(vertical-border ((,class (:foreground ,psidium-mode-line))))
+   `(vertical-border ((,class (:foreground ,gt-mode-line))))
 
    ;; header-line
-   `(header-line ((,class (:background ,psidium-tab-1 :inherit mode-line))))
-   `(which-func ((,class (:weight bold :foreground ,psidium-mode-line-modified))))
+   `(header-line ((,class (:background ,gt-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,class (:foreground ,psidium-white :background ,psidium-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,class (:foreground ,psidium-white :background ,psidium-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,class (:foreground ,psidium-white :background ,psidium-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,class (:foreground ,psidium-white :background ,psidium-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,class (:foreground ,psidium-mode-line-modified :weight bold))))
+   `(tab-line ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-modified :weight bold))))
    `(tab-line-tab-special ((,class (:slant italic :weight bold))))
    `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,class (:foreground ,psidium-bg-1 :background ,psidium-paren))))
-   `(show-paren-mismatch ((,class (:background ,psidium-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,gt-bg-1 :background ,gt-paren))))
+   `(show-paren-mismatch ((,class (:background ,gt-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,class (:background ,psidium-error))))
+   `(trailing-whitespace ((,class (:background ,gt-error))))
 
    ;; links
-   `(link ((,class (:foreground ,psidium-cyan :underline t :weight bold))))
-   `(link-visited ((,class (:foreground ,psidium-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,gt-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,gt-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,class (:foreground ,psidium-red :weight medium))))
-   `(outline-2 ((,class (:foreground ,psidium-blue :weight medium))))
-   `(outline-3 ((,class (:foreground ,psidium-deep-green :weight medium))))
-   `(outline-4 ((,class (:foreground ,psidium-brown :weight medium))))
+   `(outline-1 ((,class (:foreground ,gt-red :weight medium))))
+   `(outline-2 ((,class (:foreground ,gt-blue :weight medium))))
+   `(outline-3 ((,class (:foreground ,gt-deep-green :weight medium))))
+   `(outline-4 ((,class (:foreground ,gt-brown :weight medium))))
    `(outline-5 ((,class (:inherit outline-1))))
    `(outline-6 ((,class (:inherit outline-2))))
    `(outline-7 ((,class (:inherit outline-3))))
    `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,class (:foreground ,psidium-cyan))))
+   `(homoglyph ((,class (:foreground ,gt-cyan))))
    `(escape-glyph ((,class (:inherit homoglyph))))
    `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
    `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,class (:background ,psidium-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,gt-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,class (:foreground ,psidium-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,gt-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,class (:foreground ,psidium-black :background ,psidium-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,class (:foreground ,psidium-black :background ,psidium-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,class (:foreground ,psidium-black :background ,psidium-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,class (:foreground ,psidium-black :background ,psidium-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,class (:foreground ,psidium-black :background ,psidium-diff-header :extend t))))
-   `(diff-file-header ((,class (:weight bold :foreground ,psidium-black :background ,psidium-diff-file-header :extend t))))
-   `(diff-context ((,class (:foreground ,psidium-black :background ,psidium-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,gt-black :background ,gt-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,gt-black :background ,gt-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,gt-black :background ,gt-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,gt-black :background ,gt-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,gt-black :background ,gt-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,gt-black :background ,gt-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,gt-black :background ,gt-diff-context :extend t))))
 
    ;; smerge
    `(smerge-lower ((,class (:extend t :inherit diff-added))))
@@ -257,121 +257,121 @@
    `(smerge-markers ((,class (:extend t :inherit diff-context))))
    `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
    `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,class (:foreground ,psidium-black :background ,psidium-smerge-base :extend t))))
+   `(smerge-base ((,class (:foreground ,gt-black :background ,gt-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,class (:weight medium :background ,psidium-hl-2 :inherit highlight))))
-   `(completions-common-part ((,class (:foreground ,psidium-change :weight bold))))
-   `(completions-first-difference ((,class (:foreground ,psidium-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,gt-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,gt-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,gt-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,class (:foreground ,psidium-error :weight bold))))
-   `(org-done ((,class (:foreground ,psidium-success :weight bold))))
-   `(org-hide ((,class (:foreground ,psidium-bg-1))))
-   `(org-table ((,class (:foreground ,psidium-deep-green))))
+   `(org-todo ((,class (:foreground ,gt-error :weight bold))))
+   `(org-done ((,class (:foreground ,gt-success :weight bold))))
+   `(org-hide ((,class (:foreground ,gt-bg-1))))
+   `(org-table ((,class (:foreground ,gt-deep-green))))
    `(org-table-header ((,class (:inverse-video t :inherit org-table))))
-   `(org-date ((,class (:foreground ,psidium-pink))))
+   `(org-date ((,class (:foreground ,gt-pink))))
    `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,class (:foreground ,psidium-tetradic-b-2))))
-   `(org-headline-done ((,class (:foreground ,psidium-tetradic-b-3))))
+   `(org-headline-todo ((,class (:foreground ,gt-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,gt-tetradic-b-3))))
    `(org-document-title ((,class (:inherit font-lock-keyword-face))))
    `(org-document-info-keyword ((,class (:inherit shadow))))
    `(org-meta-line ((,class (:inherit font-lock-comment-face))))
    `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,class (:foreground ,psidium-tab-3))))
+   `(window-divider ((,class (:foreground ,gt-tab-3))))
    `(window-divider-first-pixel ((,class (:inherit window-divider))))
    `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,class (:foreground ,psidium-white :background ,psidium-tetradic-b-2))))
-   `(isearch-fail ((,class (:foreground ,psidium-white :background ,psidium-error))))
-   `(lazy-highlight ((,class (:foreground ,psidium-white :background ,psidium-tetradic-b-3))))
-   `(isearch-group-1 ((,class (:foreground ,psidium-white :background ,psidium-tetradic-b-0))))
-   `(isearch-group-2 ((,class (:foreground ,psidium-white :background ,psidium-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,gt-white :background ,gt-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,gt-white :background ,gt-error))))
+   `(lazy-highlight ((,class (:foreground ,gt-white :background ,gt-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
    `(query-replace ((,class (:inherit isearch))))
    `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,class (:background ,psidium-tetradic-b-0 :foreground ,psidium-white))))
-   `(reb-match-1 ((,class (:background ,psidium-tetradic-b-1 :foreground ,psidium-white))))
-   `(reb-match-2 ((,class (:background ,psidium-tetradic-b-2 :foreground ,psidium-white))))
-   `(reb-match-3 ((,class (:background ,psidium-tetradic-b-3 :foreground ,psidium-white))))
+   `(reb-match-0 ((,class (:background ,gt-tetradic-b-0 :foreground ,gt-white))))
+   `(reb-match-1 ((,class (:background ,gt-tetradic-b-1 :foreground ,gt-white))))
+   `(reb-match-2 ((,class (:background ,gt-tetradic-b-2 :foreground ,gt-white))))
+   `(reb-match-3 ((,class (:background ,gt-tetradic-b-3 :foreground ,gt-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,class (:foreground ,psidium-white :background ,psidium-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,class (:foreground ,psidium-white :background ,psidium-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,class (:foreground ,psidium-white :background ,psidium-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,class (:foreground ,psidium-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,class (:foreground ,psidium-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,class (:background ,psidium-tab-3))))
-   `(custom-variable-tag ((,class (:weight bold :foreground ,psidium-tab-2))))
+   `(custom-button ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,gt-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,gt-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,gt-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,gt-tab-2))))
    `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,class (:foreground ,psidium-fl-keyword))))
+   `(custom-state ((,class (:foreground ,gt-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,class (:background ,psidium-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,class (:background ,psidium-tab-3))))
+   `(widget-field ((,class (:background ,gt-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,gt-tab-3))))
 
    ;; package
    `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,class (:foreground ,psidium-success :background ,psidium-hl-2 :extend t))))
-   `(package-mark-delete-line ((,class (:foreground ,psidium-error :background ,psidium-hl-2 :extend t))))
+   `(package-mark-install-line ((,class (:foreground ,gt-success :background ,gt-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,gt-error :background ,gt-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,class (:foreground ,psidium-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,gt-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,class (:foreground ,psidium-mode-line :distant-foreground unspecified))))
+   `(bookmark-face ((,class (:foreground ,gt-mode-line :distant-foreground unspecified))))
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,class (:underline (:style wave :color ,psidium-success)))))
-   `(flymake-warning ((,class (:underline (:style wave :color ,psidium-warning)))))
-   `(flymake-error ((,class (:underline (:style wave :color ,psidium-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,gt-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,gt-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,gt-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,class (:weight bold :foreground ,psidium-success))))
-   `(eww-invalid-certificate ((,class (:weight bold :foreground ,psidium-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,gt-fg-1 :background ,gt-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,gt-fg-1 :background ,gt-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,gt-fg-1 :background ,gt-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,gt-fg-1 :background ,gt-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,class (:foreground ,psidium-fg-1 :background ,psidium-tab-3 :box (:line-width 1 :color ,psidium-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1 :color ,gt-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,class (:foreground ,psidium-white :background ,psidium-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,gt-white :background ,gt-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,class (:foreground ,psidium-shadow :background ,psidium-change))))
-   `(diff-hl-insert ((,class (:foreground ,psidium-shadow :background ,psidium-success))))
-   `(diff-hl-delete ((,class (:foreground ,psidium-shadow :background ,psidium-error))))
+   `(diff-hl-change ((,class (:foreground ,gt-shadow :background ,gt-change))))
+   `(diff-hl-insert ((,class (:foreground ,gt-shadow :background ,gt-success))))
+   `(diff-hl-delete ((,class (:foreground ,gt-shadow :background ,gt-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,class (:foreground ,psidium-purple))))
-   `(elfeed-search-date-face ((,class (:foreground ,psidium-deep-blue))))
-   `(elfeed-search-feed-face ((,class (:foreground ,psidium-deep-green))))
-   `(elfeed-search-title-face ((,class (:foreground ,psidium-brown))))
-   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,psidium-red))))
-   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,psidium-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,psidium-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,psidium-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,gt-purple))))
+   `(elfeed-search-date-face ((,class (:foreground ,gt-deep-blue))))
+   `(elfeed-search-feed-face ((,class (:foreground ,gt-deep-green))))
+   `(elfeed-search-title-face ((,class (:foreground ,gt-brown))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,gt-red))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,gt-tetradic-a-1))))
 
    `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
    `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
@@ -380,39 +380,39 @@
    `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
    `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,class (:foreground ,psidium-success))))
-   `(elfeed-log-debug-level-face ((,class (:foreground ,psidium-change))))
-   `(elfeed-log-warn-level-face ((,class (:foreground ,psidium-warning))))
-   `(elfeed-log-error-level-face ((,class (:foreground ,psidium-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,gt-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,gt-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,gt-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,gt-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,class (:foreground ,psidium-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,class (:foreground ,psidium-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,class (:foreground ,psidium-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,class (:foreground ,psidium-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,psidium-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,class (:foreground ,psidium-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,class (:foreground ,psidium-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,gt-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,gt-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,class (:foreground ,psidium-fg-1 :background ,psidium-bg-1))))
-   `(corfu-current ((,class (:weight medium :background ,psidium-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,class (:background ,psidium-shadow))))
-   `(corfu-border ((,class (:background ,psidium-shadow))))
+   `(corfu-default ((,class (:foreground ,gt-fg-1 :background ,gt-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,gt-shadow))))
+   `(corfu-border ((,class (:background ,gt-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,class (:foreground ,psidium-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,class (:foreground ,psidium-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,class (:foreground ,psidium-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,class (:foreground ,psidium-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,gt-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,gt-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,gt-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,gt-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,class (:foreground ,psidium-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,class (:foreground ,psidium-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,gt-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,gt-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
    `(envrc-mode-line-error-face ((,class (:inherit error))))
@@ -422,17 +422,17 @@
    `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,class (:weight bold :background ,psidium-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,gt-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,class (:foreground ,psidium-white :background ,psidium-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,gt-white :background ,gt-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,class (:foreground ,psidium-fg-1 :background ,psidium-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,gt-fg-1 :background ,gt-hl-2 :inherit region))))
 
    ;; keycast
    `(keycast-command ((,class (:weight bold))))
-   `(keycast-key ((,class (:foreground ,psidium-white :background ,psidium-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-key ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
