@@ -170,9 +170,9 @@
 
    ;; fringe
    `(fringe ((,rhododendron-class (:foreground ,rhododendron-fl-builtin :background ,rhododendron-bg-1))))
-   `(diff-hl-change ((,rhododendron-class (:foreground ,rhododendron-change :background ,rhododendron-change))))
-   `(diff-hl-insert ((,rhododendron-class (:foreground ,rhododendron-success :background ,rhododendron-success))))
-   `(diff-hl-delete ((,rhododendron-class (:foreground ,rhododendron-error :background ,rhododendron-error))))
+   `(diff-hl-change ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-change))))
+   `(diff-hl-insert ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-success))))
+   `(diff-hl-delete ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-error))))
 
    ;; line-number
    `(line-number ((,rhododendron-class (:foreground ,rhododendron-fg-1 :inherit default))))

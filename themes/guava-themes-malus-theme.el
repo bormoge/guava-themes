@@ -170,9 +170,9 @@
 
    ;; fringe
    `(fringe ((,malus-class (:foreground ,malus-fl-builtin :background ,malus-bg-1))))
-   `(diff-hl-change ((,malus-class (:foreground ,malus-change :background ,malus-change))))
-   `(diff-hl-insert ((,malus-class (:foreground ,malus-success :background ,malus-success))))
-   `(diff-hl-delete ((,malus-class (:foreground ,malus-error :background ,malus-error))))
+   `(diff-hl-change ((,malus-class (:foreground ,malus-shadow :background ,malus-change))))
+   `(diff-hl-insert ((,malus-class (:foreground ,malus-shadow :background ,malus-success))))
+   `(diff-hl-delete ((,malus-class (:foreground ,malus-shadow :background ,malus-error))))
 
    ;; line-number
    `(line-number ((,malus-class (:foreground ,malus-fg-1 :inherit default))))

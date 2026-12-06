@@ -169,9 +169,9 @@
 
    ;; fringe
    `(fringe ((,lavandula-class (:foreground ,lavandula-fl-builtin :background ,lavandula-bg-1))))
-   `(diff-hl-change ((,lavandula-class (:foreground ,lavandula-change :background ,lavandula-change))))
-   `(diff-hl-insert ((,lavandula-class (:foreground ,lavandula-success :background ,lavandula-success))))
-   `(diff-hl-delete ((,lavandula-class (:foreground ,lavandula-error :background ,lavandula-error))))
+   `(diff-hl-change ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-change))))
+   `(diff-hl-insert ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-success))))
+   `(diff-hl-delete ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-error))))
 
    ;; line-number
    `(line-number ((,lavandula-class (:foreground ,lavandula-fg-1 :inherit default))))

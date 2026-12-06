@@ -167,9 +167,9 @@
 
    ;; fringe
    `(fringe ((,psidium-class (:foreground ,psidium-fl-builtin :background ,psidium-bg-1))))
-   `(diff-hl-change ((,psidium-class (:foreground ,psidium-change :background ,psidium-change))))
-   `(diff-hl-insert ((,psidium-class (:foreground ,psidium-success :background ,psidium-success))))
-   `(diff-hl-delete ((,psidium-class (:foreground ,psidium-error :background ,psidium-error))))
+   `(diff-hl-change ((,psidium-class (:foreground ,psidium-shadow :background ,psidium-change))))
+   `(diff-hl-insert ((,psidium-class (:foreground ,psidium-shadow :background ,psidium-success))))
+   `(diff-hl-delete ((,psidium-class (:foreground ,psidium-shadow :background ,psidium-error))))
 
    ;; line-number
    `(line-number ((,psidium-class (:foreground ,psidium-fg-1 :inherit default))))

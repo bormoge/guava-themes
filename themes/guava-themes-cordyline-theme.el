@@ -169,9 +169,9 @@
 
    ;; fringe
    `(fringe ((,cordyline-class (:foreground ,cordyline-fl-builtin :background ,cordyline-bg-1))))
-   `(diff-hl-change ((,cordyline-class (:foreground ,cordyline-change :background ,cordyline-change))))
-   `(diff-hl-insert ((,cordyline-class (:foreground ,cordyline-success :background ,cordyline-success))))
-   `(diff-hl-delete ((,cordyline-class (:foreground ,cordyline-error :background ,cordyline-error))))
+   `(diff-hl-change ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-change))))
+   `(diff-hl-insert ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-success))))
+   `(diff-hl-delete ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-error))))
 
    ;; line-number
    `(line-number ((,cordyline-class (:foreground ,cordyline-fg-1 :inherit default))))

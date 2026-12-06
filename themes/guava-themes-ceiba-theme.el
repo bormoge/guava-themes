@@ -172,9 +172,9 @@
 
    ;; fringe
    `(fringe ((,ceiba-class (:foreground ,ceiba-fl-builtin :background ,ceiba-bg-1))))
-   `(diff-hl-change ((,ceiba-class (:foreground ,ceiba-change :background ,ceiba-change))))
-   `(diff-hl-insert ((,ceiba-class (:foreground ,ceiba-success :background ,ceiba-success))))
-   `(diff-hl-delete ((,ceiba-class (:foreground ,ceiba-error :background ,ceiba-error))))
+   `(diff-hl-change ((,ceiba-class (:foreground ,ceiba-shadow :background ,ceiba-change))))
+   `(diff-hl-insert ((,ceiba-class (:foreground ,ceiba-shadow :background ,ceiba-success))))
+   `(diff-hl-delete ((,ceiba-class (:foreground ,ceiba-shadow :background ,ceiba-error))))
 
    ;; line-number
    `(line-number ((,ceiba-class (:foreground ,ceiba-fg-1 :inherit default))))

@@ -170,9 +170,9 @@
 
    ;; fringe
    `(fringe ((,pyrus-class (:foreground ,pyrus-fl-builtin :background ,pyrus-bg-1))))
-   `(diff-hl-change ((,pyrus-class (:foreground ,pyrus-change :background ,pyrus-change))))
-   `(diff-hl-insert ((,pyrus-class (:foreground ,pyrus-success :background ,pyrus-success))))
-   `(diff-hl-delete ((,pyrus-class (:foreground ,pyrus-error :background ,pyrus-error))))
+   `(diff-hl-change ((,pyrus-class (:foreground ,pyrus-shadow :background ,pyrus-change))))
+   `(diff-hl-insert ((,pyrus-class (:foreground ,pyrus-shadow :background ,pyrus-success))))
+   `(diff-hl-delete ((,pyrus-class (:foreground ,pyrus-shadow :background ,pyrus-error))))
 
    ;; line-number
    `(line-number ((,pyrus-class (:foreground ,pyrus-fg-1 :inherit default))))

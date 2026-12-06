@@ -169,9 +169,9 @@
 
    ;; fringe
    `(fringe ((,solanum-class (:foreground ,solanum-fl-builtin :background ,solanum-bg-1))))
-   `(diff-hl-change ((,solanum-class (:foreground ,solanum-change :background ,solanum-change))))
-   `(diff-hl-insert ((,solanum-class (:foreground ,solanum-success :background ,solanum-success))))
-   `(diff-hl-delete ((,solanum-class (:foreground ,solanum-error :background ,solanum-error))))
+   `(diff-hl-change ((,solanum-class (:foreground ,solanum-shadow :background ,solanum-change))))
+   `(diff-hl-insert ((,solanum-class (:foreground ,solanum-shadow :background ,solanum-success))))
+   `(diff-hl-delete ((,solanum-class (:foreground ,solanum-shadow :background ,solanum-error))))
 
    ;; line-number
    `(line-number ((,solanum-class (:foreground ,solanum-fg-1 :inherit default))))

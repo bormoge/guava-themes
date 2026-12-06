@@ -170,9 +170,9 @@
 
    ;; fringe
    `(fringe ((,dracaena-class (:foreground ,dracaena-fl-builtin :background ,dracaena-bg-1))))
-   `(diff-hl-change ((,dracaena-class (:foreground ,dracaena-change :background ,dracaena-change))))
-   `(diff-hl-insert ((,dracaena-class (:foreground ,dracaena-success :background ,dracaena-success))))
-   `(diff-hl-delete ((,dracaena-class (:foreground ,dracaena-error :background ,dracaena-error))))
+   `(diff-hl-change ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-change))))
+   `(diff-hl-insert ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-success))))
+   `(diff-hl-delete ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-error))))
 
    ;; line-number
    `(line-number ((,dracaena-class (:foreground ,dracaena-fg-1 :inherit default))))

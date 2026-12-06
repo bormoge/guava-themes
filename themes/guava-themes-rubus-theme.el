@@ -171,9 +171,9 @@
 
    ;; fringe
    `(fringe ((,rubus-class (:foreground ,rubus-fl-builtin :background ,rubus-bg-1))))
-   `(diff-hl-change ((,rubus-class (:foreground ,rubus-change :background ,rubus-change))))
-   `(diff-hl-insert ((,rubus-class (:foreground ,rubus-success :background ,rubus-success))))
-   `(diff-hl-delete ((,rubus-class (:foreground ,rubus-error :background ,rubus-error))))
+   `(diff-hl-change ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-change))))
+   `(diff-hl-insert ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-success))))
+   `(diff-hl-delete ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-error))))
 
    ;; line-number
    `(line-number ((,rubus-class (:foreground ,rubus-fg-1 :inherit default))))

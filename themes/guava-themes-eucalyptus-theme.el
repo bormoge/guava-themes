@@ -168,9 +168,9 @@
 
    ;; fringe
    `(fringe ((,eucalyptus-class (:foreground ,eucalyptus-fl-builtin :background ,eucalyptus-bg-1))))
-   `(diff-hl-change ((,eucalyptus-class (:foreground ,eucalyptus-change :background ,eucalyptus-change))))
-   `(diff-hl-insert ((,eucalyptus-class (:foreground ,eucalyptus-success :background ,eucalyptus-success))))
-   `(diff-hl-delete ((,eucalyptus-class (:foreground ,eucalyptus-error :background ,eucalyptus-error))))
+   `(diff-hl-change ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-change))))
+   `(diff-hl-insert ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-success))))
+   `(diff-hl-delete ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-error))))
 
    ;; line-number
    `(line-number ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :inherit default))))

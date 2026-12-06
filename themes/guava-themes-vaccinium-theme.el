@@ -167,9 +167,9 @@
 
    ;; fringe
    `(fringe ((,vaccinium-class (:foreground ,vaccinium-fl-builtin :background ,vaccinium-bg-1))))
-   `(diff-hl-change ((,vaccinium-class (:foreground ,vaccinium-change :background ,vaccinium-change))))
-   `(diff-hl-insert ((,vaccinium-class (:foreground ,vaccinium-success :background ,vaccinium-success))))
-   `(diff-hl-delete ((,vaccinium-class (:foreground ,vaccinium-error :background ,vaccinium-error))))
+   `(diff-hl-change ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-change))))
+   `(diff-hl-insert ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-success))))
+   `(diff-hl-delete ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-error))))
 
    ;; line-number
    `(line-number ((,vaccinium-class (:foreground ,vaccinium-fg-1 :inherit default))))

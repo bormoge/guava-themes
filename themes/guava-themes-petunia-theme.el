@@ -166,9 +166,9 @@
 
    ;; fringe
    `(fringe ((,petunia-class (:foreground ,petunia-fl-builtin :background ,petunia-bg-1))))
-   `(diff-hl-change ((,petunia-class (:foreground ,petunia-change :background ,petunia-change))))
-   `(diff-hl-insert ((,petunia-class (:foreground ,petunia-success :background ,petunia-success))))
-   `(diff-hl-delete ((,petunia-class (:foreground ,petunia-error :background ,petunia-error))))
+   `(diff-hl-change ((,petunia-class (:foreground ,petunia-shadow :background ,petunia-change))))
+   `(diff-hl-insert ((,petunia-class (:foreground ,petunia-shadow :background ,petunia-success))))
+   `(diff-hl-delete ((,petunia-class (:foreground ,petunia-shadow :background ,petunia-error))))
 
    ;; line-number
    `(line-number ((,petunia-class (:foreground ,petunia-fg-1 :inherit default))))

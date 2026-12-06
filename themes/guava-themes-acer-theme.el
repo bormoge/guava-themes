@@ -170,9 +170,9 @@
 
    ;; fringe
    `(fringe ((,acer-class (:foreground ,acer-fl-builtin :background ,acer-bg-1))))
-   `(diff-hl-change ((,acer-class (:foreground ,acer-change :background ,acer-change))))
-   `(diff-hl-insert ((,acer-class (:foreground ,acer-success :background ,acer-success))))
-   `(diff-hl-delete ((,acer-class (:foreground ,acer-error :background ,acer-error))))
+   `(diff-hl-change ((,acer-class (:foreground ,acer-shadow :background ,acer-change))))
+   `(diff-hl-insert ((,acer-class (:foreground ,acer-shadow :background ,acer-success))))
+   `(diff-hl-delete ((,acer-class (:foreground ,acer-shadow :background ,acer-error))))
 
    ;; line-number
    `(line-number ((,acer-class (:foreground ,acer-fg-1 :inherit default))))

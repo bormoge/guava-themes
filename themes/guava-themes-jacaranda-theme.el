@@ -169,9 +169,9 @@
 
    ;; fringe
    `(fringe ((,jacaranda-class (:foreground ,jacaranda-fl-builtin :background ,jacaranda-bg-1))))
-   `(diff-hl-change ((,jacaranda-class (:foreground ,jacaranda-change :background ,jacaranda-change))))
-   `(diff-hl-insert ((,jacaranda-class (:foreground ,jacaranda-success :background ,jacaranda-success))))
-   `(diff-hl-delete ((,jacaranda-class (:foreground ,jacaranda-error :background ,jacaranda-error))))
+   `(diff-hl-change ((,jacaranda-class (:foreground ,jacaranda-shadow :background ,jacaranda-change))))
+   `(diff-hl-insert ((,jacaranda-class (:foreground ,jacaranda-shadow :background ,jacaranda-success))))
+   `(diff-hl-delete ((,jacaranda-class (:foreground ,jacaranda-shadow :background ,jacaranda-error))))
 
    ;; line-number
    `(line-number ((,jacaranda-class (:foreground ,jacaranda-fg-1 :inherit default))))

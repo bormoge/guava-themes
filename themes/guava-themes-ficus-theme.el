@@ -169,9 +169,9 @@
 
    ;; fringe
    `(fringe ((,ficus-class (:foreground ,ficus-fl-builtin :background ,ficus-bg-1))))
-   `(diff-hl-change ((,ficus-class (:foreground ,ficus-change :background ,ficus-change))))
-   `(diff-hl-insert ((,ficus-class (:foreground ,ficus-success :background ,ficus-success))))
-   `(diff-hl-delete ((,ficus-class (:foreground ,ficus-error :background ,ficus-error))))
+   `(diff-hl-change ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-change))))
+   `(diff-hl-insert ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-success))))
+   `(diff-hl-delete ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-error))))
 
    ;; line-number
    `(line-number ((,ficus-class (:foreground ,ficus-fg-1 :inherit default))))
