@@ -86,6 +86,7 @@
 
        ;; Symbolic colors
        (gt-mode-line                 gt-green-lime)
+       (gt-mode-line-2               (guava-themes--add-offsets-to-hex gt-mode-line 80 80 80))
        (gt-mode-line-inactive        gt-light-green)
        (gt-mode-line-modified        gt-tetradic-a-0)
 
@@ -188,7 +189,8 @@
                                                       '(:line-width -1 :style released-button)
                                                     'unspecified)))))
    `(mode-line-inactive ((,class (:background ,gt-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-emphasis ((,class (:weight bold :foreground ,gt-mode-line-2))))
+   `(mode-line-buffer-id ((,class (:weight bold))))
    `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
