@@ -168,9 +168,6 @@
 
    ;; fringe
    `(fringe ((,eucalyptus-class (:foreground ,eucalyptus-fl-builtin :background ,eucalyptus-bg-1))))
-   `(diff-hl-change ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-change))))
-   `(diff-hl-insert ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-success))))
-   `(diff-hl-delete ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-error))))
 
    ;; line-number
    `(line-number ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :inherit default))))
@@ -186,7 +183,6 @@
    `(mode-line-inactive ((,eucalyptus-class (:background ,eucalyptus-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,eucalyptus-class (:weight bold))))
    `(mode-line-highlight ((,eucalyptus-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
-   `(guava-themes-visible-bell ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-bell))))
 
    ;; minibuffer
    `(minibuffer-prompt ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line))))
@@ -359,6 +355,14 @@
 
 
    ;; third-party packages
+
+   ;; guava-themes
+   `(guava-themes-visible-bell ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-bell))))
+
+   ;; diff-hl
+   `(diff-hl-change ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-change))))
+   `(diff-hl-insert ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-success))))
+   `(diff-hl-delete ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,eucalyptus-class (:foreground ,eucalyptus-light-blue))))

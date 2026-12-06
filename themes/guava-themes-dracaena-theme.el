@@ -170,9 +170,6 @@
 
    ;; fringe
    `(fringe ((,dracaena-class (:foreground ,dracaena-fl-builtin :background ,dracaena-bg-1))))
-   `(diff-hl-change ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-change))))
-   `(diff-hl-insert ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-success))))
-   `(diff-hl-delete ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-error))))
 
    ;; line-number
    `(line-number ((,dracaena-class (:foreground ,dracaena-fg-1 :inherit default))))
@@ -188,7 +185,6 @@
    `(mode-line-inactive ((,dracaena-class (:background ,dracaena-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,dracaena-class (:weight bold))))
    `(mode-line-highlight ((,dracaena-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
-   `(guava-themes-visible-bell ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-bell))))
 
    ;; minibuffer
    `(minibuffer-prompt ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line))))
@@ -361,6 +357,14 @@
 
 
    ;; third-party packages
+
+   ;; guava-themes
+   `(guava-themes-visible-bell ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-bell))))
+
+   ;; diff-hl
+   `(diff-hl-change ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-change))))
+   `(diff-hl-insert ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-success))))
+   `(diff-hl-delete ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,dracaena-class (:foreground ,dracaena-snakeplant-yellow))))

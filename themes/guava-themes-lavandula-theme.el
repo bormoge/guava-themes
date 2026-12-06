@@ -169,9 +169,6 @@
 
    ;; fringe
    `(fringe ((,lavandula-class (:foreground ,lavandula-fl-builtin :background ,lavandula-bg-1))))
-   `(diff-hl-change ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-change))))
-   `(diff-hl-insert ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-success))))
-   `(diff-hl-delete ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-error))))
 
    ;; line-number
    `(line-number ((,lavandula-class (:foreground ,lavandula-fg-1 :inherit default))))
@@ -187,7 +184,6 @@
    `(mode-line-inactive ((,lavandula-class (:background ,lavandula-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,lavandula-class (:weight bold))))
    `(mode-line-highlight ((,lavandula-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
-   `(guava-themes-visible-bell ((,lavandula-class (:foreground ,lavandula-white :background ,lavandula-bell))))
 
    ;; minibuffer
    `(minibuffer-prompt ((,lavandula-class (:weight bold :foreground ,lavandula-mode-line))))
@@ -360,6 +356,14 @@
 
 
    ;; third-party packages
+
+   ;; guava-themes
+   `(guava-themes-visible-bell ((,lavandula-class (:foreground ,lavandula-white :background ,lavandula-bell))))
+
+   ;; diff-hl
+   `(diff-hl-change ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-change))))
+   `(diff-hl-insert ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-success))))
+   `(diff-hl-delete ((,lavandula-class (:foreground ,lavandula-shadow :background ,lavandula-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,lavandula-class (:foreground ,lavandula-blue))))

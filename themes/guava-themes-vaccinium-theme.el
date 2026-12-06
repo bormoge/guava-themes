@@ -167,9 +167,6 @@
 
    ;; fringe
    `(fringe ((,vaccinium-class (:foreground ,vaccinium-fl-builtin :background ,vaccinium-bg-1))))
-   `(diff-hl-change ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-change))))
-   `(diff-hl-insert ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-success))))
-   `(diff-hl-delete ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-error))))
 
    ;; line-number
    `(line-number ((,vaccinium-class (:foreground ,vaccinium-fg-1 :inherit default))))
@@ -185,7 +182,6 @@
    `(mode-line-inactive ((,vaccinium-class (:background ,vaccinium-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,vaccinium-class (:weight bold))))
    `(mode-line-highlight ((,vaccinium-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
-   `(guava-themes-visible-bell ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-bell))))
 
    ;; minibuffer
    `(minibuffer-prompt ((,vaccinium-class (:weight bold :foreground ,vaccinium-mode-line))))
@@ -358,6 +354,14 @@
 
 
    ;; third-party packages
+
+   ;; guava-themes
+   `(guava-themes-visible-bell ((,vaccinium-class (:foreground ,vaccinium-white :background ,vaccinium-bell))))
+
+   ;; diff-hl
+   `(diff-hl-change ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-change))))
+   `(diff-hl-insert ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-success))))
+   `(diff-hl-delete ((,vaccinium-class (:foreground ,vaccinium-shadow :background ,vaccinium-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,vaccinium-class (:foreground ,vaccinium-purple))))

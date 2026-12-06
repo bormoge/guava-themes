@@ -170,9 +170,6 @@
 
    ;; fringe
    `(fringe ((,rhododendron-class (:foreground ,rhododendron-fl-builtin :background ,rhododendron-bg-1))))
-   `(diff-hl-change ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-change))))
-   `(diff-hl-insert ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-success))))
-   `(diff-hl-delete ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-error))))
 
    ;; line-number
    `(line-number ((,rhododendron-class (:foreground ,rhododendron-fg-1 :inherit default))))
@@ -188,7 +185,6 @@
    `(mode-line-inactive ((,rhododendron-class (:background ,rhododendron-mode-line-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,rhododendron-class (:weight bold))))
    `(mode-line-highlight ((,rhododendron-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
-   `(guava-themes-visible-bell ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-bell))))
 
    ;; minibuffer
    `(minibuffer-prompt ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line))))
@@ -361,6 +357,14 @@
 
 
    ;; third-party packages
+
+   ;; guava-themes
+   `(guava-themes-visible-bell ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-bell))))
+
+   ;; diff-hl
+   `(diff-hl-change ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-change))))
+   `(diff-hl-insert ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-success))))
+   `(diff-hl-delete ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,rhododendron-class (:foreground ,rhododendron-dark-purple-red))))
