@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (rhododendron-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (rhododendron-black                     "#000000")
@@ -132,314 +132,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))
+   `(default ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))
 
    ;; error, warning, success
-   `(error ((,rhododendron-class (:foreground ,rhododendron-error :weight bold))))
-   `(warning ((,rhododendron-class (:foreground ,rhododendron-warning :weight bold))))
-   `(success ((,rhododendron-class (:foreground ,rhododendron-success :weight bold))))
+   `(error ((,class (:foreground ,rhododendron-error :weight bold))))
+   `(warning ((,class (:foreground ,rhododendron-warning :weight bold))))
+   `(success ((,class (:foreground ,rhododendron-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,rhododendron-class (:background ,rhododendron-hl-1))))
+   `(highlight ((,class (:background ,rhododendron-hl-1))))
 
    ;; shadow
-   `(shadow ((,rhododendron-class (:foreground ,rhododendron-shadow))))
+   `(shadow ((,class (:foreground ,rhododendron-shadow))))
 
    ;; tooltip
-   `(tooltip ((,rhododendron-class (:weight bold :foreground ,rhododendron-black :background ,rhododendron-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,rhododendron-black :background ,rhododendron-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,rhododendron-class (:background ,rhododendron-region-1 :extend t))))
-   `(secondary-selection ((,rhododendron-class (:background ,rhododendron-region-2 :extend t))))
+   `(region ((,class (:background ,rhododendron-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,rhododendron-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,rhododendron-class (:foreground ,rhododendron-fl-comment :weight medium))))
-   `(font-lock-string-face ((,rhododendron-class (:foreground ,rhododendron-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,rhododendron-class (:foreground ,rhododendron-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,rhododendron-class (:foreground ,rhododendron-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,rhododendron-class (:foreground ,rhododendron-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,rhododendron-class (:foreground ,rhododendron-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,rhododendron-class (:foreground ,rhododendron-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,rhododendron-class (:foreground ,rhododendron-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,rhododendron-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,rhododendron-class (:foreground ,rhododendron-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,rhododendron-class (:foreground ,rhododendron-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,rhododendron-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,rhododendron-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,rhododendron-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,rhododendron-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,rhododendron-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,rhododendron-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,rhododendron-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,rhododendron-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,rhododendron-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,rhododendron-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-mode-line))))
+   `(cursor ((,class (:foreground ,rhododendron-black :background ,rhododendron-mode-line))))
 
    ;; fringe
-   `(fringe ((,rhododendron-class (:foreground ,rhododendron-fl-builtin :background ,rhododendron-bg-1))))
+   `(fringe ((,class (:foreground ,rhododendron-fl-builtin :background ,rhododendron-bg-1))))
 
    ;; line-number
-   `(line-number ((,rhododendron-class (:foreground ,rhododendron-fg-1 :inherit default))))
-   `(line-number-current-line ((,rhododendron-class (:foreground ,rhododendron-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,rhododendron-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,rhododendron-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-mode-line
+   `(mode-line ((,class (:foreground ,rhododendron-white :background ,rhododendron-mode-line
                                                   :box ,(if guava-themes-boxed-mode-line
                                                             '(:line-width -1 :style released-button)
                                                           'unspecified)))))
-   `(mode-line-inactive ((,rhododendron-class (:background ,rhododendron-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,rhododendron-class (:weight bold))))
-   `(mode-line-highlight ((,rhododendron-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,rhododendron-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,rhododendron-mode-line))))
 
    ;; borders
-   `(vertical-border ((,rhododendron-class (:foreground ,rhododendron-mode-line))))
+   `(vertical-border ((,class (:foreground ,rhododendron-mode-line))))
 
    ;; header-line
-   `(header-line ((,rhododendron-class (:background ,rhododendron-tab-1 :inherit mode-line))))
-   `(which-func ((,rhododendron-class (:weight bold :foreground ,rhododendron-mode-line-modified))))
+   `(header-line ((,class (:background ,rhododendron-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,rhododendron-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,rhododendron-class (:foreground ,rhododendron-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,rhododendron-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,rhododendron-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,rhododendron-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,rhododendron-class (:foreground ,rhododendron-bg-1 :background ,rhododendron-paren))))
-   `(show-paren-mismatch ((,rhododendron-class (:background ,rhododendron-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,rhododendron-bg-1 :background ,rhododendron-paren))))
+   `(show-paren-mismatch ((,class (:background ,rhododendron-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,rhododendron-class (:background ,rhododendron-error))))
+   `(trailing-whitespace ((,class (:background ,rhododendron-error))))
 
    ;; links
-   `(link ((,rhododendron-class (:foreground ,rhododendron-cyan :underline t :weight bold))))
-   `(link-visited ((,rhododendron-class (:foreground ,rhododendron-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,rhododendron-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,rhododendron-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,rhododendron-class (:foreground ,rhododendron-purple-red :weight medium))))
-   `(outline-2 ((,rhododendron-class (:foreground ,rhododendron-green :weight medium))))
-   `(outline-3 ((,rhododendron-class (:foreground ,rhododendron-orange :weight medium))))
-   `(outline-4 ((,rhododendron-class (:foreground ,rhododendron-purple-blue :weight medium))))
-   `(outline-5 ((,rhododendron-class (:inherit outline-1))))
-   `(outline-6 ((,rhododendron-class (:inherit outline-2))))
-   `(outline-7 ((,rhododendron-class (:inherit outline-3))))
-   `(outline-8 ((,rhododendron-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,rhododendron-purple-red :weight medium))))
+   `(outline-2 ((,class (:foreground ,rhododendron-green :weight medium))))
+   `(outline-3 ((,class (:foreground ,rhododendron-orange :weight medium))))
+   `(outline-4 ((,class (:foreground ,rhododendron-purple-blue :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,rhododendron-class (:foreground ,rhododendron-cyan))))
-   `(escape-glyph ((,rhododendron-class (:inherit homoglyph))))
-   `(nobreak-space ((,rhododendron-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,rhododendron-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,rhododendron-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,rhododendron-class (:background ,rhododendron-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,rhododendron-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,rhododendron-class (:foreground ,rhododendron-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,rhododendron-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-header :extend t))))
-   `(diff-file-header ((,rhododendron-class (:weight bold :foreground ,rhododendron-black :background ,rhododendron-diff-file-header :extend t))))
-   `(diff-context ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,rhododendron-black :background ,rhododendron-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,rhododendron-black :background ,rhododendron-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,rhododendron-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,rhododendron-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,rhododendron-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,rhododendron-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,rhododendron-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,rhododendron-class (:foreground ,rhododendron-black :background ,rhododendron-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,rhododendron-black :background ,rhododendron-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :inherit highlight))))
-   `(completions-common-part ((,rhododendron-class (:foreground ,rhododendron-change :weight bold))))
-   `(completions-first-difference ((,rhododendron-class (:foreground ,rhododendron-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,rhododendron-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,rhododendron-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,rhododendron-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,rhododendron-class (:foreground ,rhododendron-error :weight bold))))
-   `(org-done ((,rhododendron-class (:foreground ,rhododendron-success :weight bold))))
-   `(org-hide ((,rhododendron-class (:foreground ,rhododendron-bg-1))))
-   `(org-table ((,rhododendron-class (:foreground ,rhododendron-red))))
-   `(org-table-header ((,rhododendron-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,rhododendron-class (:foreground ,rhododendron-red-orange))))
-   `(org-date-selected ((,rhododendron-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-0))))
-   `(org-headline-done ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-3))))
-   `(org-document-title ((,rhododendron-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,rhododendron-class (:inherit shadow))))
-   `(org-meta-line ((,rhododendron-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,rhododendron-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,rhododendron-error :weight bold))))
+   `(org-done ((,class (:foreground ,rhododendron-success :weight bold))))
+   `(org-hide ((,class (:foreground ,rhododendron-bg-1))))
+   `(org-table ((,class (:foreground ,rhododendron-red))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,rhododendron-red-orange))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,rhododendron-tetradic-b-0))))
+   `(org-headline-done ((,class (:foreground ,rhododendron-tetradic-b-3))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,rhododendron-class (:foreground ,rhododendron-tab-3))))
-   `(window-divider-first-pixel ((,rhododendron-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,rhododendron-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,rhododendron-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-2))))
-   `(isearch-fail ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-error))))
-   `(lazy-highlight ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3))))
-   `(isearch-group-1 ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-0))))
-   `(isearch-group-2 ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,rhododendron-white :background ,rhododendron-error))))
+   `(lazy-highlight ((,class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,rhododendron-class (:inherit isearch))))
-   `(match ((,rhododendron-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,rhododendron-class (:background ,rhododendron-tetradic-b-0 :foreground ,rhododendron-white))))
-   `(reb-match-1 ((,rhododendron-class (:background ,rhododendron-tetradic-b-1 :foreground ,rhododendron-white))))
-   `(reb-match-2 ((,rhododendron-class (:background ,rhododendron-tetradic-b-2 :foreground ,rhododendron-white))))
-   `(reb-match-3 ((,rhododendron-class (:background ,rhododendron-tetradic-b-3 :foreground ,rhododendron-white))))
+   `(reb-match-0 ((,class (:background ,rhododendron-tetradic-b-0 :foreground ,rhododendron-white))))
+   `(reb-match-1 ((,class (:background ,rhododendron-tetradic-b-1 :foreground ,rhododendron-white))))
+   `(reb-match-2 ((,class (:background ,rhododendron-tetradic-b-2 :foreground ,rhododendron-white))))
+   `(reb-match-3 ((,class (:background ,rhododendron-tetradic-b-3 :foreground ,rhododendron-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,rhododendron-class (:foreground ,rhododendron-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,rhododendron-class (:foreground ,rhododendron-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,rhododendron-class (:background ,rhododendron-tab-3))))
-   `(custom-variable-tag ((,rhododendron-class (:weight bold :foreground ,rhododendron-tab-2))))
-   `(custom-group-tag ((,rhododendron-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,rhododendron-class (:foreground ,rhododendron-fl-keyword))))
+   `(custom-button ((,class (:foreground ,rhododendron-white :background ,rhododendron-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,rhododendron-white :background ,rhododendron-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,rhododendron-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,rhododendron-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,rhododendron-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,rhododendron-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,rhododendron-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,rhododendron-class (:background ,rhododendron-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,rhododendron-class (:background ,rhododendron-tab-3))))
+   `(widget-field ((,class (:background ,rhododendron-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,rhododendron-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,rhododendron-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,rhododendron-class (:foreground ,rhododendron-success :background ,rhododendron-hl-2 :extend t))))
-   `(package-mark-delete-line ((,rhododendron-class (:foreground ,rhododendron-error :background ,rhododendron-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,rhododendron-success :background ,rhododendron-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,rhododendron-error :background ,rhododendron-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,rhododendron-class (:foreground ,rhododendron-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,rhododendron-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,rhododendron-class (:foreground ,rhododendron-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,rhododendron-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,rhododendron-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,rhododendron-class (:underline (:style wave :color ,rhododendron-success)))))
-   `(flymake-warning ((,rhododendron-class (:underline (:style wave :color ,rhododendron-warning)))))
-   `(flymake-error ((,rhododendron-class (:underline (:style wave :color ,rhododendron-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,rhododendron-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,rhododendron-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,rhododendron-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,rhododendron-class (:weight bold :foreground ,rhododendron-success))))
-   `(eww-invalid-certificate ((,rhododendron-class (:weight bold :foreground ,rhododendron-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,rhododendron-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,rhododendron-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-3 :box (:line-width 1 :color ,rhododendron-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-tab-3 :box (:line-width 1 :color ,rhododendron-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,rhododendron-white :background ,rhododendron-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-change))))
-   `(diff-hl-insert ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-success))))
-   `(diff-hl-delete ((,rhododendron-class (:foreground ,rhododendron-shadow :background ,rhododendron-error))))
+   `(diff-hl-change ((,class (:foreground ,rhododendron-shadow :background ,rhododendron-change))))
+   `(diff-hl-insert ((,class (:foreground ,rhododendron-shadow :background ,rhododendron-success))))
+   `(diff-hl-delete ((,class (:foreground ,rhododendron-shadow :background ,rhododendron-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,rhododendron-class (:foreground ,rhododendron-dark-purple-red))))
-   `(elfeed-search-date-face ((,rhododendron-class (:foreground ,rhododendron-purple-red))))
-   `(elfeed-search-feed-face ((,rhododendron-class (:foreground ,rhododendron-purple-blue))))
-   `(elfeed-search-title-face ((,rhododendron-class (:foreground ,rhododendron-purple))))
-   `(elfeed-search-unread-title-face ((,rhododendron-class (:weight bold :foreground ,rhododendron-deep-blue))))
-   `(elfeed-search-filter-face ((,rhododendron-class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,rhododendron-class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,rhododendron-class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,rhododendron-dark-purple-red))))
+   `(elfeed-search-date-face ((,class (:foreground ,rhododendron-purple-red))))
+   `(elfeed-search-feed-face ((,class (:foreground ,rhododendron-purple-blue))))
+   `(elfeed-search-title-face ((,class (:foreground ,rhododendron-purple))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,rhododendron-deep-blue))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,rhododendron-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,rhododendron-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,rhododendron-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,rhododendron-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,rhododendron-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,rhododendron-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,rhododendron-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,rhododendron-class (:foreground ,rhododendron-success))))
-   `(elfeed-log-debug-level-face ((,rhododendron-class (:foreground ,rhododendron-change))))
-   `(elfeed-log-warn-level-face ((,rhododendron-class (:foreground ,rhododendron-warning))))
-   `(elfeed-log-error-level-face ((,rhododendron-class (:foreground ,rhododendron-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,rhododendron-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,rhododendron-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,rhododendron-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,rhododendron-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,rhododendron-class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,rhododendron-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,rhododendron-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,rhododendron-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,rhododendron-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,rhododendron-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))
-   `(corfu-current ((,rhododendron-class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,rhododendron-class (:background ,rhododendron-shadow))))
-   `(corfu-border ((,rhododendron-class (:background ,rhododendron-shadow))))
+   `(corfu-default ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,rhododendron-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,rhododendron-shadow))))
+   `(corfu-border ((,class (:background ,rhododendron-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,rhododendron-class (:foreground ,rhododendron-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,rhododendron-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,rhododendron-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,rhododendron-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,rhododendron-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,rhododendron-class (:foreground ,rhododendron-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,rhododendron-class (:foreground ,rhododendron-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,rhododendron-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,rhododendron-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,rhododendron-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,rhododendron-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,rhododendron-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,rhododendron-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,rhododendron-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,rhododendron-class (:weight bold :background ,rhododendron-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,rhododendron-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,rhododendron-white :background ,rhododendron-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,rhododendron-class (:foreground ,rhododendron-fg-1 :background ,rhododendron-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,rhododendron-fg-1 :background ,rhododendron-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,rhododendron-class (:weight bold))))
-   `(keycast-key ((,rhododendron-class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,rhododendron-white :background ,rhododendron-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,rhododendron-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-rhododendron)
 

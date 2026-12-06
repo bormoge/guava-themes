@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (eucalyptus-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (eucalyptus-black                     "#000000")
@@ -130,314 +130,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))
+   `(default ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))
 
    ;; error, warning, success
-   `(error ((,eucalyptus-class (:foreground ,eucalyptus-error :weight bold))))
-   `(warning ((,eucalyptus-class (:foreground ,eucalyptus-warning :weight bold))))
-   `(success ((,eucalyptus-class (:foreground ,eucalyptus-success :weight bold))))
+   `(error ((,class (:foreground ,eucalyptus-error :weight bold))))
+   `(warning ((,class (:foreground ,eucalyptus-warning :weight bold))))
+   `(success ((,class (:foreground ,eucalyptus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,eucalyptus-class (:background ,eucalyptus-hl-1))))
+   `(highlight ((,class (:background ,eucalyptus-hl-1))))
 
    ;; shadow
-   `(shadow ((,eucalyptus-class (:foreground ,eucalyptus-shadow))))
+   `(shadow ((,class (:foreground ,eucalyptus-shadow))))
 
    ;; tooltip
-   `(tooltip ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-black :background ,eucalyptus-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,eucalyptus-black :background ,eucalyptus-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,eucalyptus-class (:background ,eucalyptus-region-1 :extend t))))
-   `(secondary-selection ((,eucalyptus-class (:background ,eucalyptus-region-2 :extend t))))
+   `(region ((,class (:background ,eucalyptus-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,eucalyptus-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-comment :weight medium))))
-   `(font-lock-string-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,eucalyptus-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,eucalyptus-class (:foreground ,eucalyptus-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,eucalyptus-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,eucalyptus-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,eucalyptus-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,eucalyptus-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,eucalyptus-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,eucalyptus-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,eucalyptus-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,eucalyptus-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,eucalyptus-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,eucalyptus-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line))))
+   `(cursor ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line))))
 
    ;; fringe
-   `(fringe ((,eucalyptus-class (:foreground ,eucalyptus-fl-builtin :background ,eucalyptus-bg-1))))
+   `(fringe ((,class (:foreground ,eucalyptus-fl-builtin :background ,eucalyptus-bg-1))))
 
    ;; line-number
-   `(line-number ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :inherit default))))
-   `(line-number-current-line ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,eucalyptus-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,eucalyptus-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line
+   `(mode-line ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line
                                                 :box ,(if guava-themes-boxed-mode-line
                                                           '(:line-width -1 :style released-button)
                                                         'unspecified)))))
-   `(mode-line-inactive ((,eucalyptus-class (:background ,eucalyptus-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,eucalyptus-class (:weight bold))))
-   `(mode-line-highlight ((,eucalyptus-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,eucalyptus-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,eucalyptus-mode-line))))
 
    ;; borders
-   `(vertical-border ((,eucalyptus-class (:foreground ,eucalyptus-mode-line))))
+   `(vertical-border ((,class (:foreground ,eucalyptus-mode-line))))
 
    ;; header-line
-   `(header-line ((,eucalyptus-class (:background ,eucalyptus-tab-1 :inherit mode-line))))
-   `(which-func ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-mode-line-modified))))
+   `(header-line ((,class (:background ,eucalyptus-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,eucalyptus-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,eucalyptus-class (:foreground ,eucalyptus-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,eucalyptus-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,eucalyptus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,eucalyptus-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,eucalyptus-class (:foreground ,eucalyptus-bg-1 :background ,eucalyptus-paren))))
-   `(show-paren-mismatch ((,eucalyptus-class (:background ,eucalyptus-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,eucalyptus-bg-1 :background ,eucalyptus-paren))))
+   `(show-paren-mismatch ((,class (:background ,eucalyptus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,eucalyptus-class (:background ,eucalyptus-error))))
+   `(trailing-whitespace ((,class (:background ,eucalyptus-error))))
 
    ;; links
-   `(link ((,eucalyptus-class (:foreground ,eucalyptus-cyan :underline t :weight bold))))
-   `(link-visited ((,eucalyptus-class (:foreground ,eucalyptus-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,eucalyptus-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,eucalyptus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,eucalyptus-class (:foreground ,eucalyptus-alt-deep-blue :weight medium))))
-   `(outline-2 ((,eucalyptus-class (:foreground ,eucalyptus-alt-green :weight medium))))
-   `(outline-3 ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue :weight medium))))
-   `(outline-4 ((,eucalyptus-class (:foreground ,eucalyptus-deep-red :weight medium))))
-   `(outline-5 ((,eucalyptus-class (:inherit outline-1))))
-   `(outline-6 ((,eucalyptus-class (:inherit outline-2))))
-   `(outline-7 ((,eucalyptus-class (:inherit outline-3))))
-   `(outline-8 ((,eucalyptus-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,eucalyptus-alt-deep-blue :weight medium))))
+   `(outline-2 ((,class (:foreground ,eucalyptus-alt-green :weight medium))))
+   `(outline-3 ((,class (:foreground ,eucalyptus-deep-blue :weight medium))))
+   `(outline-4 ((,class (:foreground ,eucalyptus-deep-red :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,eucalyptus-class (:foreground ,eucalyptus-cyan))))
-   `(escape-glyph ((,eucalyptus-class (:inherit homoglyph))))
-   `(nobreak-space ((,eucalyptus-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,eucalyptus-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,eucalyptus-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,eucalyptus-class (:background ,eucalyptus-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,eucalyptus-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,eucalyptus-class (:foreground ,eucalyptus-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,eucalyptus-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-header :extend t))))
-   `(diff-file-header ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-black :background ,eucalyptus-diff-file-header :extend t))))
-   `(diff-context ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,eucalyptus-black :background ,eucalyptus-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,eucalyptus-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,eucalyptus-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,eucalyptus-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,eucalyptus-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,eucalyptus-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,eucalyptus-class (:foreground ,eucalyptus-black :background ,eucalyptus-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,eucalyptus-black :background ,eucalyptus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,eucalyptus-class (:weight medium :background ,eucalyptus-hl-2 :inherit highlight))))
-   `(completions-common-part ((,eucalyptus-class (:foreground ,eucalyptus-change :weight bold))))
-   `(completions-first-difference ((,eucalyptus-class (:foreground ,eucalyptus-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,eucalyptus-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,eucalyptus-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,eucalyptus-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,eucalyptus-class (:foreground ,eucalyptus-error :weight bold))))
-   `(org-done ((,eucalyptus-class (:foreground ,eucalyptus-success :weight bold))))
-   `(org-hide ((,eucalyptus-class (:foreground ,eucalyptus-bg-1))))
-   `(org-table ((,eucalyptus-class (:foreground ,eucalyptus-alt-deep-blue))))
-   `(org-table-header ((,eucalyptus-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,eucalyptus-class (:foreground ,eucalyptus-deep-purple))))
-   `(org-date-selected ((,eucalyptus-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-2))))
-   `(org-headline-done ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-1))))
-   `(org-document-title ((,eucalyptus-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,eucalyptus-class (:inherit shadow))))
-   `(org-meta-line ((,eucalyptus-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,eucalyptus-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,eucalyptus-error :weight bold))))
+   `(org-done ((,class (:foreground ,eucalyptus-success :weight bold))))
+   `(org-hide ((,class (:foreground ,eucalyptus-bg-1))))
+   `(org-table ((,class (:foreground ,eucalyptus-alt-deep-blue))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,eucalyptus-deep-purple))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,eucalyptus-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,eucalyptus-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,eucalyptus-class (:foreground ,eucalyptus-tab-3))))
-   `(window-divider-first-pixel ((,eucalyptus-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,eucalyptus-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,eucalyptus-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-2))))
-   `(isearch-fail ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-error))))
-   `(lazy-highlight ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3))))
-   `(isearch-group-1 ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-0))))
-   `(isearch-group-2 ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-error))))
+   `(lazy-highlight ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,eucalyptus-class (:inherit isearch))))
-   `(match ((,eucalyptus-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,eucalyptus-class (:background ,eucalyptus-tetradic-b-0 :foreground ,eucalyptus-white))))
-   `(reb-match-1 ((,eucalyptus-class (:background ,eucalyptus-tetradic-b-1 :foreground ,eucalyptus-white))))
-   `(reb-match-2 ((,eucalyptus-class (:background ,eucalyptus-tetradic-b-2 :foreground ,eucalyptus-white))))
-   `(reb-match-3 ((,eucalyptus-class (:background ,eucalyptus-tetradic-b-3 :foreground ,eucalyptus-white))))
+   `(reb-match-0 ((,class (:background ,eucalyptus-tetradic-b-0 :foreground ,eucalyptus-white))))
+   `(reb-match-1 ((,class (:background ,eucalyptus-tetradic-b-1 :foreground ,eucalyptus-white))))
+   `(reb-match-2 ((,class (:background ,eucalyptus-tetradic-b-2 :foreground ,eucalyptus-white))))
+   `(reb-match-3 ((,class (:background ,eucalyptus-tetradic-b-3 :foreground ,eucalyptus-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,eucalyptus-class (:foreground ,eucalyptus-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,eucalyptus-class (:background ,eucalyptus-tab-3))))
-   `(custom-variable-tag ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tab-2))))
-   `(custom-group-tag ((,eucalyptus-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,eucalyptus-class (:foreground ,eucalyptus-fl-keyword))))
+   `(custom-button ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,eucalyptus-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,eucalyptus-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,eucalyptus-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,eucalyptus-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,eucalyptus-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,eucalyptus-class (:background ,eucalyptus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,eucalyptus-class (:background ,eucalyptus-tab-3))))
+   `(widget-field ((,class (:background ,eucalyptus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,eucalyptus-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,eucalyptus-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,eucalyptus-class (:foreground ,eucalyptus-success :background ,eucalyptus-hl-2 :extend t))))
-   `(package-mark-delete-line ((,eucalyptus-class (:foreground ,eucalyptus-error :background ,eucalyptus-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,eucalyptus-success :background ,eucalyptus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,eucalyptus-error :background ,eucalyptus-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,eucalyptus-class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,eucalyptus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,eucalyptus-class (:foreground ,eucalyptus-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,eucalyptus-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,eucalyptus-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,eucalyptus-class (:underline (:style wave :color ,eucalyptus-success)))))
-   `(flymake-warning ((,eucalyptus-class (:underline (:style wave :color ,eucalyptus-warning)))))
-   `(flymake-error ((,eucalyptus-class (:underline (:style wave :color ,eucalyptus-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,eucalyptus-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,eucalyptus-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,eucalyptus-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-success))))
-   `(eww-invalid-certificate ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,eucalyptus-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,eucalyptus-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-3 :box (:line-width 1 :color ,eucalyptus-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-tab-3 :box (:line-width 1 :color ,eucalyptus-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-change))))
-   `(diff-hl-insert ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-success))))
-   `(diff-hl-delete ((,eucalyptus-class (:foreground ,eucalyptus-shadow :background ,eucalyptus-error))))
+   `(diff-hl-change ((,class (:foreground ,eucalyptus-shadow :background ,eucalyptus-change))))
+   `(diff-hl-insert ((,class (:foreground ,eucalyptus-shadow :background ,eucalyptus-success))))
+   `(diff-hl-delete ((,class (:foreground ,eucalyptus-shadow :background ,eucalyptus-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,eucalyptus-class (:foreground ,eucalyptus-light-blue))))
-   `(elfeed-search-date-face ((,eucalyptus-class (:foreground ,eucalyptus-fg-1))))
-   `(elfeed-search-feed-face ((,eucalyptus-class (:foreground ,eucalyptus-deep-blue))))
-   `(elfeed-search-title-face ((,eucalyptus-class (:foreground ,eucalyptus-gray))))
-   `(elfeed-search-unread-title-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-green))))
-   `(elfeed-search-filter-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,eucalyptus-class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,eucalyptus-light-blue))))
+   `(elfeed-search-date-face ((,class (:foreground ,eucalyptus-fg-1))))
+   `(elfeed-search-feed-face ((,class (:foreground ,eucalyptus-deep-blue))))
+   `(elfeed-search-title-face ((,class (:foreground ,eucalyptus-gray))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,eucalyptus-green))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,eucalyptus-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,eucalyptus-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,eucalyptus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,eucalyptus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,eucalyptus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,eucalyptus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,eucalyptus-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,eucalyptus-class (:foreground ,eucalyptus-success))))
-   `(elfeed-log-debug-level-face ((,eucalyptus-class (:foreground ,eucalyptus-change))))
-   `(elfeed-log-warn-level-face ((,eucalyptus-class (:foreground ,eucalyptus-warning))))
-   `(elfeed-log-error-level-face ((,eucalyptus-class (:foreground ,eucalyptus-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,eucalyptus-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,eucalyptus-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,eucalyptus-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,eucalyptus-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,eucalyptus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,eucalyptus-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,eucalyptus-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,eucalyptus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,eucalyptus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,eucalyptus-class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))
-   `(corfu-current ((,eucalyptus-class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,eucalyptus-class (:background ,eucalyptus-shadow))))
-   `(corfu-border ((,eucalyptus-class (:background ,eucalyptus-shadow))))
+   `(corfu-default ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,eucalyptus-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,eucalyptus-shadow))))
+   `(corfu-border ((,class (:background ,eucalyptus-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,eucalyptus-class (:foreground ,eucalyptus-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,eucalyptus-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,eucalyptus-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,eucalyptus-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,eucalyptus-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,eucalyptus-class (:foreground ,eucalyptus-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,eucalyptus-class (:foreground ,eucalyptus-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,eucalyptus-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,eucalyptus-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,eucalyptus-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,eucalyptus-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,eucalyptus-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,eucalyptus-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,eucalyptus-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,eucalyptus-class (:weight bold :background ,eucalyptus-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,eucalyptus-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,eucalyptus-class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,eucalyptus-fg-1 :background ,eucalyptus-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,eucalyptus-class (:weight bold))))
-   `(keycast-key ((,eucalyptus-class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,eucalyptus-white :background ,eucalyptus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,eucalyptus-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 
 (provide-theme 'guava-themes-eucalyptus)

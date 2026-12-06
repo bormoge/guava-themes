@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (citrus-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (citrus-black                     "#000000")
@@ -137,314 +137,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
+   `(default ((,class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
 
    ;; error, warning, success
-   `(error ((,citrus-class (:foreground ,citrus-error :weight bold))))
-   `(warning ((,citrus-class (:foreground ,citrus-warning :weight bold))))
-   `(success ((,citrus-class (:foreground ,citrus-success :weight bold))))
+   `(error ((,class (:foreground ,citrus-error :weight bold))))
+   `(warning ((,class (:foreground ,citrus-warning :weight bold))))
+   `(success ((,class (:foreground ,citrus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,citrus-class (:background ,citrus-hl-1))))
+   `(highlight ((,class (:background ,citrus-hl-1))))
 
    ;; shadow
-   `(shadow ((,citrus-class (:foreground ,citrus-shadow))))
+   `(shadow ((,class (:foreground ,citrus-shadow))))
 
    ;; tooltip
-   `(tooltip ((,citrus-class (:weight bold :foreground ,citrus-black :background ,citrus-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,citrus-black :background ,citrus-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,citrus-class (:background ,citrus-region-1 :extend t))))
-   `(secondary-selection ((,citrus-class (:background ,citrus-region-2 :extend t))))
+   `(region ((,class (:background ,citrus-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,citrus-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,citrus-class (:foreground ,citrus-fl-comment :weight medium))))
-   `(font-lock-string-face ((,citrus-class (:foreground ,citrus-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,citrus-class (:foreground ,citrus-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,citrus-class (:foreground ,citrus-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,citrus-class (:foreground ,citrus-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,citrus-class (:foreground ,citrus-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,citrus-class (:foreground ,citrus-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,citrus-class (:foreground ,citrus-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,citrus-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,citrus-class (:foreground ,citrus-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,citrus-class (:foreground ,citrus-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,citrus-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,citrus-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,citrus-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,citrus-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,citrus-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,citrus-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,citrus-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,citrus-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,citrus-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,citrus-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,citrus-class (:foreground ,citrus-white :background ,citrus-mode-line))))
+   `(cursor ((,class (:foreground ,citrus-white :background ,citrus-mode-line))))
 
    ;; fringe
-   `(fringe ((,citrus-class (:foreground ,citrus-fl-builtin :background ,citrus-bg-1))))
+   `(fringe ((,class (:foreground ,citrus-fl-builtin :background ,citrus-bg-1))))
 
    ;; line-number
-   `(line-number ((,citrus-class (:foreground ,citrus-fg-1 :inherit default))))
-   `(line-number-current-line ((,citrus-class (:foreground ,citrus-tab-1 :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,citrus-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,citrus-tab-1 :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,citrus-white :background ,citrus-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,citrus-class (:foreground ,citrus-white :background ,citrus-mode-line
+   `(mode-line ((,class (:foreground ,citrus-white :background ,citrus-mode-line
                                             :box ,(if guava-themes-boxed-mode-line
                                                       '(:line-width -1 :style released-button)
                                                     'unspecified)))))
-   `(mode-line-inactive ((,citrus-class (:background ,citrus-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,citrus-class (:weight bold))))
-   `(mode-line-highlight ((,citrus-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,citrus-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,citrus-class (:weight bold :foreground ,citrus-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,citrus-mode-line))))
 
    ;; borders
-   `(vertical-border ((,citrus-class (:foreground ,citrus-mode-line))))
+   `(vertical-border ((,class (:foreground ,citrus-mode-line))))
 
    ;; header-line
-   `(header-line ((,citrus-class (:background ,citrus-tab-1 :inherit mode-line))))
-   `(which-func ((,citrus-class (:weight bold :foreground ,citrus-mode-line-modified))))
+   `(header-line ((,class (:background ,citrus-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,citrus-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,citrus-white :background ,citrus-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,citrus-class (:foreground ,citrus-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,citrus-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,citrus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,citrus-white :background ,citrus-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,citrus-white :background ,citrus-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,citrus-white :background ,citrus-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,citrus-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,citrus-class (:foreground ,citrus-bg-1 :background ,citrus-paren))))
-   `(show-paren-mismatch ((,citrus-class (:background ,citrus-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,citrus-bg-1 :background ,citrus-paren))))
+   `(show-paren-mismatch ((,class (:background ,citrus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,citrus-class (:background ,citrus-error))))
+   `(trailing-whitespace ((,class (:background ,citrus-error))))
 
    ;; links
-   `(link ((,citrus-class (:foreground ,citrus-cyan :underline t :weight bold))))
-   `(link-visited ((,citrus-class (:foreground ,citrus-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,citrus-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,citrus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,citrus-class (:foreground ,citrus-blue :weight medium))))
-   `(outline-2 ((,citrus-class (:foreground ,citrus-green-blue :weight medium))))
-   `(outline-3 ((,citrus-class (:foreground ,citrus-deep-purple :weight medium))))
-   `(outline-4 ((,citrus-class (:foreground ,citrus-deep-red :weight medium))))
-   `(outline-5 ((,citrus-class (:inherit outline-1))))
-   `(outline-6 ((,citrus-class (:inherit outline-2))))
-   `(outline-7 ((,citrus-class (:inherit outline-3))))
-   `(outline-8 ((,citrus-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,citrus-blue :weight medium))))
+   `(outline-2 ((,class (:foreground ,citrus-green-blue :weight medium))))
+   `(outline-3 ((,class (:foreground ,citrus-deep-purple :weight medium))))
+   `(outline-4 ((,class (:foreground ,citrus-deep-red :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,citrus-class (:foreground ,citrus-cyan))))
-   `(escape-glyph ((,citrus-class (:inherit homoglyph))))
-   `(nobreak-space ((,citrus-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,citrus-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,citrus-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,citrus-class (:background ,citrus-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,citrus-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,citrus-class (:foreground ,citrus-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,citrus-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-header :extend t))))
-   `(diff-file-header ((,citrus-class (:weight bold :foreground ,citrus-black :background ,citrus-diff-file-header :extend t))))
-   `(diff-context ((,citrus-class (:foreground ,citrus-black :background ,citrus-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,citrus-black :background ,citrus-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,citrus-black :background ,citrus-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,citrus-black :background ,citrus-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,citrus-black :background ,citrus-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,citrus-black :background ,citrus-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,citrus-black :background ,citrus-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,citrus-black :background ,citrus-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,citrus-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,citrus-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,citrus-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,citrus-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,citrus-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,citrus-class (:foreground ,citrus-black :background ,citrus-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,citrus-black :background ,citrus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,citrus-class (:weight medium :background ,citrus-hl-2 :inherit highlight))))
-   `(completions-common-part ((,citrus-class (:foreground ,citrus-change :weight bold))))
-   `(completions-first-difference ((,citrus-class (:foreground ,citrus-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,citrus-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,citrus-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,citrus-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,citrus-class (:foreground ,citrus-error :weight bold))))
-   `(org-done ((,citrus-class (:foreground ,citrus-success :weight bold))))
-   `(org-hide ((,citrus-class (:foreground ,citrus-bg-1))))
-   `(org-table ((,citrus-class (:foreground ,citrus-orange-red))))
-   `(org-table-header ((,citrus-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,citrus-class (:foreground ,citrus-purple-red))))
-   `(org-date-selected ((,citrus-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,citrus-class (:foreground ,citrus-tetradic-b-2))))
-   `(org-headline-done ((,citrus-class (:foreground ,citrus-tetradic-b-1))))
-   `(org-document-title ((,citrus-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,citrus-class (:inherit shadow))))
-   `(org-meta-line ((,citrus-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,citrus-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,citrus-error :weight bold))))
+   `(org-done ((,class (:foreground ,citrus-success :weight bold))))
+   `(org-hide ((,class (:foreground ,citrus-bg-1))))
+   `(org-table ((,class (:foreground ,citrus-orange-red))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,citrus-purple-red))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,citrus-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,citrus-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,citrus-class (:foreground ,citrus-tab-3))))
-   `(window-divider-first-pixel ((,citrus-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,citrus-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,citrus-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-2))))
-   `(isearch-fail ((,citrus-class (:foreground ,citrus-white :background ,citrus-error))))
-   `(lazy-highlight ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-3))))
-   `(isearch-group-1 ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-0))))
-   `(isearch-group-2 ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,citrus-white :background ,citrus-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,citrus-white :background ,citrus-error))))
+   `(lazy-highlight ((,class (:foreground ,citrus-white :background ,citrus-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,citrus-white :background ,citrus-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,citrus-white :background ,citrus-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,citrus-class (:inherit isearch))))
-   `(match ((,citrus-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,citrus-class (:background ,citrus-tetradic-b-0 :foreground ,citrus-white))))
-   `(reb-match-1 ((,citrus-class (:background ,citrus-tetradic-b-1 :foreground ,citrus-white))))
-   `(reb-match-2 ((,citrus-class (:background ,citrus-tetradic-b-2 :foreground ,citrus-white))))
-   `(reb-match-3 ((,citrus-class (:background ,citrus-tetradic-b-3 :foreground ,citrus-white))))
+   `(reb-match-0 ((,class (:background ,citrus-tetradic-b-0 :foreground ,citrus-white))))
+   `(reb-match-1 ((,class (:background ,citrus-tetradic-b-1 :foreground ,citrus-white))))
+   `(reb-match-2 ((,class (:background ,citrus-tetradic-b-2 :foreground ,citrus-white))))
+   `(reb-match-3 ((,class (:background ,citrus-tetradic-b-3 :foreground ,citrus-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-1 :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,citrus-class (:foreground ,citrus-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,citrus-class (:foreground ,citrus-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,citrus-class (:background ,citrus-tab-3))))
-   `(custom-variable-tag ((,citrus-class (:weight bold :foreground ,citrus-tab-2))))
-   `(custom-group-tag ((,citrus-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,citrus-class (:foreground ,citrus-fl-keyword))))
+   `(custom-button ((,class (:foreground ,citrus-white :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,citrus-white :background ,citrus-tab-1 :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,citrus-white :background ,citrus-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,citrus-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,citrus-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,citrus-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,citrus-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,citrus-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,citrus-class (:background ,citrus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,citrus-class (:background ,citrus-tab-3))))
+   `(widget-field ((,class (:background ,citrus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,citrus-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,citrus-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,citrus-class (:foreground ,citrus-success :background ,citrus-hl-2 :extend t))))
-   `(package-mark-delete-line ((,citrus-class (:foreground ,citrus-error :background ,citrus-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,citrus-success :background ,citrus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,citrus-error :background ,citrus-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,citrus-class (:foreground ,citrus-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,citrus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,citrus-class (:foreground ,citrus-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,citrus-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,citrus-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,citrus-class (:underline (:style wave :color ,citrus-success)))))
-   `(flymake-warning ((,citrus-class (:underline (:style wave :color ,citrus-warning)))))
-   `(flymake-error ((,citrus-class (:underline (:style wave :color ,citrus-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,citrus-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,citrus-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,citrus-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,citrus-class (:weight bold :foreground ,citrus-success))))
-   `(eww-invalid-certificate ((,citrus-class (:weight bold :foreground ,citrus-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,citrus-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,citrus-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-tab-3 :box (:line-width 1 :color ,citrus-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,citrus-fg-1 :background ,citrus-tab-3 :box (:line-width 1 :color ,citrus-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,citrus-class (:foreground ,citrus-white :background ,citrus-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,citrus-white :background ,citrus-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,citrus-class (:foreground ,citrus-shadow :background ,citrus-change))))
-   `(diff-hl-insert ((,citrus-class (:foreground ,citrus-shadow :background ,citrus-success))))
-   `(diff-hl-delete ((,citrus-class (:foreground ,citrus-shadow :background ,citrus-error))))
+   `(diff-hl-change ((,class (:foreground ,citrus-shadow :background ,citrus-change))))
+   `(diff-hl-insert ((,class (:foreground ,citrus-shadow :background ,citrus-success))))
+   `(diff-hl-delete ((,class (:foreground ,citrus-shadow :background ,citrus-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,citrus-class (:foreground ,citrus-deep-yellow))))
-   `(elfeed-search-date-face ((,citrus-class (:foreground ,citrus-green-blue))))
-   `(elfeed-search-feed-face ((,citrus-class (:foreground ,citrus-green-lime))))
-   `(elfeed-search-title-face ((,citrus-class (:foreground ,citrus-brown))))
-   `(elfeed-search-unread-title-face ((,citrus-class (:weight bold :foreground ,citrus-deep-orange))))
-   `(elfeed-search-filter-face ((,citrus-class (:weight bold :foreground ,citrus-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,citrus-class (:weight bold :foreground ,citrus-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,citrus-class (:weight bold :foreground ,citrus-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,citrus-deep-yellow))))
+   `(elfeed-search-date-face ((,class (:foreground ,citrus-green-blue))))
+   `(elfeed-search-feed-face ((,class (:foreground ,citrus-green-lime))))
+   `(elfeed-search-title-face ((,class (:foreground ,citrus-brown))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,citrus-deep-orange))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,citrus-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,citrus-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,citrus-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,citrus-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,citrus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,citrus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,citrus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,citrus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,citrus-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,citrus-class (:foreground ,citrus-success))))
-   `(elfeed-log-debug-level-face ((,citrus-class (:foreground ,citrus-change))))
-   `(elfeed-log-warn-level-face ((,citrus-class (:foreground ,citrus-warning))))
-   `(elfeed-log-error-level-face ((,citrus-class (:foreground ,citrus-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,citrus-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,citrus-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,citrus-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,citrus-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,citrus-class (:foreground ,citrus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,citrus-class (:foreground ,citrus-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,citrus-class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,citrus-class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,citrus-class (:foreground ,citrus-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,citrus-class (:foreground ,citrus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,citrus-class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,citrus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,citrus-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,citrus-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,citrus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,citrus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
-   `(corfu-current ((,citrus-class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,citrus-class (:background ,citrus-shadow))))
-   `(corfu-border ((,citrus-class (:background ,citrus-shadow))))
+   `(corfu-default ((,class (:foreground ,citrus-fg-1 :background ,citrus-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,citrus-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,citrus-shadow))))
+   `(corfu-border ((,class (:background ,citrus-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,citrus-class (:foreground ,citrus-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,citrus-class (:foreground ,citrus-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,citrus-class (:foreground ,citrus-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,citrus-class (:foreground ,citrus-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,citrus-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,citrus-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,citrus-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,citrus-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,citrus-class (:foreground ,citrus-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,citrus-class (:foreground ,citrus-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,citrus-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,citrus-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,citrus-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,citrus-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,citrus-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,citrus-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,citrus-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,citrus-class (:weight bold :background ,citrus-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,citrus-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,citrus-class (:foreground ,citrus-white :background ,citrus-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,citrus-white :background ,citrus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,citrus-class (:foreground ,citrus-fg-1 :background ,citrus-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,citrus-fg-1 :background ,citrus-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,citrus-class (:weight bold))))
-   `(keycast-key ((,citrus-class (:foreground ,citrus-white :background ,citrus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,citrus-white :background ,citrus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,citrus-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-citrus)
 

@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (acer-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (acer-black                     "#000000")
@@ -132,314 +132,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,acer-class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
+   `(default ((,class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
 
    ;; error, warning, success
-   `(error ((,acer-class (:foreground ,acer-error :weight bold))))
-   `(warning ((,acer-class (:foreground ,acer-warning :weight bold))))
-   `(success ((,acer-class (:foreground ,acer-success :weight bold))))
+   `(error ((,class (:foreground ,acer-error :weight bold))))
+   `(warning ((,class (:foreground ,acer-warning :weight bold))))
+   `(success ((,class (:foreground ,acer-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,acer-class (:background ,acer-hl-1))))
+   `(highlight ((,class (:background ,acer-hl-1))))
 
    ;; shadow
-   `(shadow ((,acer-class (:foreground ,acer-shadow))))
+   `(shadow ((,class (:foreground ,acer-shadow))))
 
    ;; tooltip
-   `(tooltip ((,acer-class (:weight bold :foreground ,acer-black :background ,acer-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,acer-black :background ,acer-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,acer-class (:background ,acer-region-1 :extend t))))
-   `(secondary-selection ((,acer-class (:background ,acer-region-2 :extend t))))
+   `(region ((,class (:background ,acer-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,acer-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,acer-class (:foreground ,acer-fl-comment :weight medium))))
-   `(font-lock-string-face ((,acer-class (:foreground ,acer-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,acer-class (:foreground ,acer-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,acer-class (:foreground ,acer-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,acer-class (:foreground ,acer-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,acer-class (:foreground ,acer-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,acer-class (:foreground ,acer-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,acer-class (:foreground ,acer-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,acer-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,acer-class (:foreground ,acer-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,acer-class (:foreground ,acer-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,acer-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,acer-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,acer-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,acer-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,acer-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,acer-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,acer-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,acer-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,acer-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,acer-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,acer-class (:foreground ,acer-black :background ,acer-mode-line))))
+   `(cursor ((,class (:foreground ,acer-black :background ,acer-mode-line))))
 
    ;; fringe
-   `(fringe ((,acer-class (:foreground ,acer-fl-builtin :background ,acer-bg-1))))
+   `(fringe ((,class (:foreground ,acer-fl-builtin :background ,acer-bg-1))))
 
    ;; line-number
-   `(line-number ((,acer-class (:foreground ,acer-fg-1 :inherit default))))
-   `(line-number-current-line ((,acer-class (:foreground ,acer-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,acer-class (:foreground ,acer-white :background ,acer-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,acer-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,acer-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,acer-white :background ,acer-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,acer-white :background ,acer-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,acer-class (:foreground ,acer-white :background ,acer-mode-line
+   `(mode-line ((,class (:foreground ,acer-white :background ,acer-mode-line
                                           :box ,(if guava-themes-boxed-mode-line
                                                     '(:line-width -1 :style released-button)
                                                   'unspecified)))))
-   `(mode-line-inactive ((,acer-class (:background ,acer-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,acer-class (:weight bold))))
-   `(mode-line-highlight ((,acer-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,acer-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,acer-class (:weight bold :foreground ,acer-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,acer-mode-line))))
 
    ;; borders
-   `(vertical-border ((,acer-class (:foreground ,acer-mode-line))))
+   `(vertical-border ((,class (:foreground ,acer-mode-line))))
 
    ;; header-line
-   `(header-line ((,acer-class (:background ,acer-tab-1 :inherit mode-line))))
-   `(which-func ((,acer-class (:weight bold :foreground ,acer-mode-line-modified))))
+   `(header-line ((,class (:background ,acer-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,acer-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,acer-class (:foreground ,acer-white :background ,acer-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,acer-white :background ,acer-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,acer-white :background ,acer-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,acer-class (:foreground ,acer-white :background ,acer-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,acer-class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,acer-class (:foreground ,acer-white :background ,acer-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,acer-class (:foreground ,acer-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,acer-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,acer-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,acer-white :background ,acer-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,acer-white :background ,acer-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,acer-white :background ,acer-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,acer-white :background ,acer-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,acer-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,acer-class (:foreground ,acer-bg-1 :background ,acer-paren))))
-   `(show-paren-mismatch ((,acer-class (:background ,acer-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,acer-bg-1 :background ,acer-paren))))
+   `(show-paren-mismatch ((,class (:background ,acer-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,acer-class (:background ,acer-error))))
+   `(trailing-whitespace ((,class (:background ,acer-error))))
 
    ;; links
-   `(link ((,acer-class (:foreground ,acer-cyan :underline t :weight bold))))
-   `(link-visited ((,acer-class (:foreground ,acer-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,acer-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,acer-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,acer-class (:foreground ,acer-purple-red :weight medium))))
-   `(outline-2 ((,acer-class (:foreground ,acer-deep-green :weight medium))))
-   `(outline-3 ((,acer-class (:foreground ,acer-purple :weight medium))))
-   `(outline-4 ((,acer-class (:foreground ,acer-deep-blue :weight medium))))
-   `(outline-5 ((,acer-class (:inherit outline-1))))
-   `(outline-6 ((,acer-class (:inherit outline-2))))
-   `(outline-7 ((,acer-class (:inherit outline-3))))
-   `(outline-8 ((,acer-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,acer-purple-red :weight medium))))
+   `(outline-2 ((,class (:foreground ,acer-deep-green :weight medium))))
+   `(outline-3 ((,class (:foreground ,acer-purple :weight medium))))
+   `(outline-4 ((,class (:foreground ,acer-deep-blue :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,acer-class (:foreground ,acer-cyan))))
-   `(escape-glyph ((,acer-class (:inherit homoglyph))))
-   `(nobreak-space ((,acer-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,acer-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,acer-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,acer-class (:background ,acer-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,acer-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,acer-class (:foreground ,acer-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,acer-dark-cyan :background "grey96" :box (:line-width (-1 . -1) :color "grey80") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,acer-class (:foreground ,acer-black :background ,acer-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,acer-class (:foreground ,acer-black :background ,acer-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,acer-class (:foreground ,acer-black :background ,acer-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,acer-class (:foreground ,acer-black :background ,acer-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,acer-class (:foreground ,acer-black :background ,acer-diff-header :extend t))))
-   `(diff-file-header ((,acer-class (:weight bold :foreground ,acer-black :background ,acer-diff-file-header :extend t))))
-   `(diff-context ((,acer-class (:foreground ,acer-black :background ,acer-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,acer-black :background ,acer-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,acer-black :background ,acer-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,acer-black :background ,acer-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,acer-black :background ,acer-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,acer-black :background ,acer-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,acer-black :background ,acer-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,acer-black :background ,acer-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,acer-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,acer-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,acer-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,acer-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,acer-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,acer-class (:foreground ,acer-black :background ,acer-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,acer-black :background ,acer-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,acer-class (:weight medium :background ,acer-hl-2 :inherit highlight))))
-   `(completions-common-part ((,acer-class (:foreground ,acer-change :weight bold))))
-   `(completions-first-difference ((,acer-class (:foreground ,acer-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,acer-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,acer-change :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,acer-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,acer-class (:foreground ,acer-error :weight bold))))
-   `(org-done ((,acer-class (:foreground ,acer-success :weight bold))))
-   `(org-hide ((,acer-class (:foreground ,acer-bg-1))))
-   `(org-table ((,acer-class (:foreground ,acer-deep-green))))
-   `(org-table-header ((,acer-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,acer-class (:foreground ,acer-light-blue))))
-   `(org-date-selected ((,acer-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,acer-class (:foreground ,acer-tetradic-b-0))))
-   `(org-headline-done ((,acer-class (:foreground ,acer-tetradic-b-3))))
-   `(org-document-title ((,acer-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,acer-class (:inherit shadow))))
-   `(org-meta-line ((,acer-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,acer-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,acer-error :weight bold))))
+   `(org-done ((,class (:foreground ,acer-success :weight bold))))
+   `(org-hide ((,class (:foreground ,acer-bg-1))))
+   `(org-table ((,class (:foreground ,acer-deep-green))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,acer-light-blue))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,acer-tetradic-b-0))))
+   `(org-headline-done ((,class (:foreground ,acer-tetradic-b-3))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,acer-class (:foreground ,acer-tab-3))))
-   `(window-divider-first-pixel ((,acer-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,acer-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,acer-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-2))))
-   `(isearch-fail ((,acer-class (:foreground ,acer-white :background ,acer-error))))
-   `(lazy-highlight ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-3))))
-   `(isearch-group-1 ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-0))))
-   `(isearch-group-2 ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,acer-white :background ,acer-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,acer-white :background ,acer-error))))
+   `(lazy-highlight ((,class (:foreground ,acer-white :background ,acer-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,acer-white :background ,acer-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,acer-white :background ,acer-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,acer-class (:inherit isearch))))
-   `(match ((,acer-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,acer-class (:background ,acer-tetradic-b-0 :foreground ,acer-white))))
-   `(reb-match-1 ((,acer-class (:background ,acer-tetradic-b-1 :foreground ,acer-white))))
-   `(reb-match-2 ((,acer-class (:background ,acer-tetradic-b-2 :foreground ,acer-white))))
-   `(reb-match-3 ((,acer-class (:background ,acer-tetradic-b-3 :foreground ,acer-white))))
+   `(reb-match-0 ((,class (:background ,acer-tetradic-b-0 :foreground ,acer-white))))
+   `(reb-match-1 ((,class (:background ,acer-tetradic-b-1 :foreground ,acer-white))))
+   `(reb-match-2 ((,class (:background ,acer-tetradic-b-2 :foreground ,acer-white))))
+   `(reb-match-3 ((,class (:background ,acer-tetradic-b-3 :foreground ,acer-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,acer-class (:foreground ,acer-white :background ,acer-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,acer-class (:foreground ,acer-white :background ,acer-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,acer-class (:foreground ,acer-white :background ,acer-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,acer-class (:foreground ,acer-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,acer-class (:foreground ,acer-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,acer-class (:background ,acer-tab-3))))
-   `(custom-variable-tag ((,acer-class (:weight bold :foreground ,acer-tab-2))))
-   `(custom-group-tag ((,acer-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,acer-class (:foreground ,acer-fl-keyword))))
+   `(custom-button ((,class (:foreground ,acer-white :background ,acer-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,acer-white :background ,acer-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,acer-white :background ,acer-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,acer-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,acer-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,acer-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,acer-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,acer-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,acer-class (:background ,acer-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,acer-class (:background ,acer-tab-3))))
+   `(widget-field ((,class (:background ,acer-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,acer-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,acer-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,acer-class (:foreground ,acer-success :background ,acer-hl-2 :extend t))))
-   `(package-mark-delete-line ((,acer-class (:foreground ,acer-error :background ,acer-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,acer-success :background ,acer-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,acer-error :background ,acer-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,acer-class (:foreground ,acer-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,acer-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,acer-class (:foreground ,acer-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,acer-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,acer-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,acer-class (:underline (:style wave :color ,acer-success)))))
-   `(flymake-warning ((,acer-class (:underline (:style wave :color ,acer-warning)))))
-   `(flymake-error ((,acer-class (:underline (:style wave :color ,acer-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,acer-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,acer-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,acer-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,acer-class (:weight bold :foreground ,acer-success))))
-   `(eww-invalid-certificate ((,acer-class (:weight bold :foreground ,acer-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,acer-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,acer-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,acer-fg-1 :background ,acer-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,acer-fg-1 :background ,acer-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,acer-fg-1 :background ,acer-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,acer-fg-1 :background ,acer-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,acer-fg-1 :background ,acer-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,acer-class (:foreground ,acer-fg-1 :background ,acer-tab-3 :box (:line-width 1 :color ,acer-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,acer-fg-1 :background ,acer-tab-3 :box (:line-width 1 :color ,acer-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,acer-class (:foreground ,acer-white :background ,acer-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,acer-white :background ,acer-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,acer-class (:foreground ,acer-shadow :background ,acer-change))))
-   `(diff-hl-insert ((,acer-class (:foreground ,acer-shadow :background ,acer-success))))
-   `(diff-hl-delete ((,acer-class (:foreground ,acer-shadow :background ,acer-error))))
+   `(diff-hl-change ((,class (:foreground ,acer-shadow :background ,acer-change))))
+   `(diff-hl-insert ((,class (:foreground ,acer-shadow :background ,acer-success))))
+   `(diff-hl-delete ((,class (:foreground ,acer-shadow :background ,acer-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,acer-class (:foreground ,acer-orange-pink))))
-   `(elfeed-search-date-face ((,acer-class (:foreground ,acer-deep-green))))
-   `(elfeed-search-feed-face ((,acer-class (:foreground ,acer-purple))))
-   `(elfeed-search-title-face ((,acer-class (:foreground ,acer-deep-brown))))
-   `(elfeed-search-unread-title-face ((,acer-class (:weight bold :foreground ,acer-deep-purple))))
-   `(elfeed-search-filter-face ((,acer-class (:weight bold :foreground ,acer-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,acer-class (:weight bold :foreground ,acer-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,acer-class (:weight bold :foreground ,acer-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,acer-orange-pink))))
+   `(elfeed-search-date-face ((,class (:foreground ,acer-deep-green))))
+   `(elfeed-search-feed-face ((,class (:foreground ,acer-purple))))
+   `(elfeed-search-title-face ((,class (:foreground ,acer-deep-brown))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,acer-deep-purple))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,acer-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,acer-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,acer-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,acer-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,acer-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,acer-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,acer-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,acer-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,acer-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,acer-class (:foreground ,acer-success))))
-   `(elfeed-log-debug-level-face ((,acer-class (:foreground ,acer-change))))
-   `(elfeed-log-warn-level-face ((,acer-class (:foreground ,acer-warning))))
-   `(elfeed-log-error-level-face ((,acer-class (:foreground ,acer-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,acer-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,acer-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,acer-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,acer-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,acer-class (:foreground ,acer-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,acer-class (:foreground ,acer-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,acer-class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,acer-class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,acer-class (:foreground ,acer-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,acer-class (:foreground ,acer-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,acer-class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,acer-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,acer-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,acer-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,acer-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,acer-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,acer-class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
-   `(corfu-current ((,acer-class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,acer-class (:background ,acer-shadow))))
-   `(corfu-border ((,acer-class (:background ,acer-shadow))))
+   `(corfu-default ((,class (:foreground ,acer-fg-1 :background ,acer-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,acer-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,acer-shadow))))
+   `(corfu-border ((,class (:background ,acer-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,acer-class (:foreground ,acer-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,acer-class (:foreground ,acer-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,acer-class (:foreground ,acer-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,acer-class (:foreground ,acer-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,acer-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,acer-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,acer-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,acer-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,acer-class (:foreground ,acer-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,acer-class (:foreground ,acer-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,acer-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,acer-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,acer-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,acer-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,acer-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,acer-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,acer-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,acer-class (:weight bold :background ,acer-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,acer-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,acer-class (:foreground ,acer-white :background ,acer-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,acer-white :background ,acer-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,acer-class (:foreground ,acer-fg-1 :background ,acer-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,acer-fg-1 :background ,acer-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,acer-class (:weight bold))))
-   `(keycast-key ((,acer-class (:foreground ,acer-white :background ,acer-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,acer-white :background ,acer-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,acer-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-acer)
 

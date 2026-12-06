@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (cordyline-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (cordyline-black                     "#000000")
@@ -131,314 +131,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-bg-1))))
+   `(default ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-bg-1))))
 
    ;; error, warning, success
-   `(error ((,cordyline-class (:foreground ,cordyline-error :weight bold))))
-   `(warning ((,cordyline-class (:foreground ,cordyline-warning :weight bold))))
-   `(success ((,cordyline-class (:foreground ,cordyline-success :weight bold))))
+   `(error ((,class (:foreground ,cordyline-error :weight bold))))
+   `(warning ((,class (:foreground ,cordyline-warning :weight bold))))
+   `(success ((,class (:foreground ,cordyline-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,cordyline-class (:background ,cordyline-hl-1))))
+   `(highlight ((,class (:background ,cordyline-hl-1))))
 
    ;; shadow
-   `(shadow ((,cordyline-class (:foreground ,cordyline-shadow))))
+   `(shadow ((,class (:foreground ,cordyline-shadow))))
 
    ;; tooltip
-   `(tooltip ((,cordyline-class (:weight bold :foreground ,cordyline-black :background ,cordyline-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,cordyline-black :background ,cordyline-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,cordyline-class (:background ,cordyline-region-1 :extend t))))
-   `(secondary-selection ((,cordyline-class (:background ,cordyline-region-2 :extend t))))
+   `(region ((,class (:background ,cordyline-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,cordyline-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,cordyline-class (:foreground ,cordyline-fl-comment :weight medium))))
-   `(font-lock-string-face ((,cordyline-class (:foreground ,cordyline-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,cordyline-class (:foreground ,cordyline-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,cordyline-class (:foreground ,cordyline-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,cordyline-class (:foreground ,cordyline-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,cordyline-class (:foreground ,cordyline-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,cordyline-class (:foreground ,cordyline-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,cordyline-class (:foreground ,cordyline-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,cordyline-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,cordyline-class (:foreground ,cordyline-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,cordyline-class (:foreground ,cordyline-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,cordyline-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,cordyline-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,cordyline-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,cordyline-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,cordyline-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,cordyline-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,cordyline-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,cordyline-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,cordyline-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,cordyline-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-mode-line))))
+   `(cursor ((,class (:foreground ,cordyline-white :background ,cordyline-mode-line))))
 
    ;; fringe
-   `(fringe ((,cordyline-class (:foreground ,cordyline-fl-builtin :background ,cordyline-bg-1))))
+   `(fringe ((,class (:foreground ,cordyline-fl-builtin :background ,cordyline-bg-1))))
 
    ;; line-number
-   `(line-number ((,cordyline-class (:foreground ,cordyline-fg-1 :inherit default))))
-   `(line-number-current-line ((,cordyline-class (:foreground ,cordyline-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,cordyline-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,cordyline-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,cordyline-white :background ,cordyline-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-mode-line
+   `(mode-line ((,class (:foreground ,cordyline-white :background ,cordyline-mode-line
                                                :box ,(if guava-themes-boxed-mode-line
                                                          '(:line-width -1 :style released-button)
                                                        'unspecified)))))
-   `(mode-line-inactive ((,cordyline-class (:background ,cordyline-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,cordyline-class (:weight bold))))
-   `(mode-line-highlight ((,cordyline-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,cordyline-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,cordyline-class (:weight bold :foreground ,cordyline-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,cordyline-mode-line))))
 
    ;; borders
-   `(vertical-border ((,cordyline-class (:foreground ,cordyline-mode-line))))
+   `(vertical-border ((,class (:foreground ,cordyline-mode-line))))
 
    ;; header-line
-   `(header-line ((,cordyline-class (:background ,cordyline-tab-1 :inherit mode-line))))
-   `(which-func ((,cordyline-class (:weight bold :foreground ,cordyline-mode-line-modified))))
+   `(header-line ((,class (:background ,cordyline-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,cordyline-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,cordyline-white :background ,cordyline-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,cordyline-class (:foreground ,cordyline-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,cordyline-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,cordyline-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,cordyline-white :background ,cordyline-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,cordyline-white :background ,cordyline-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,cordyline-white :background ,cordyline-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,cordyline-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,cordyline-class (:foreground ,cordyline-bg-1 :background ,cordyline-paren))))
-   `(show-paren-mismatch ((,cordyline-class (:background ,cordyline-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,cordyline-bg-1 :background ,cordyline-paren))))
+   `(show-paren-mismatch ((,class (:background ,cordyline-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,cordyline-class (:background ,cordyline-error))))
+   `(trailing-whitespace ((,class (:background ,cordyline-error))))
 
    ;; links
-   `(link ((,cordyline-class (:foreground ,cordyline-cyan :underline t :weight bold))))
-   `(link-visited ((,cordyline-class (:foreground ,cordyline-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,cordyline-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,cordyline-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,cordyline-class (:foreground ,cordyline-light-blue :weight medium))))
-   `(outline-2 ((,cordyline-class (:foreground ,cordyline-light-purple :weight medium))))
-   `(outline-3 ((,cordyline-class (:foreground ,cordyline-alt-blue :weight medium))))
-   `(outline-4 ((,cordyline-class (:foreground ,cordyline-purple-red :weight medium))))
-   `(outline-5 ((,cordyline-class (:inherit outline-1))))
-   `(outline-6 ((,cordyline-class (:inherit outline-2))))
-   `(outline-7 ((,cordyline-class (:inherit outline-3))))
-   `(outline-8 ((,cordyline-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,cordyline-light-blue :weight medium))))
+   `(outline-2 ((,class (:foreground ,cordyline-light-purple :weight medium))))
+   `(outline-3 ((,class (:foreground ,cordyline-alt-blue :weight medium))))
+   `(outline-4 ((,class (:foreground ,cordyline-purple-red :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,cordyline-class (:foreground ,cordyline-cyan))))
-   `(escape-glyph ((,cordyline-class (:inherit homoglyph))))
-   `(nobreak-space ((,cordyline-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,cordyline-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,cordyline-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,cordyline-class (:background ,cordyline-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,cordyline-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,cordyline-class (:foreground ,cordyline-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,cordyline-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-header :extend t))))
-   `(diff-file-header ((,cordyline-class (:weight bold :foreground ,cordyline-white :background ,cordyline-diff-file-header :extend t))))
-   `(diff-context ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,cordyline-white :background ,cordyline-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,cordyline-white :background ,cordyline-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,cordyline-white :background ,cordyline-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,cordyline-white :background ,cordyline-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,cordyline-white :background ,cordyline-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,cordyline-white :background ,cordyline-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,cordyline-white :background ,cordyline-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,cordyline-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,cordyline-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,cordyline-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,cordyline-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,cordyline-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,cordyline-white :background ,cordyline-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,cordyline-class (:weight medium :background ,cordyline-hl-2 :inherit highlight))))
-   `(completions-common-part ((,cordyline-class (:foreground ,cordyline-warning :weight bold))))
-   `(completions-first-difference ((,cordyline-class (:foreground ,cordyline-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,cordyline-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,cordyline-warning :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,cordyline-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,cordyline-class (:foreground ,cordyline-error :weight bold))))
-   `(org-done ((,cordyline-class (:foreground ,cordyline-success :weight bold))))
-   `(org-hide ((,cordyline-class (:foreground ,cordyline-bg-1))))
-   `(org-table ((,cordyline-class (:foreground ,cordyline-light-purple))))
-   `(org-table-header ((,cordyline-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,cordyline-class (:foreground ,cordyline-orange-red))))
-   `(org-date-selected ((,cordyline-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,cordyline-class (:foreground ,cordyline-tetradic-b-2))))
-   `(org-headline-done ((,cordyline-class (:foreground ,cordyline-tetradic-b-1))))
-   `(org-document-title ((,cordyline-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,cordyline-class (:inherit shadow))))
-   `(org-meta-line ((,cordyline-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,cordyline-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,cordyline-error :weight bold))))
+   `(org-done ((,class (:foreground ,cordyline-success :weight bold))))
+   `(org-hide ((,class (:foreground ,cordyline-bg-1))))
+   `(org-table ((,class (:foreground ,cordyline-light-purple))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,cordyline-orange-red))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,cordyline-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,cordyline-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,cordyline-class (:foreground ,cordyline-tab-3))))
-   `(window-divider-first-pixel ((,cordyline-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,cordyline-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,cordyline-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-2))))
-   `(isearch-fail ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-error))))
-   `(lazy-highlight ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3))))
-   `(isearch-group-1 ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-0))))
-   `(isearch-group-2 ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,cordyline-white :background ,cordyline-error))))
+   `(lazy-highlight ((,class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,cordyline-class (:inherit isearch))))
-   `(match ((,cordyline-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,cordyline-class (:background ,cordyline-tetradic-b-0 :foreground ,cordyline-white))))
-   `(reb-match-1 ((,cordyline-class (:background ,cordyline-tetradic-b-1 :foreground ,cordyline-white))))
-   `(reb-match-2 ((,cordyline-class (:background ,cordyline-tetradic-b-2 :foreground ,cordyline-white))))
-   `(reb-match-3 ((,cordyline-class (:background ,cordyline-tetradic-b-3 :foreground ,cordyline-white))))
+   `(reb-match-0 ((,class (:background ,cordyline-tetradic-b-0 :foreground ,cordyline-white))))
+   `(reb-match-1 ((,class (:background ,cordyline-tetradic-b-1 :foreground ,cordyline-white))))
+   `(reb-match-2 ((,class (:background ,cordyline-tetradic-b-2 :foreground ,cordyline-white))))
+   `(reb-match-3 ((,class (:background ,cordyline-tetradic-b-3 :foreground ,cordyline-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,cordyline-class (:foreground ,cordyline-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,cordyline-class (:foreground ,cordyline-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,cordyline-class (:background ,cordyline-tab-3))))
-   `(custom-variable-tag ((,cordyline-class (:weight bold :foreground ,cordyline-tab-2))))
-   `(custom-group-tag ((,cordyline-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,cordyline-class (:foreground ,cordyline-fl-keyword))))
+   `(custom-button ((,class (:foreground ,cordyline-white :background ,cordyline-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,cordyline-white :background ,cordyline-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,cordyline-white :background ,cordyline-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,cordyline-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,cordyline-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,cordyline-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,cordyline-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,cordyline-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,cordyline-class (:background ,cordyline-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,cordyline-class (:background ,cordyline-tab-3))))
+   `(widget-field ((,class (:background ,cordyline-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,cordyline-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,cordyline-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,cordyline-class (:foreground ,cordyline-success :background ,cordyline-hl-2 :extend t))))
-   `(package-mark-delete-line ((,cordyline-class (:foreground ,cordyline-error :background ,cordyline-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,cordyline-success :background ,cordyline-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,cordyline-error :background ,cordyline-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,cordyline-class (:foreground ,cordyline-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,cordyline-class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,cordyline-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,cordyline-class (:foreground ,cordyline-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,cordyline-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,cordyline-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,cordyline-class (:underline (:style wave :color ,cordyline-success)))))
-   `(flymake-warning ((,cordyline-class (:underline (:style wave :color ,cordyline-warning)))))
-   `(flymake-error ((,cordyline-class (:underline (:style wave :color ,cordyline-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,cordyline-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,cordyline-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,cordyline-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,cordyline-class (:weight bold :foreground ,cordyline-success))))
-   `(eww-invalid-certificate ((,cordyline-class (:weight bold :foreground ,cordyline-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,cordyline-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,cordyline-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-3 :box (:line-width 1 :color ,cordyline-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-tab-3 :box (:line-width 1 :color ,cordyline-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,cordyline-white :background ,cordyline-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-change))))
-   `(diff-hl-insert ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-success))))
-   `(diff-hl-delete ((,cordyline-class (:foreground ,cordyline-shadow :background ,cordyline-error))))
+   `(diff-hl-change ((,class (:foreground ,cordyline-shadow :background ,cordyline-change))))
+   `(diff-hl-insert ((,class (:foreground ,cordyline-shadow :background ,cordyline-success))))
+   `(diff-hl-delete ((,class (:foreground ,cordyline-shadow :background ,cordyline-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,cordyline-class (:foreground ,cordyline-green))))
-   `(elfeed-search-date-face ((,cordyline-class (:foreground ,cordyline-light-blue))))
-   `(elfeed-search-feed-face ((,cordyline-class (:foreground ,cordyline-alt-blue))))
-   `(elfeed-search-title-face ((,cordyline-class (:foreground ,cordyline-alt-light-purple))))
-   `(elfeed-search-unread-title-face ((,cordyline-class (:weight bold :foreground ,cordyline-purple-red))))
-   `(elfeed-search-filter-face ((,cordyline-class (:weight bold :foreground ,cordyline-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,cordyline-class (:weight bold :foreground ,cordyline-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,cordyline-class (:weight bold :foreground ,cordyline-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,cordyline-green))))
+   `(elfeed-search-date-face ((,class (:foreground ,cordyline-light-blue))))
+   `(elfeed-search-feed-face ((,class (:foreground ,cordyline-alt-blue))))
+   `(elfeed-search-title-face ((,class (:foreground ,cordyline-alt-light-purple))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,cordyline-purple-red))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,cordyline-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,cordyline-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,cordyline-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,cordyline-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,cordyline-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,cordyline-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,cordyline-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,cordyline-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,cordyline-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,cordyline-class (:foreground ,cordyline-success))))
-   `(elfeed-log-debug-level-face ((,cordyline-class (:foreground ,cordyline-change))))
-   `(elfeed-log-warn-level-face ((,cordyline-class (:foreground ,cordyline-warning))))
-   `(elfeed-log-error-level-face ((,cordyline-class (:foreground ,cordyline-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,cordyline-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,cordyline-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,cordyline-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,cordyline-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,cordyline-class (:foreground ,cordyline-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,cordyline-class (:foreground ,cordyline-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,cordyline-class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,cordyline-class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,cordyline-class (:foreground ,cordyline-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,cordyline-class (:foreground ,cordyline-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,cordyline-class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,cordyline-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,cordyline-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,cordyline-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,cordyline-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,cordyline-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,cordyline-class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,cordyline-class (:foreground ,cordyline-fg-1 :background ,cordyline-bg-1))))
-   `(corfu-current ((,cordyline-class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,cordyline-class (:background ,cordyline-shadow))))
-   `(corfu-border ((,cordyline-class (:background ,cordyline-shadow))))
+   `(corfu-default ((,class (:foreground ,cordyline-fg-1 :background ,cordyline-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,cordyline-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,cordyline-shadow))))
+   `(corfu-border ((,class (:background ,cordyline-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,cordyline-class (:foreground ,cordyline-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,cordyline-class (:foreground ,cordyline-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,cordyline-class (:foreground ,cordyline-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,cordyline-class (:foreground ,cordyline-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,cordyline-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,cordyline-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,cordyline-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,cordyline-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,cordyline-class (:foreground ,cordyline-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,cordyline-class (:foreground ,cordyline-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,cordyline-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,cordyline-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,cordyline-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,cordyline-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,cordyline-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,cordyline-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,cordyline-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,cordyline-class (:weight bold :background ,cordyline-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,cordyline-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,cordyline-white :background ,cordyline-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,cordyline-white :background ,cordyline-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,cordyline-class (:weight bold))))
-   `(keycast-key ((,cordyline-class (:foreground ,cordyline-white :background ,cordyline-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,cordyline-white :background ,cordyline-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,cordyline-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-cordyline)
 

@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (ficus-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (ficus-black                     "#000000")
@@ -131,314 +131,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-bg-1))))
+   `(default ((,class (:foreground ,ficus-fg-1 :background ,ficus-bg-1))))
 
    ;; error, warning, success
-   `(error ((,ficus-class (:foreground ,ficus-error :weight bold))))
-   `(warning ((,ficus-class (:foreground ,ficus-warning :weight bold))))
-   `(success ((,ficus-class (:foreground ,ficus-success :weight bold))))
+   `(error ((,class (:foreground ,ficus-error :weight bold))))
+   `(warning ((,class (:foreground ,ficus-warning :weight bold))))
+   `(success ((,class (:foreground ,ficus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,ficus-class (:background ,ficus-hl-1))))
+   `(highlight ((,class (:background ,ficus-hl-1))))
 
    ;; shadow
-   `(shadow ((,ficus-class (:foreground ,ficus-shadow))))
+   `(shadow ((,class (:foreground ,ficus-shadow))))
 
    ;; tooltip
-   `(tooltip ((,ficus-class (:weight bold :foreground ,ficus-black :background ,ficus-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,ficus-black :background ,ficus-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,ficus-class (:background ,ficus-region-1 :extend t))))
-   `(secondary-selection ((,ficus-class (:background ,ficus-region-2 :extend t))))
+   `(region ((,class (:background ,ficus-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,ficus-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,ficus-class (:foreground ,ficus-fl-comment :weight medium))))
-   `(font-lock-string-face ((,ficus-class (:foreground ,ficus-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,ficus-class (:foreground ,ficus-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,ficus-class (:foreground ,ficus-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,ficus-class (:foreground ,ficus-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,ficus-class (:foreground ,ficus-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,ficus-class (:foreground ,ficus-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,ficus-class (:foreground ,ficus-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,ficus-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,ficus-class (:foreground ,ficus-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,ficus-class (:foreground ,ficus-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,ficus-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,ficus-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,ficus-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,ficus-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,ficus-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,ficus-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,ficus-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,ficus-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,ficus-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,ficus-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,ficus-class (:foreground ,ficus-white :background ,ficus-mode-line))))
+   `(cursor ((,class (:foreground ,ficus-white :background ,ficus-mode-line))))
 
    ;; fringe
-   `(fringe ((,ficus-class (:foreground ,ficus-fl-builtin :background ,ficus-bg-1))))
+   `(fringe ((,class (:foreground ,ficus-fl-builtin :background ,ficus-bg-1))))
 
    ;; line-number
-   `(line-number ((,ficus-class (:foreground ,ficus-fg-1 :inherit default))))
-   `(line-number-current-line ((,ficus-class (:foreground ,ficus-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,ficus-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,ficus-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,ficus-white :background ,ficus-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,ficus-class (:foreground ,ficus-white :background ,ficus-mode-line
+   `(mode-line ((,class (:foreground ,ficus-white :background ,ficus-mode-line
                                            :box ,(if guava-themes-boxed-mode-line
                                                      '(:line-width -1 :style released-button)
                                                    'unspecified)))))
-   `(mode-line-inactive ((,ficus-class (:background ,ficus-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,ficus-class (:weight bold))))
-   `(mode-line-highlight ((,ficus-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,ficus-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,ficus-class (:weight bold :foreground ,ficus-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,ficus-mode-line))))
 
    ;; borders
-   `(vertical-border ((,ficus-class (:foreground ,ficus-mode-line))))
+   `(vertical-border ((,class (:foreground ,ficus-mode-line))))
 
    ;; header-line
-   `(header-line ((,ficus-class (:background ,ficus-tab-1 :inherit mode-line))))
-   `(which-func ((,ficus-class (:weight bold :foreground ,ficus-mode-line-modified))))
+   `(header-line ((,class (:background ,ficus-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,ficus-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,ficus-white :background ,ficus-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,ficus-class (:foreground ,ficus-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,ficus-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,ficus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,ficus-white :background ,ficus-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,ficus-white :background ,ficus-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,ficus-white :background ,ficus-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,ficus-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,ficus-class (:foreground ,ficus-bg-1 :background ,ficus-paren))))
-   `(show-paren-mismatch ((,ficus-class (:background ,ficus-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,ficus-bg-1 :background ,ficus-paren))))
+   `(show-paren-mismatch ((,class (:background ,ficus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,ficus-class (:background ,ficus-error))))
+   `(trailing-whitespace ((,class (:background ,ficus-error))))
 
    ;; links
-   `(link ((,ficus-class (:foreground ,ficus-cyan :underline t :weight bold))))
-   `(link-visited ((,ficus-class (:foreground ,ficus-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,ficus-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,ficus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,ficus-class (:foreground ,ficus-deep-blue :weight medium))))
-   `(outline-2 ((,ficus-class (:foreground ,ficus-gray :weight medium))))
-   `(outline-3 ((,ficus-class (:foreground ,ficus-red :weight medium))))
-   `(outline-4 ((,ficus-class (:foreground ,ficus-light-green :weight medium))))
-   `(outline-5 ((,ficus-class (:inherit outline-1))))
-   `(outline-6 ((,ficus-class (:inherit outline-2))))
-   `(outline-7 ((,ficus-class (:inherit outline-3))))
-   `(outline-8 ((,ficus-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,ficus-deep-blue :weight medium))))
+   `(outline-2 ((,class (:foreground ,ficus-gray :weight medium))))
+   `(outline-3 ((,class (:foreground ,ficus-red :weight medium))))
+   `(outline-4 ((,class (:foreground ,ficus-light-green :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,ficus-class (:foreground ,ficus-cyan))))
-   `(escape-glyph ((,ficus-class (:inherit homoglyph))))
-   `(nobreak-space ((,ficus-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,ficus-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,ficus-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,ficus-class (:background ,ficus-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,ficus-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,ficus-class (:foreground ,ficus-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,ficus-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-header :extend t))))
-   `(diff-file-header ((,ficus-class (:weight bold :foreground ,ficus-white :background ,ficus-diff-file-header :extend t))))
-   `(diff-context ((,ficus-class (:foreground ,ficus-white :background ,ficus-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,ficus-white :background ,ficus-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,ficus-white :background ,ficus-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,ficus-white :background ,ficus-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,ficus-white :background ,ficus-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,ficus-white :background ,ficus-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,ficus-white :background ,ficus-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,ficus-white :background ,ficus-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,ficus-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,ficus-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,ficus-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,ficus-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,ficus-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,ficus-class (:foreground ,ficus-white :background ,ficus-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,ficus-white :background ,ficus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,ficus-class (:weight medium :background ,ficus-hl-2 :inherit highlight))))
-   `(completions-common-part ((,ficus-class (:foreground ,ficus-warning :weight bold))))
-   `(completions-first-difference ((,ficus-class (:foreground ,ficus-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,ficus-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,ficus-warning :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,ficus-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,ficus-class (:foreground ,ficus-error :weight bold))))
-   `(org-done ((,ficus-class (:foreground ,ficus-success :weight bold))))
-   `(org-hide ((,ficus-class (:foreground ,ficus-bg-1))))
-   `(org-table ((,ficus-class (:foreground ,ficus-light-red))))
-   `(org-table-header ((,ficus-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,ficus-class (:foreground ,ficus-purple-red))))
-   `(org-date-selected ((,ficus-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,ficus-class (:foreground ,ficus-tetradic-b-2))))
-   `(org-headline-done ((,ficus-class (:foreground ,ficus-tetradic-b-1))))
-   `(org-document-title ((,ficus-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,ficus-class (:inherit shadow))))
-   `(org-meta-line ((,ficus-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,ficus-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,ficus-error :weight bold))))
+   `(org-done ((,class (:foreground ,ficus-success :weight bold))))
+   `(org-hide ((,class (:foreground ,ficus-bg-1))))
+   `(org-table ((,class (:foreground ,ficus-light-red))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,ficus-purple-red))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,ficus-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,ficus-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,ficus-class (:foreground ,ficus-tab-3))))
-   `(window-divider-first-pixel ((,ficus-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,ficus-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,ficus-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-2))))
-   `(isearch-fail ((,ficus-class (:foreground ,ficus-white :background ,ficus-error))))
-   `(lazy-highlight ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-3))))
-   `(isearch-group-1 ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-0))))
-   `(isearch-group-2 ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,ficus-white :background ,ficus-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,ficus-white :background ,ficus-error))))
+   `(lazy-highlight ((,class (:foreground ,ficus-white :background ,ficus-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,ficus-white :background ,ficus-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,ficus-white :background ,ficus-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,ficus-class (:inherit isearch))))
-   `(match ((,ficus-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,ficus-class (:background ,ficus-tetradic-b-0 :foreground ,ficus-white))))
-   `(reb-match-1 ((,ficus-class (:background ,ficus-tetradic-b-1 :foreground ,ficus-white))))
-   `(reb-match-2 ((,ficus-class (:background ,ficus-tetradic-b-2 :foreground ,ficus-white))))
-   `(reb-match-3 ((,ficus-class (:background ,ficus-tetradic-b-3 :foreground ,ficus-white))))
+   `(reb-match-0 ((,class (:background ,ficus-tetradic-b-0 :foreground ,ficus-white))))
+   `(reb-match-1 ((,class (:background ,ficus-tetradic-b-1 :foreground ,ficus-white))))
+   `(reb-match-2 ((,class (:background ,ficus-tetradic-b-2 :foreground ,ficus-white))))
+   `(reb-match-3 ((,class (:background ,ficus-tetradic-b-3 :foreground ,ficus-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,ficus-class (:foreground ,ficus-white :background ,ficus-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,ficus-class (:foreground ,ficus-white :background ,ficus-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,ficus-class (:foreground ,ficus-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,ficus-class (:foreground ,ficus-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,ficus-class (:background ,ficus-tab-3))))
-   `(custom-variable-tag ((,ficus-class (:weight bold :foreground ,ficus-tab-2))))
-   `(custom-group-tag ((,ficus-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,ficus-class (:foreground ,ficus-fl-keyword))))
+   `(custom-button ((,class (:foreground ,ficus-white :background ,ficus-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,ficus-white :background ,ficus-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,ficus-white :background ,ficus-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,ficus-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,ficus-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,ficus-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,ficus-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,ficus-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,ficus-class (:background ,ficus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,ficus-class (:background ,ficus-tab-3))))
+   `(widget-field ((,class (:background ,ficus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,ficus-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,ficus-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,ficus-class (:foreground ,ficus-success :background ,ficus-hl-2 :extend t))))
-   `(package-mark-delete-line ((,ficus-class (:foreground ,ficus-error :background ,ficus-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,ficus-success :background ,ficus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,ficus-error :background ,ficus-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,ficus-class (:foreground ,ficus-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,ficus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,ficus-class (:foreground ,ficus-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,ficus-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,ficus-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,ficus-class (:underline (:style wave :color ,ficus-success)))))
-   `(flymake-warning ((,ficus-class (:underline (:style wave :color ,ficus-warning)))))
-   `(flymake-error ((,ficus-class (:underline (:style wave :color ,ficus-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,ficus-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,ficus-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,ficus-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,ficus-class (:weight bold :foreground ,ficus-success))))
-   `(eww-invalid-certificate ((,ficus-class (:weight bold :foreground ,ficus-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,ficus-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,ficus-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,ficus-class (:foreground ,ficus-black :background ,ficus-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,ficus-black :background ,ficus-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,ficus-fg-1 :background ,ficus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,ficus-fg-1 :background ,ficus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,ficus-fg-1 :background ,ficus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,ficus-fg-1 :background ,ficus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,ficus-class (:foreground ,ficus-black :background ,ficus-tab-3 :box (:line-width 1 :color ,ficus-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,ficus-black :background ,ficus-tab-3 :box (:line-width 1 :color ,ficus-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,ficus-class (:foreground ,ficus-white :background ,ficus-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,ficus-white :background ,ficus-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-change))))
-   `(diff-hl-insert ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-success))))
-   `(diff-hl-delete ((,ficus-class (:foreground ,ficus-shadow :background ,ficus-error))))
+   `(diff-hl-change ((,class (:foreground ,ficus-shadow :background ,ficus-change))))
+   `(diff-hl-insert ((,class (:foreground ,ficus-shadow :background ,ficus-success))))
+   `(diff-hl-delete ((,class (:foreground ,ficus-shadow :background ,ficus-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,ficus-class (:foreground ,ficus-light-green))))
-   `(elfeed-search-date-face ((,ficus-class (:foreground ,ficus-deep-blue))))
-   `(elfeed-search-feed-face ((,ficus-class (:foreground ,ficus-purple-red))))
-   `(elfeed-search-title-face ((,ficus-class (:foreground ,ficus-gray))))
-   `(elfeed-search-unread-title-face ((,ficus-class (:weight bold :foreground ,ficus-green))))
-   `(elfeed-search-filter-face ((,ficus-class (:weight bold :foreground ,ficus-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,ficus-class (:weight bold :foreground ,ficus-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,ficus-class (:weight bold :foreground ,ficus-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,ficus-light-green))))
+   `(elfeed-search-date-face ((,class (:foreground ,ficus-deep-blue))))
+   `(elfeed-search-feed-face ((,class (:foreground ,ficus-purple-red))))
+   `(elfeed-search-title-face ((,class (:foreground ,ficus-gray))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,ficus-green))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,ficus-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,ficus-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,ficus-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,ficus-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,ficus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,ficus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,ficus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,ficus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,ficus-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,ficus-class (:foreground ,ficus-success))))
-   `(elfeed-log-debug-level-face ((,ficus-class (:foreground ,ficus-change))))
-   `(elfeed-log-warn-level-face ((,ficus-class (:foreground ,ficus-warning))))
-   `(elfeed-log-error-level-face ((,ficus-class (:foreground ,ficus-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,ficus-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,ficus-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,ficus-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,ficus-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,ficus-class (:foreground ,ficus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,ficus-class (:foreground ,ficus-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,ficus-class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,ficus-class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,ficus-class (:foreground ,ficus-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,ficus-class (:foreground ,ficus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,ficus-class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,ficus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,ficus-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,ficus-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,ficus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,ficus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,ficus-class (:foreground ,ficus-fg-1 :background ,ficus-bg-1))))
-   `(corfu-current ((,ficus-class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,ficus-class (:background ,ficus-shadow))))
-   `(corfu-border ((,ficus-class (:background ,ficus-shadow))))
+   `(corfu-default ((,class (:foreground ,ficus-fg-1 :background ,ficus-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,ficus-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,ficus-shadow))))
+   `(corfu-border ((,class (:background ,ficus-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,ficus-class (:foreground ,ficus-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,ficus-class (:foreground ,ficus-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,ficus-class (:foreground ,ficus-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,ficus-class (:foreground ,ficus-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,ficus-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,ficus-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,ficus-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,ficus-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,ficus-class (:foreground ,ficus-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,ficus-class (:foreground ,ficus-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,ficus-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,ficus-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,ficus-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,ficus-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,ficus-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,ficus-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,ficus-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,ficus-class (:weight bold :background ,ficus-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,ficus-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,ficus-class (:foreground ,ficus-white :background ,ficus-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,ficus-white :background ,ficus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,ficus-class (:foreground ,ficus-white :background ,ficus-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,ficus-white :background ,ficus-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,ficus-class (:weight bold))))
-   `(keycast-key ((,ficus-class (:foreground ,ficus-white :background ,ficus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,ficus-white :background ,ficus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,ficus-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-ficus)
 

@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (dracaena-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (dracaena-black                     "#000000")
@@ -132,314 +132,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-bg-1))))
+   `(default ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-bg-1))))
 
    ;; error, warning, success
-   `(error ((,dracaena-class (:foreground ,dracaena-error :weight bold))))
-   `(warning ((,dracaena-class (:foreground ,dracaena-warning :weight bold))))
-   `(success ((,dracaena-class (:foreground ,dracaena-success :weight bold))))
+   `(error ((,class (:foreground ,dracaena-error :weight bold))))
+   `(warning ((,class (:foreground ,dracaena-warning :weight bold))))
+   `(success ((,class (:foreground ,dracaena-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,dracaena-class (:background ,dracaena-hl-1))))
+   `(highlight ((,class (:background ,dracaena-hl-1))))
 
    ;; shadow
-   `(shadow ((,dracaena-class (:foreground ,dracaena-shadow))))
+   `(shadow ((,class (:foreground ,dracaena-shadow))))
 
    ;; tooltip
-   `(tooltip ((,dracaena-class (:weight bold :foreground ,dracaena-black :background ,dracaena-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,dracaena-black :background ,dracaena-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,dracaena-class (:background ,dracaena-region-1 :extend t))))
-   `(secondary-selection ((,dracaena-class (:background ,dracaena-region-2 :extend t))))
+   `(region ((,class (:background ,dracaena-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,dracaena-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,dracaena-class (:foreground ,dracaena-fl-comment :weight medium))))
-   `(font-lock-string-face ((,dracaena-class (:foreground ,dracaena-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,dracaena-class (:foreground ,dracaena-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,dracaena-class (:foreground ,dracaena-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,dracaena-class (:foreground ,dracaena-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,dracaena-class (:foreground ,dracaena-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,dracaena-class (:foreground ,dracaena-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,dracaena-class (:foreground ,dracaena-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,dracaena-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,dracaena-class (:foreground ,dracaena-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,dracaena-class (:foreground ,dracaena-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,dracaena-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,dracaena-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,dracaena-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,dracaena-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,dracaena-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,dracaena-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,dracaena-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,dracaena-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,dracaena-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,dracaena-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-mode-line))))
+   `(cursor ((,class (:foreground ,dracaena-white :background ,dracaena-mode-line))))
 
    ;; fringe
-   `(fringe ((,dracaena-class (:foreground ,dracaena-fl-builtin :background ,dracaena-bg-1))))
+   `(fringe ((,class (:foreground ,dracaena-fl-builtin :background ,dracaena-bg-1))))
 
    ;; line-number
-   `(line-number ((,dracaena-class (:foreground ,dracaena-fg-1 :inherit default))))
-   `(line-number-current-line ((,dracaena-class (:foreground ,dracaena-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,dracaena-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,dracaena-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,dracaena-white :background ,dracaena-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-mode-line
+   `(mode-line ((,class (:foreground ,dracaena-white :background ,dracaena-mode-line
                                               :box ,(if guava-themes-boxed-mode-line
                                                         '(:line-width -1 :style released-button)
                                                       'unspecified)))))
-   `(mode-line-inactive ((,dracaena-class (:background ,dracaena-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,dracaena-class (:weight bold))))
-   `(mode-line-highlight ((,dracaena-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,dracaena-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,dracaena-mode-line))))
 
    ;; borders
-   `(vertical-border ((,dracaena-class (:foreground ,dracaena-mode-line))))
+   `(vertical-border ((,class (:foreground ,dracaena-mode-line))))
 
    ;; header-line
-   `(header-line ((,dracaena-class (:background ,dracaena-tab-1 :inherit mode-line))))
-   `(which-func ((,dracaena-class (:weight bold :foreground ,dracaena-mode-line-modified))))
+   `(header-line ((,class (:background ,dracaena-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,dracaena-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,dracaena-white :background ,dracaena-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,dracaena-class (:foreground ,dracaena-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,dracaena-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,dracaena-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,dracaena-white :background ,dracaena-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,dracaena-white :background ,dracaena-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,dracaena-white :background ,dracaena-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,dracaena-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,dracaena-class (:foreground ,dracaena-bg-1 :background ,dracaena-paren))))
-   `(show-paren-mismatch ((,dracaena-class (:background ,dracaena-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,dracaena-bg-1 :background ,dracaena-paren))))
+   `(show-paren-mismatch ((,class (:background ,dracaena-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,dracaena-class (:background ,dracaena-error))))
+   `(trailing-whitespace ((,class (:background ,dracaena-error))))
 
    ;; links
-   `(link ((,dracaena-class (:foreground ,dracaena-cyan :underline t :weight bold))))
-   `(link-visited ((,dracaena-class (:foreground ,dracaena-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,dracaena-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,dracaena-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,dracaena-class (:foreground ,dracaena-light-orange :weight medium))))
-   `(outline-2 ((,dracaena-class (:foreground ,dracaena-light-green :weight medium))))
-   `(outline-3 ((,dracaena-class (:foreground ,dracaena-pink :weight medium))))
-   `(outline-4 ((,dracaena-class (:foreground ,dracaena-light-blue :weight medium))))
-   `(outline-5 ((,dracaena-class (:inherit outline-1))))
-   `(outline-6 ((,dracaena-class (:inherit outline-2))))
-   `(outline-7 ((,dracaena-class (:inherit outline-3))))
-   `(outline-8 ((,dracaena-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,dracaena-light-orange :weight medium))))
+   `(outline-2 ((,class (:foreground ,dracaena-light-green :weight medium))))
+   `(outline-3 ((,class (:foreground ,dracaena-pink :weight medium))))
+   `(outline-4 ((,class (:foreground ,dracaena-light-blue :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,dracaena-class (:foreground ,dracaena-cyan))))
-   `(escape-glyph ((,dracaena-class (:inherit homoglyph))))
-   `(nobreak-space ((,dracaena-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,dracaena-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,dracaena-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,dracaena-class (:background ,dracaena-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,dracaena-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,dracaena-class (:foreground ,dracaena-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,dracaena-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-header :extend t))))
-   `(diff-file-header ((,dracaena-class (:weight bold :foreground ,dracaena-white :background ,dracaena-diff-file-header :extend t))))
-   `(diff-context ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,dracaena-white :background ,dracaena-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,dracaena-white :background ,dracaena-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,dracaena-white :background ,dracaena-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,dracaena-white :background ,dracaena-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,dracaena-white :background ,dracaena-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,dracaena-white :background ,dracaena-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,dracaena-white :background ,dracaena-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,dracaena-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,dracaena-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,dracaena-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,dracaena-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,dracaena-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,dracaena-white :background ,dracaena-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :inherit highlight))))
-   `(completions-common-part ((,dracaena-class (:foreground ,dracaena-warning :weight bold))))
-   `(completions-first-difference ((,dracaena-class (:foreground ,dracaena-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,dracaena-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,dracaena-warning :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,dracaena-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,dracaena-class (:foreground ,dracaena-error :weight bold))))
-   `(org-done ((,dracaena-class (:foreground ,dracaena-success :weight bold))))
-   `(org-hide ((,dracaena-class (:foreground ,dracaena-bg-1))))
-   `(org-table ((,dracaena-class (:foreground ,dracaena-light-orange))))
-   `(org-table-header ((,dracaena-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,dracaena-class (:foreground ,dracaena-orange))))
-   `(org-date-selected ((,dracaena-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,dracaena-class (:foreground ,dracaena-tetradic-b-2))))
-   `(org-headline-done ((,dracaena-class (:foreground ,dracaena-tetradic-b-1))))
-   `(org-document-title ((,dracaena-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,dracaena-class (:inherit shadow))))
-   `(org-meta-line ((,dracaena-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,dracaena-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,dracaena-error :weight bold))))
+   `(org-done ((,class (:foreground ,dracaena-success :weight bold))))
+   `(org-hide ((,class (:foreground ,dracaena-bg-1))))
+   `(org-table ((,class (:foreground ,dracaena-light-orange))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,dracaena-orange))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,dracaena-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,dracaena-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,dracaena-class (:foreground ,dracaena-tab-3))))
-   `(window-divider-first-pixel ((,dracaena-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,dracaena-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,dracaena-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-2))))
-   `(isearch-fail ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-error))))
-   `(lazy-highlight ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3))))
-   `(isearch-group-1 ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-0))))
-   `(isearch-group-2 ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,dracaena-white :background ,dracaena-error))))
+   `(lazy-highlight ((,class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,dracaena-class (:inherit isearch))))
-   `(match ((,dracaena-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,dracaena-class (:background ,dracaena-tetradic-b-0 :foreground ,dracaena-white))))
-   `(reb-match-1 ((,dracaena-class (:background ,dracaena-tetradic-b-1 :foreground ,dracaena-white))))
-   `(reb-match-2 ((,dracaena-class (:background ,dracaena-tetradic-b-2 :foreground ,dracaena-white))))
-   `(reb-match-3 ((,dracaena-class (:background ,dracaena-tetradic-b-3 :foreground ,dracaena-white))))
+   `(reb-match-0 ((,class (:background ,dracaena-tetradic-b-0 :foreground ,dracaena-white))))
+   `(reb-match-1 ((,class (:background ,dracaena-tetradic-b-1 :foreground ,dracaena-white))))
+   `(reb-match-2 ((,class (:background ,dracaena-tetradic-b-2 :foreground ,dracaena-white))))
+   `(reb-match-3 ((,class (:background ,dracaena-tetradic-b-3 :foreground ,dracaena-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,dracaena-class (:foreground ,dracaena-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,dracaena-class (:foreground ,dracaena-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,dracaena-class (:background ,dracaena-tab-3))))
-   `(custom-variable-tag ((,dracaena-class (:weight bold :foreground ,dracaena-tab-2))))
-   `(custom-group-tag ((,dracaena-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,dracaena-class (:foreground ,dracaena-fl-keyword))))
+   `(custom-button ((,class (:foreground ,dracaena-white :background ,dracaena-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,dracaena-white :background ,dracaena-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,dracaena-white :background ,dracaena-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,dracaena-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,dracaena-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,dracaena-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,dracaena-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,dracaena-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,dracaena-class (:background ,dracaena-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,dracaena-class (:background ,dracaena-tab-3))))
+   `(widget-field ((,class (:background ,dracaena-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,dracaena-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,dracaena-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,dracaena-class (:foreground ,dracaena-success :background ,dracaena-hl-2 :extend t))))
-   `(package-mark-delete-line ((,dracaena-class (:foreground ,dracaena-error :background ,dracaena-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,dracaena-success :background ,dracaena-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,dracaena-error :background ,dracaena-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,dracaena-class (:foreground ,dracaena-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,dracaena-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,dracaena-class (:foreground ,dracaena-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,dracaena-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,dracaena-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,dracaena-class (:underline (:style wave :color ,dracaena-success)))))
-   `(flymake-warning ((,dracaena-class (:underline (:style wave :color ,dracaena-warning)))))
-   `(flymake-error ((,dracaena-class (:underline (:style wave :color ,dracaena-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,dracaena-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,dracaena-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,dracaena-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,dracaena-class (:weight bold :foreground ,dracaena-success))))
-   `(eww-invalid-certificate ((,dracaena-class (:weight bold :foreground ,dracaena-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,dracaena-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,dracaena-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-3 :box (:line-width 1 :color ,dracaena-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-tab-3 :box (:line-width 1 :color ,dracaena-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,dracaena-white :background ,dracaena-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-change))))
-   `(diff-hl-insert ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-success))))
-   `(diff-hl-delete ((,dracaena-class (:foreground ,dracaena-shadow :background ,dracaena-error))))
+   `(diff-hl-change ((,class (:foreground ,dracaena-shadow :background ,dracaena-change))))
+   `(diff-hl-insert ((,class (:foreground ,dracaena-shadow :background ,dracaena-success))))
+   `(diff-hl-delete ((,class (:foreground ,dracaena-shadow :background ,dracaena-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,dracaena-class (:foreground ,dracaena-snakeplant-yellow))))
-   `(elfeed-search-date-face ((,dracaena-class (:foreground ,dracaena-light-blue))))
-   `(elfeed-search-feed-face ((,dracaena-class (:foreground ,dracaena-orange-red))))
-   `(elfeed-search-title-face ((,dracaena-class (:foreground ,dracaena-light-brown))))
-   `(elfeed-search-unread-title-face ((,dracaena-class (:weight bold :foreground ,dracaena-light-green))))
-   `(elfeed-search-filter-face ((,dracaena-class (:weight bold :foreground ,dracaena-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,dracaena-class (:weight bold :foreground ,dracaena-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,dracaena-class (:weight bold :foreground ,dracaena-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,dracaena-snakeplant-yellow))))
+   `(elfeed-search-date-face ((,class (:foreground ,dracaena-light-blue))))
+   `(elfeed-search-feed-face ((,class (:foreground ,dracaena-orange-red))))
+   `(elfeed-search-title-face ((,class (:foreground ,dracaena-light-brown))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,dracaena-light-green))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,dracaena-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,dracaena-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,dracaena-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,dracaena-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,dracaena-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,dracaena-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,dracaena-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,dracaena-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,dracaena-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,dracaena-class (:foreground ,dracaena-success))))
-   `(elfeed-log-debug-level-face ((,dracaena-class (:foreground ,dracaena-change))))
-   `(elfeed-log-warn-level-face ((,dracaena-class (:foreground ,dracaena-warning))))
-   `(elfeed-log-error-level-face ((,dracaena-class (:foreground ,dracaena-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,dracaena-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,dracaena-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,dracaena-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,dracaena-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,dracaena-class (:foreground ,dracaena-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,dracaena-class (:foreground ,dracaena-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,dracaena-class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,dracaena-class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,dracaena-class (:foreground ,dracaena-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,dracaena-class (:foreground ,dracaena-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,dracaena-class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,dracaena-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,dracaena-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,dracaena-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,dracaena-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,dracaena-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,dracaena-class (:foreground ,dracaena-fg-1 :background ,dracaena-bg-1))))
-   `(corfu-current ((,dracaena-class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,dracaena-class (:background ,dracaena-shadow))))
-   `(corfu-border ((,dracaena-class (:background ,dracaena-shadow))))
+   `(corfu-default ((,class (:foreground ,dracaena-fg-1 :background ,dracaena-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,dracaena-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,dracaena-shadow))))
+   `(corfu-border ((,class (:background ,dracaena-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,dracaena-class (:foreground ,dracaena-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,dracaena-class (:foreground ,dracaena-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,dracaena-class (:foreground ,dracaena-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,dracaena-class (:foreground ,dracaena-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,dracaena-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,dracaena-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,dracaena-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,dracaena-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,dracaena-class (:foreground ,dracaena-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,dracaena-class (:foreground ,dracaena-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,dracaena-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,dracaena-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,dracaena-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,dracaena-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,dracaena-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,dracaena-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,dracaena-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,dracaena-class (:weight bold :background ,dracaena-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,dracaena-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,dracaena-white :background ,dracaena-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,dracaena-white :background ,dracaena-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,dracaena-class (:weight bold))))
-   `(keycast-key ((,dracaena-class (:foreground ,dracaena-white :background ,dracaena-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,dracaena-white :background ,dracaena-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,dracaena-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-dracaena)
 

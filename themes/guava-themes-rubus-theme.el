@@ -38,7 +38,7 @@
   :kind 'color-scheme)
 
 (let* (
-       (rubus-class '((class color) (min-colors 257)))
+       (class '((class color) (min-colors 257)))
 
        ;; Effective colors
        (rubus-black                     "#000000")
@@ -133,314 +133,314 @@
    ;; built-in faces
 
    ;; default
-   `(default ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-bg-1))))
+   `(default ((,class (:foreground ,rubus-fg-1 :background ,rubus-bg-1))))
 
    ;; error, warning, success
-   `(error ((,rubus-class (:foreground ,rubus-error :weight bold))))
-   `(warning ((,rubus-class (:foreground ,rubus-warning :weight bold))))
-   `(success ((,rubus-class (:foreground ,rubus-success :weight bold))))
+   `(error ((,class (:foreground ,rubus-error :weight bold))))
+   `(warning ((,class (:foreground ,rubus-warning :weight bold))))
+   `(success ((,class (:foreground ,rubus-success :weight bold))))
 
    ;; highlight
-   `(highlight ((,rubus-class (:background ,rubus-hl-1))))
+   `(highlight ((,class (:background ,rubus-hl-1))))
 
    ;; shadow
-   `(shadow ((,rubus-class (:foreground ,rubus-shadow))))
+   `(shadow ((,class (:foreground ,rubus-shadow))))
 
    ;; tooltip
-   `(tooltip ((,rubus-class (:weight bold :foreground ,rubus-black :background ,rubus-tooltip :inherit variable-pitch))))
+   `(tooltip ((,class (:weight bold :foreground ,rubus-black :background ,rubus-tooltip :inherit variable-pitch))))
 
    ;; region
-   `(region ((,rubus-class (:background ,rubus-region-1 :extend t))))
-   `(secondary-selection ((,rubus-class (:background ,rubus-region-2 :extend t))))
+   `(region ((,class (:background ,rubus-region-1 :extend t))))
+   `(secondary-selection ((,class (:background ,rubus-region-2 :extend t))))
 
    ;; font-lock
-   `(font-lock-comment-face ((,rubus-class (:foreground ,rubus-fl-comment :weight medium))))
-   `(font-lock-string-face ((,rubus-class (:foreground ,rubus-fl-string :weight medium))))
-   `(font-lock-keyword-face ((,rubus-class (:foreground ,rubus-fl-keyword :weight medium))))
-   `(font-lock-builtin-face ((,rubus-class (:foreground ,rubus-fl-builtin :weight medium))))
-   `(font-lock-type-face ((,rubus-class (:foreground ,rubus-fl-type :weight medium))))
-   `(font-lock-function-name-face ((,rubus-class (:foreground ,rubus-fl-function-name :weight medium))))
-   `(font-lock-variable-name-face ((,rubus-class (:foreground ,rubus-fl-variable-name :weight medium))))
-   `(font-lock-constant-face ((,rubus-class (:foreground ,rubus-fl-constant :weight medium))))
-   `(font-lock-warning-face ((,rubus-class (:inherit warning))))
-   `(font-lock-punctuation-face ((,rubus-class (:foreground ,rubus-fl-punctuation :weight medium))))
-   `(font-lock-negation-char-face ((,rubus-class (:foreground ,rubus-fl-negation-char :weight medium))))
+   `(font-lock-comment-face ((,class (:foreground ,rubus-fl-comment :weight medium))))
+   `(font-lock-string-face ((,class (:foreground ,rubus-fl-string :weight medium))))
+   `(font-lock-keyword-face ((,class (:foreground ,rubus-fl-keyword :weight medium))))
+   `(font-lock-builtin-face ((,class (:foreground ,rubus-fl-builtin :weight medium))))
+   `(font-lock-type-face ((,class (:foreground ,rubus-fl-type :weight medium))))
+   `(font-lock-function-name-face ((,class (:foreground ,rubus-fl-function-name :weight medium))))
+   `(font-lock-variable-name-face ((,class (:foreground ,rubus-fl-variable-name :weight medium))))
+   `(font-lock-constant-face ((,class (:foreground ,rubus-fl-constant :weight medium))))
+   `(font-lock-warning-face ((,class (:inherit warning))))
+   `(font-lock-punctuation-face ((,class (:foreground ,rubus-fl-punctuation :weight medium))))
+   `(font-lock-negation-char-face ((,class (:foreground ,rubus-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,rubus-class (:foreground ,rubus-white :background ,rubus-mode-line))))
+   `(cursor ((,class (:foreground ,rubus-white :background ,rubus-mode-line))))
 
    ;; fringe
-   `(fringe ((,rubus-class (:foreground ,rubus-fl-builtin :background ,rubus-bg-1))))
+   `(fringe ((,class (:foreground ,rubus-fl-builtin :background ,rubus-bg-1))))
 
    ;; line-number
-   `(line-number ((,rubus-class (:foreground ,rubus-fg-1 :inherit default))))
-   `(line-number-current-line ((,rubus-class (:foreground ,rubus-mode-line :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-3 :inherit line-number))))
+   `(line-number ((,class (:foreground ,rubus-fg-1 :inherit default))))
+   `(line-number-current-line ((,class (:foreground ,rubus-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-minor-tick ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,rubus-white :background ,rubus-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,rubus-class (:foreground ,rubus-white :background ,rubus-mode-line
+   `(mode-line ((,class (:foreground ,rubus-white :background ,rubus-mode-line
                                            :box ,(if guava-themes-boxed-mode-line
                                                      '(:line-width -1 :style released-button)
                                                    'unspecified)))))
-   `(mode-line-inactive ((,rubus-class (:background ,rubus-mode-line-inactive :inherit mode-line))))
-   `(mode-line-emphasis ((,rubus-class (:weight bold))))
-   `(mode-line-highlight ((,rubus-class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
+   `(mode-line-inactive ((,class (:background ,rubus-mode-line-inactive :inherit mode-line))))
+   `(mode-line-emphasis ((,class (:weight bold))))
+   `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,rubus-class (:weight bold :foreground ,rubus-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,rubus-mode-line))))
 
    ;; borders
-   `(vertical-border ((,rubus-class (:foreground ,rubus-mode-line))))
+   `(vertical-border ((,class (:foreground ,rubus-mode-line))))
 
    ;; header-line
-   `(header-line ((,rubus-class (:background ,rubus-tab-1 :inherit mode-line))))
-   `(which-func ((,rubus-class (:weight bold :foreground ,rubus-mode-line-modified))))
+   `(header-line ((,class (:background ,rubus-tab-1 :inherit mode-line))))
+   `(which-func ((,class (:weight bold :foreground ,rubus-mode-line-modified))))
 
    ;; tab-bar
-   `(tab-bar ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-bar-tab ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-1 :inherit tab-bar))))
-   `(tab-bar-tab-inactive ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-bar-tab))))
+   `(tab-bar ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-bar-tab ((,class (:foreground ,rubus-white :background ,rubus-tab-1 :inherit tab-bar))))
+   `(tab-bar-tab-inactive ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-bar-tab))))
 
    ;; tab-line
-   `(tab-line ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :weight bold :inherit mode-line))))
-   `(tab-line-tab ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-line))))
-   `(tab-line-tab-current ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-1 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-line-tab))))
-   `(tab-line-tab-inactive-alternate ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,rubus-class (:foreground ,rubus-mode-line-modified :weight bold))))
-   `(tab-line-tab-special ((,rubus-class (:slant italic :weight bold))))
-   `(tab-line-highlight ((,rubus-class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
+   `(tab-line ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :weight bold :inherit mode-line))))
+   `(tab-line-tab ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-line))))
+   `(tab-line-tab-current ((,class (:foreground ,rubus-white :background ,rubus-tab-1 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive ((,class (:foreground ,rubus-white :background ,rubus-tab-2 :inherit tab-line-tab))))
+   `(tab-line-tab-inactive-alternate ((,class (:foreground ,rubus-white :background ,rubus-tab-3 :inherit tab-line-tab))))
+   `(tab-line-tab-modified ((,class (:foreground ,rubus-mode-line-modified :weight bold))))
+   `(tab-line-tab-special ((,class (:slant italic :weight bold))))
+   `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
    ;; parentheses
-   `(show-paren-match ((,rubus-class (:foreground ,rubus-bg-1 :background ,rubus-paren))))
-   `(show-paren-mismatch ((,rubus-class (:background ,rubus-error :inherit show-paren-match))))
+   `(show-paren-match ((,class (:foreground ,rubus-bg-1 :background ,rubus-paren))))
+   `(show-paren-mismatch ((,class (:background ,rubus-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,rubus-class (:background ,rubus-error))))
+   `(trailing-whitespace ((,class (:background ,rubus-error))))
 
    ;; links
-   `(link ((,rubus-class (:foreground ,rubus-cyan :underline t :weight bold))))
-   `(link-visited ((,rubus-class (:foreground ,rubus-dark-cyan :underline t :weight bold))))
+   `(link ((,class (:foreground ,rubus-cyan :underline t :weight bold))))
+   `(link-visited ((,class (:foreground ,rubus-dark-cyan :underline t :weight bold))))
 
    ;; outline
-   `(outline-1 ((,rubus-class (:foreground ,rubus-raspberry :weight medium))))
-   `(outline-2 ((,rubus-class (:foreground ,rubus-blue-subdued :weight medium))))
-   `(outline-3 ((,rubus-class (:foreground ,rubus-green-forest :weight medium))))
-   `(outline-4 ((,rubus-class (:foreground ,rubus-purple :weight medium))))
-   `(outline-5 ((,rubus-class (:inherit outline-1))))
-   `(outline-6 ((,rubus-class (:inherit outline-2))))
-   `(outline-7 ((,rubus-class (:inherit outline-3))))
-   `(outline-8 ((,rubus-class (:inherit outline-4))))
+   `(outline-1 ((,class (:foreground ,rubus-raspberry :weight medium))))
+   `(outline-2 ((,class (:foreground ,rubus-blue-subdued :weight medium))))
+   `(outline-3 ((,class (:foreground ,rubus-green-forest :weight medium))))
+   `(outline-4 ((,class (:foreground ,rubus-purple :weight medium))))
+   `(outline-5 ((,class (:inherit outline-1))))
+   `(outline-6 ((,class (:inherit outline-2))))
+   `(outline-7 ((,class (:inherit outline-3))))
+   `(outline-8 ((,class (:inherit outline-4))))
 
    ;; homoglyph, escape-glyph, nobreak-space (C-x 8 RET "FORM FEED") (C-x 8 RET "NO-BREAK SPACE")
-   `(homoglyph ((,rubus-class (:foreground ,rubus-cyan))))
-   `(escape-glyph ((,rubus-class (:inherit homoglyph))))
-   `(nobreak-space ((,rubus-class (:box (:line-width (2 . 2)) :inherit homoglyph))))
-   `(nobreak-hyphen ((,rubus-class (:inherit homoglyph))))
+   `(homoglyph ((,class (:foreground ,rubus-cyan))))
+   `(escape-glyph ((,class (:inherit homoglyph))))
+   `(nobreak-space ((,class (:box (:line-width (2 . 2)) :inherit homoglyph))))
+   `(nobreak-hyphen ((,class (:inherit homoglyph))))
 
    ;; pulse-highlight-start-face
    ;; M-: (pulse-momentary-highlight-region (point-min) (point-max))
-   `(pulse-highlight-start-face ((,rubus-class (:background ,rubus-cyan))))
+   `(pulse-highlight-start-face ((,class (:background ,rubus-cyan))))
 
    ;; help-key-binding
-   `(help-key-binding ((,rubus-class (:foreground ,rubus-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
+   `(help-key-binding ((,class (:foreground ,rubus-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
 
    ;; diff
-   `(diff-added ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-added :extend t :inherit diff-changed))))
-   `(diff-removed ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-removed :extend t :inherit diff-changed))))
-   `(diff-refine-added ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-refine-added :inherit diff-refine-changed))))
-   `(diff-refine-removed ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-refine-removed :inherit diff-refine-changed))))
-   `(diff-header ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-header :extend t))))
-   `(diff-file-header ((,rubus-class (:weight bold :foreground ,rubus-white :background ,rubus-diff-file-header :extend t))))
-   `(diff-context ((,rubus-class (:foreground ,rubus-white :background ,rubus-diff-context :extend t))))
+   `(diff-added ((,class (:foreground ,rubus-white :background ,rubus-diff-added :extend t :inherit diff-changed))))
+   `(diff-removed ((,class (:foreground ,rubus-white :background ,rubus-diff-removed :extend t :inherit diff-changed))))
+   `(diff-refine-added ((,class (:foreground ,rubus-white :background ,rubus-diff-refine-added :inherit diff-refine-changed))))
+   `(diff-refine-removed ((,class (:foreground ,rubus-white :background ,rubus-diff-refine-removed :inherit diff-refine-changed))))
+   `(diff-header ((,class (:foreground ,rubus-white :background ,rubus-diff-header :extend t))))
+   `(diff-file-header ((,class (:weight bold :foreground ,rubus-white :background ,rubus-diff-file-header :extend t))))
+   `(diff-context ((,class (:foreground ,rubus-white :background ,rubus-diff-context :extend t))))
 
    ;; smerge
-   `(smerge-lower ((,rubus-class (:extend t :inherit diff-added))))
-   `(smerge-upper ((,rubus-class (:extend t :inherit diff-removed))))
-   `(smerge-markers ((,rubus-class (:extend t :inherit diff-context))))
-   `(smerge-refined-added ((,rubus-class (:extend t :inherit diff-refine-added))))
-   `(smerge-refined-removed ((,rubus-class (:extend t :inherit diff-refine-removed))))
-   `(smerge-base ((,rubus-class (:foreground ,rubus-white :background ,rubus-smerge-base :extend t))))
+   `(smerge-lower ((,class (:extend t :inherit diff-added))))
+   `(smerge-upper ((,class (:extend t :inherit diff-removed))))
+   `(smerge-markers ((,class (:extend t :inherit diff-context))))
+   `(smerge-refined-added ((,class (:extend t :inherit diff-refine-added))))
+   `(smerge-refined-removed ((,class (:extend t :inherit diff-refine-removed))))
+   `(smerge-base ((,class (:foreground ,rubus-white :background ,rubus-smerge-base :extend t))))
 
    ;; completions
-   `(completions-highlight ((,rubus-class (:weight medium :background ,rubus-hl-2 :inherit highlight))))
-   `(completions-common-part ((,rubus-class (:foreground ,rubus-warning :weight bold))))
-   `(completions-first-difference ((,rubus-class (:foreground ,rubus-error :weight bold))))
+   `(completions-highlight ((,class (:weight medium :background ,rubus-hl-2 :inherit highlight))))
+   `(completions-common-part ((,class (:foreground ,rubus-warning :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,rubus-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,rubus-class (:foreground ,rubus-error :weight bold))))
-   `(org-done ((,rubus-class (:foreground ,rubus-success :weight bold))))
-   `(org-hide ((,rubus-class (:foreground ,rubus-bg-1))))
-   `(org-table ((,rubus-class (:foreground ,rubus-raspberry))))
-   `(org-table-header ((,rubus-class (:inverse-video t :inherit org-table))))
-   `(org-date ((,rubus-class (:foreground ,rubus-green-blue))))
-   `(org-date-selected ((,rubus-class (:foreground unspecified :inverse-video t :inherit org-date))))
-   `(org-headline-todo ((,rubus-class (:foreground ,rubus-tetradic-b-2))))
-   `(org-headline-done ((,rubus-class (:foreground ,rubus-tetradic-b-1))))
-   `(org-document-title ((,rubus-class (:inherit font-lock-keyword-face))))
-   `(org-document-info-keyword ((,rubus-class (:inherit shadow))))
-   `(org-meta-line ((,rubus-class (:inherit font-lock-comment-face))))
-   `(org-ellipsis ((,rubus-class (:foreground unspecified :underline nil))))
+   `(org-todo ((,class (:foreground ,rubus-error :weight bold))))
+   `(org-done ((,class (:foreground ,rubus-success :weight bold))))
+   `(org-hide ((,class (:foreground ,rubus-bg-1))))
+   `(org-table ((,class (:foreground ,rubus-raspberry))))
+   `(org-table-header ((,class (:inverse-video t :inherit org-table))))
+   `(org-date ((,class (:foreground ,rubus-green-blue))))
+   `(org-date-selected ((,class (:foreground unspecified :inverse-video t :inherit org-date))))
+   `(org-headline-todo ((,class (:foreground ,rubus-tetradic-b-2))))
+   `(org-headline-done ((,class (:foreground ,rubus-tetradic-b-1))))
+   `(org-document-title ((,class (:inherit font-lock-keyword-face))))
+   `(org-document-info-keyword ((,class (:inherit shadow))))
+   `(org-meta-line ((,class (:inherit font-lock-comment-face))))
+   `(org-ellipsis ((,class (:foreground unspecified :underline nil))))
 
    ;; window-divider
-   `(window-divider ((,rubus-class (:foreground ,rubus-tab-3))))
-   `(window-divider-first-pixel ((,rubus-class (:inherit window-divider))))
-   `(window-divider-last-pixel ((,rubus-class (:inherit window-divider))))
+   `(window-divider ((,class (:foreground ,rubus-tab-3))))
+   `(window-divider-first-pixel ((,class (:inherit window-divider))))
+   `(window-divider-last-pixel ((,class (:inherit window-divider))))
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
-   `(isearch ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-2))))
-   `(isearch-fail ((,rubus-class (:foreground ,rubus-white :background ,rubus-error))))
-   `(lazy-highlight ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-3))))
-   `(isearch-group-1 ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-0))))
-   `(isearch-group-2 ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-1))))
+   `(isearch ((,class (:foreground ,rubus-white :background ,rubus-tetradic-b-2))))
+   `(isearch-fail ((,class (:foreground ,rubus-white :background ,rubus-error))))
+   `(lazy-highlight ((,class (:foreground ,rubus-white :background ,rubus-tetradic-b-3))))
+   `(isearch-group-1 ((,class (:foreground ,rubus-white :background ,rubus-tetradic-b-0))))
+   `(isearch-group-2 ((,class (:foreground ,rubus-white :background ,rubus-tetradic-b-1))))
 
    ;; replace (use "M-x occur" to check the match face)
-   `(query-replace ((,rubus-class (:inherit isearch))))
-   `(match ((,rubus-class (:inherit lazy-highlight))))
+   `(query-replace ((,class (:inherit isearch))))
+   `(match ((,class (:inherit lazy-highlight))))
 
    ;; re-builder
-   `(reb-match-0 ((,rubus-class (:background ,rubus-tetradic-b-0 :foreground ,rubus-white))))
-   `(reb-match-1 ((,rubus-class (:background ,rubus-tetradic-b-1 :foreground ,rubus-white))))
-   `(reb-match-2 ((,rubus-class (:background ,rubus-tetradic-b-2 :foreground ,rubus-white))))
-   `(reb-match-3 ((,rubus-class (:background ,rubus-tetradic-b-3 :foreground ,rubus-white))))
+   `(reb-match-0 ((,class (:background ,rubus-tetradic-b-0 :foreground ,rubus-white))))
+   `(reb-match-1 ((,class (:background ,rubus-tetradic-b-1 :foreground ,rubus-white))))
+   `(reb-match-2 ((,class (:background ,rubus-tetradic-b-2 :foreground ,rubus-white))))
+   `(reb-match-3 ((,class (:background ,rubus-tetradic-b-3 :foreground ,rubus-white))))
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,rubus-class (:foreground ,rubus-white :background ,rubus-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,rubus-class (:foreground ,rubus-white :background ,rubus-mode-line :box (:line-width 2 :style pressed-button)))))
-   `(custom-button-mouse ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,rubus-class (:foreground ,rubus-mode-line :inherit underline))))
-   `(custom-button-pressed-unraised ((,rubus-class (:foreground ,rubus-bell :inherit custom-button-unraised))))
-   `(custom-comment ((,rubus-class (:background ,rubus-tab-3))))
-   `(custom-variable-tag ((,rubus-class (:weight bold :foreground ,rubus-tab-2))))
-   `(custom-group-tag ((,rubus-class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
-   `(custom-state ((,rubus-class (:foreground ,rubus-fl-keyword))))
+   `(custom-button ((,class (:foreground ,rubus-white :background ,rubus-mode-line :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,rubus-white :background ,rubus-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button-mouse ((,class (:foreground ,rubus-white :background ,rubus-tab-3 :box (:line-width 2 :style released-button)))))
+   `(custom-button-unraised ((,class (:foreground ,rubus-mode-line :inherit underline))))
+   `(custom-button-pressed-unraised ((,class (:foreground ,rubus-bell :inherit custom-button-unraised))))
+   `(custom-comment ((,class (:background ,rubus-tab-3))))
+   `(custom-variable-tag ((,class (:weight bold :foreground ,rubus-tab-2))))
+   `(custom-group-tag ((,class (:height 1.2 :inherit (custom-variable-tag variable-pitch)))))
+   `(custom-state ((,class (:foreground ,rubus-fl-keyword))))
 
    ;; widget
-   `(widget-field ((,rubus-class (:background ,rubus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
-   `(widget-single-line-field ((,rubus-class (:background ,rubus-tab-3))))
+   `(widget-field ((,class (:background ,rubus-tab-3 :box (:line-width (1 . -1) :color "gray46") :extend t))))
+   `(widget-single-line-field ((,class (:background ,rubus-tab-3))))
 
    ;; package
-   `(package-status-dependency ((,rubus-class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,rubus-class (:foreground ,rubus-success :background ,rubus-hl-2 :extend t))))
-   `(package-mark-delete-line ((,rubus-class (:foreground ,rubus-error :background ,rubus-hl-2 :extend t))))
+   `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
+   `(package-mark-install-line ((,class (:foreground ,rubus-success :background ,rubus-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,rubus-error :background ,rubus-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,rubus-class (:foreground ,rubus-mode-line :inherit bold))))
-   `(icomplete-selected-match ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
+   `(icomplete-first-match ((,class (:foreground ,rubus-mode-line :inherit bold))))
+   `(icomplete-selected-match ((,class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,rubus-class (:foreground ,rubus-mode-line :distant-foreground unspecified))))
-   `(bookmark-menu-bookmark ((,rubus-class (:weight bold :inherit bookmark-face))))
+   `(bookmark-face ((,class (:foreground ,rubus-mode-line :distant-foreground unspecified))))
+   `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,rubus-class (:underline (:style wave :color ,rubus-success)))))
-   `(flymake-warning ((,rubus-class (:underline (:style wave :color ,rubus-warning)))))
-   `(flymake-error ((,rubus-class (:underline (:style wave :color ,rubus-error)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,rubus-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,rubus-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,rubus-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,rubus-class (:weight bold :foreground ,rubus-success))))
-   `(eww-invalid-certificate ((,rubus-class (:weight bold :foreground ,rubus-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,rubus-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,rubus-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-text ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-3 :box (:line-width 1)))))
+   `(eww-form-text ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
-   `(eww-form-file ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-file ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-select: http://savannah.gnu.org/projects/emacs/
    ;; Example of eww-form-select: https://git.kernel.org/pub/scm/editors/uemacs/uemacs.git/
-   `(eww-form-select ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-select ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-submit: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-submit ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-2 :box (:line-width 2 :style released-button)))))
+   `(eww-form-submit ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-2 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-checkbox: https://en.wikipedia.org/wiki/Main_Page
-   `(eww-form-checkbox ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-1 :box (:line-width 2 :style released-button)))))
+   `(eww-form-checkbox ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-1 :box (:line-width 2 :style released-button)))))
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
-   `(eww-form-textarea ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-tab-3 :box (:line-width 1 :color ,rubus-tab-1)))))
+   `(eww-form-textarea ((,class (:foreground ,rubus-fg-1 :background ,rubus-tab-3 :box (:line-width 1 :color ,rubus-tab-1)))))
 
 
    ;; third-party packages
 
    ;; guava-themes
-   `(guava-themes-visible-bell ((,rubus-class (:foreground ,rubus-white :background ,rubus-bell))))
+   `(guava-themes-visible-bell ((,class (:foreground ,rubus-white :background ,rubus-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-change))))
-   `(diff-hl-insert ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-success))))
-   `(diff-hl-delete ((,rubus-class (:foreground ,rubus-shadow :background ,rubus-error))))
+   `(diff-hl-change ((,class (:foreground ,rubus-shadow :background ,rubus-change))))
+   `(diff-hl-insert ((,class (:foreground ,rubus-shadow :background ,rubus-success))))
+   `(diff-hl-delete ((,class (:foreground ,rubus-shadow :background ,rubus-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,rubus-class (:foreground ,rubus-green-blue))))
-   `(elfeed-search-date-face ((,rubus-class (:foreground ,rubus-green))))
-   `(elfeed-search-feed-face ((,rubus-class (:foreground ,rubus-light-blue))))
-   `(elfeed-search-title-face ((,rubus-class (:foreground ,rubus-green-forest))))
-   `(elfeed-search-unread-title-face ((,rubus-class (:weight bold :foreground ,rubus-light-green))))
-   `(elfeed-search-filter-face ((,rubus-class (:weight bold :foreground ,rubus-tetradic-a-1))))
-   `(elfeed-search-last-update-face ((,rubus-class (:weight bold :foreground ,rubus-tetradic-a-1))))
-   `(elfeed-search-unread-count-face ((,rubus-class (:weight bold :foreground ,rubus-tetradic-a-1))))
+   `(elfeed-search-tag-face ((,class (:foreground ,rubus-green-blue))))
+   `(elfeed-search-date-face ((,class (:foreground ,rubus-green))))
+   `(elfeed-search-feed-face ((,class (:foreground ,rubus-light-blue))))
+   `(elfeed-search-title-face ((,class (:foreground ,rubus-green-forest))))
+   `(elfeed-search-unread-title-face ((,class (:weight bold :foreground ,rubus-light-green))))
+   `(elfeed-search-filter-face ((,class (:weight bold :foreground ,rubus-tetradic-a-1))))
+   `(elfeed-search-last-update-face ((,class (:weight bold :foreground ,rubus-tetradic-a-1))))
+   `(elfeed-search-unread-count-face ((,class (:weight bold :foreground ,rubus-tetradic-a-1))))
 
-   `(elfeed-show-header-face ((,rubus-class (:inherit elfeed-search-date-face))))
-   `(elfeed-show-author-face ((,rubus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-title-face ((,rubus-class (:inherit elfeed-search-unread-title-face))))
-   `(elfeed-show-date-face ((,rubus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-feed-face ((,rubus-class (:inherit elfeed-search-feed-face))))
-   `(elfeed-show-tags-face ((,rubus-class (:inherit elfeed-search-tag-face))))
+   `(elfeed-show-header-face ((,class (:inherit elfeed-search-date-face))))
+   `(elfeed-show-author-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-title-face ((,class (:inherit elfeed-search-unread-title-face))))
+   `(elfeed-show-date-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
+   `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,rubus-class (:foreground ,rubus-success))))
-   `(elfeed-log-debug-level-face ((,rubus-class (:foreground ,rubus-change))))
-   `(elfeed-log-warn-level-face ((,rubus-class (:foreground ,rubus-warning))))
-   `(elfeed-log-error-level-face ((,rubus-class (:foreground ,rubus-error))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,rubus-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,rubus-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,rubus-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,rubus-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
-   `(doom-modeline-project-name ((,rubus-class (:foreground ,rubus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
-   `(doom-modeline-project-dir ((,rubus-class (:foreground ,rubus-tetradic-a-3 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-root-dir ((,rubus-class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-project-parent-dir ((,rubus-class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline bold)))))
-   `(doom-modeline-buffer-minor-mode ((,rubus-class (:foreground ,rubus-tetradic-a-1 :inherit (doom-modeline)))))
-   `(doom-modeline-buffer-modified ((,rubus-class (:foreground ,rubus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
-   `(doom-modeline-overwrite ((,rubus-class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
+   `(doom-modeline-project-name ((,class (:foreground ,rubus-tetradic-a-3 :inherit (doom-modeline bold italic)))))
+   `(doom-modeline-project-dir ((,class (:foreground ,rubus-tetradic-a-3 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-root-dir ((,class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-project-parent-dir ((,class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline bold)))))
+   `(doom-modeline-buffer-minor-mode ((,class (:foreground ,rubus-tetradic-a-1 :inherit (doom-modeline)))))
+   `(doom-modeline-buffer-modified ((,class (:foreground ,rubus-tetradic-a-0 :inherit (doom-modeline warning bold)))))
+   `(doom-modeline-overwrite ((,class (:foreground ,rubus-tetradic-a-2 :inherit (doom-modeline-urgent)))))
 
    ;; vertico
-   `(vertico-current ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
+   `(vertico-current ((,class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
 
    ;; corfu
-   `(corfu-default ((,rubus-class (:foreground ,rubus-fg-1 :background ,rubus-bg-1))))
-   `(corfu-current ((,rubus-class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
-   `(corfu-bar ((,rubus-class (:background ,rubus-shadow))))
-   `(corfu-border ((,rubus-class (:background ,rubus-shadow))))
+   `(corfu-default ((,class (:foreground ,rubus-fg-1 :background ,rubus-bg-1))))
+   `(corfu-current ((,class (:weight medium :background ,rubus-hl-2 :extend t :inherit highlight))))
+   `(corfu-bar ((,class (:background ,rubus-shadow))))
+   `(corfu-border ((,class (:background ,rubus-shadow))))
 
    ;; orderless
-   `(orderless-match-face-0 ((,rubus-class (:foreground ,rubus-tetradic-b-0 :weight bold))))
-   `(orderless-match-face-1 ((,rubus-class (:foreground ,rubus-tetradic-b-1 :weight bold))))
-   `(orderless-match-face-2 ((,rubus-class (:foreground ,rubus-tetradic-b-2 :weight bold))))
-   `(orderless-match-face-3 ((,rubus-class (:foreground ,rubus-tetradic-b-3 :weight bold))))
+   `(orderless-match-face-0 ((,class (:foreground ,rubus-tetradic-b-0 :weight bold))))
+   `(orderless-match-face-1 ((,class (:foreground ,rubus-tetradic-b-1 :weight bold))))
+   `(orderless-match-face-2 ((,class (:foreground ,rubus-tetradic-b-2 :weight bold))))
+   `(orderless-match-face-3 ((,class (:foreground ,rubus-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,rubus-class (:foreground ,rubus-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,rubus-class (:foreground ,rubus-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,rubus-complementary-a-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,rubus-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,rubus-class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,rubus-class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,rubus-class (:inherit success))))
-   `(envrc-mode-line-none-face ((,rubus-class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,rubus-class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:inherit success))))
+   `(envrc-mode-line-none-face ((,class (:inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:inherit warning))))
 
    ;; devdocs
-   `(devdocs-code-block ((,rubus-class (:weight bold :background ,rubus-hl-1 :extend t))))
+   `(devdocs-code-block ((,class (:weight bold :background ,rubus-hl-1 :extend t))))
 
    ;; pdf-tools
-   `(pdf-view-region ((,rubus-class (:foreground ,rubus-white :background ,rubus-tetradic-b-3 :inherit region))))
+   `(pdf-view-region ((,class (:foreground ,rubus-white :background ,rubus-tetradic-b-3 :inherit region))))
 
    ;; idle-highlight
-   `(idle-highlight ((,rubus-class (:foreground ,rubus-white :background ,rubus-hl-2 :inherit region))))
+   `(idle-highlight ((,class (:foreground ,rubus-white :background ,rubus-hl-2 :inherit region))))
 
    ;; keycast
-   `(keycast-command ((,rubus-class (:weight bold))))
-   `(keycast-key ((,rubus-class (:foreground ,rubus-white :background ,rubus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+   `(keycast-command ((,class (:weight bold))))
+   `(keycast-key ((,class (:foreground ,rubus-white :background ,rubus-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,rubus-class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
 
 (provide-theme 'guava-themes-rubus)
 
