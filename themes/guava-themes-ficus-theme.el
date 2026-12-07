@@ -79,25 +79,25 @@
        (gt-tetradic-b-3              "#5AA7CD")
 
        ;; Symbolic colors
-       (gt-mode-line                 gt-light-red)
-       (gt-mode-line-2               (guava-themes--add-offsets-to-hex gt-mode-line 80 80 80))
-       (gt-mode-line-inactive        gt-brown)
-       (gt-mode-line-modified        gt-tetradic-a-0)
+       (gt-mode-line-1               gt-light-red)
+       (gt-mode-line-2               (guava-themes--add-offsets-to-hex gt-mode-line-1 80 80 80))
+       (gt-mode-line-1-inactive      gt-brown)
+       (gt-mode-line-1-modified      gt-tetradic-a-0)
 
        (gt-fg-1                      "#d7d7d7")
        (gt-fg-2                      "#878787")
        (gt-bg-1                      "#232020")
        (gt-hl-1                      (guava-themes--add-offsets-to-hex gt-bg-1 15 15 15))
-       (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line 0.25))
+       (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line-1 0.25))
        (gt-shadow                    "#7b7b7b")
        (gt-tooltip                   "#ffffe0")
        (gt-region-1                  "#464b50")
        (gt-region-2                  "#46504b")
-       (gt-paren                     gt-mode-line)
+       (gt-paren                     gt-mode-line-1)
        (gt-bell                      "#5082B0")
 
-       (gt-tab-1                     gt-mode-line)
-       (gt-tab-2                     gt-mode-line-inactive)
+       (gt-tab-1                     gt-mode-line-1)
+       (gt-tab-2                     gt-mode-line-1-inactive)
        (gt-tab-3                     "#b49d97")
 
        (gt-error                     "#f50000")
@@ -166,36 +166,36 @@
    `(font-lock-negation-char-face ((,class (:foreground ,gt-fl-negation-char :weight medium))))
 
    ;; cursor
-   `(cursor ((,class (:foreground ,gt-white :background ,gt-mode-line))))
+   `(cursor ((,class (:foreground ,gt-white :background ,gt-mode-line-1))))
 
    ;; fringe
    `(fringe ((,class (:foreground ,gt-fl-builtin :background ,gt-bg-1))))
 
    ;; line-number
    `(line-number ((,class (:foreground ,gt-fg-1 :inherit default))))
-   `(line-number-current-line ((,class (:foreground ,gt-mode-line :weight bold :inherit (highlight line-number)))))
+   `(line-number-current-line ((,class (:foreground ,gt-mode-line-1 :weight bold :inherit (highlight line-number)))))
    `(line-number-minor-tick ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit line-number))))
    `(line-number-major-tick ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit line-number))))
 
    ;; mode-line
-   `(mode-line ((,class (:foreground ,gt-white :background ,gt-mode-line
+   `(mode-line ((,class (:foreground ,gt-white :background ,gt-mode-line-1
                                            :box ,(if guava-themes-boxed-mode-line
                                                      '(:line-width -1 :style released-button)
                                                    'unspecified)))))
-   `(mode-line-inactive ((,class (:background ,gt-mode-line-inactive :inherit mode-line))))
+   `(mode-line-inactive ((,class (:background ,gt-mode-line-1-inactive :inherit mode-line))))
    `(mode-line-emphasis ((,class (:weight bold :foreground ,gt-mode-line-2))))
    `(mode-line-buffer-id ((,class (:weight bold))))
    `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
 
    ;; minibuffer
-   `(minibuffer-prompt ((,class (:weight bold :foreground ,gt-mode-line))))
+   `(minibuffer-prompt ((,class (:weight bold :foreground ,gt-mode-line-1))))
 
    ;; borders
-   `(vertical-border ((,class (:foreground ,gt-mode-line))))
+   `(vertical-border ((,class (:foreground ,gt-mode-line-1))))
 
    ;; header-line
    `(header-line ((,class (:background ,gt-tab-1 :inherit mode-line))))
-   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-modified))))
+   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-1-modified))))
 
    ;; tab-bar
    `(tab-bar ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
@@ -208,7 +208,7 @@
    `(tab-line-tab-current ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-line-tab))))
    `(tab-line-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line-tab))))
    `(tab-line-tab-inactive-alternate ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-modified :weight bold))))
+   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-1-modified :weight bold))))
    `(tab-line-tab-special ((,class (:slant italic :weight bold))))
    `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
@@ -309,10 +309,10 @@
 
    ;; custom
    ;; (progn (setopt custom-raised-buttons nil) (setq mouse-highlight t))
-   `(custom-button ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style released-button)))))
-   `(custom-button-pressed ((,class (:foreground ,gt-white :background ,gt-mode-line :box (:line-width 2 :style pressed-button)))))
+   `(custom-button ((,class (:foreground ,gt-white :background ,gt-mode-line-1 :box (:line-width 2 :style released-button)))))
+   `(custom-button-pressed ((,class (:foreground ,gt-white :background ,gt-mode-line-1 :box (:line-width 2 :style pressed-button)))))
    `(custom-button-mouse ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width 2 :style released-button)))))
-   `(custom-button-unraised ((,class (:foreground ,gt-mode-line :inherit underline))))
+   `(custom-button-unraised ((,class (:foreground ,gt-mode-line-1 :inherit underline))))
    `(custom-button-pressed-unraised ((,class (:foreground ,gt-bell :inherit custom-button-unraised))))
    `(custom-comment ((,class (:background ,gt-tab-3))))
    `(custom-variable-tag ((,class (:weight bold :foreground ,gt-tab-2))))
@@ -329,11 +329,11 @@
    `(package-mark-delete-line ((,class (:foreground ,gt-error :background ,gt-hl-2 :extend t))))
 
    ;; icomplete
-   `(icomplete-first-match ((,class (:foreground ,gt-mode-line :inherit bold))))
+   `(icomplete-first-match ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
    `(icomplete-selected-match ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
    ;; bookmark
-   `(bookmark-face ((,class (:foreground ,gt-mode-line :distant-foreground unspecified))))
+   `(bookmark-face ((,class (:foreground ,gt-mode-line-1 :distant-foreground unspecified))))
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
