@@ -214,7 +214,6 @@ You can install **guava-themes** from [MELPA](https://snapshots.melpa.org/#/gett
 </details>
 
 ## TODO
-- Rework guava prunus theme.
 - (Emacs 31) Add header-line-active and header-line-inactive faces
 - (Emacs 31) Add tab-line-active and tab-line-inactive faces
 
