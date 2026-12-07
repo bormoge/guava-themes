@@ -366,9 +366,9 @@
    `(guava-themes-visible-bell ((,class (:foreground ,gt-white :background ,gt-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,class (:foreground ,gt-shadow :background ,gt-change))))
-   `(diff-hl-insert ((,class (:foreground ,gt-shadow :background ,gt-success))))
-   `(diff-hl-delete ((,class (:foreground ,gt-shadow :background ,gt-error))))
+   `(diff-hl-change ((,class (:foreground ,gt-white :background ,gt-change))))
+   `(diff-hl-insert ((,class (:foreground ,gt-white :background ,gt-success))))
+   `(diff-hl-delete ((,class (:foreground ,gt-white :background ,gt-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,class (:foreground ,gt-blue-subdued))))
