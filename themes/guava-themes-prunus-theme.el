@@ -59,7 +59,7 @@
        (gt-cyan                      "#00b9b9")
        (gt-dark-cyan                 "#006969")
 
-       (gt-purple                    "#876eb4")
+       (gt-purple                    "#7d64aa")
 
        ;; Harmonic colors
        (gt-complementary-a-0         "#46C8A5")
