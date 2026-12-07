@@ -255,6 +255,8 @@
    `(diff-header ((,class (:foreground ,gt-white :background ,gt-diff-header :extend t))))
    `(diff-file-header ((,class (:weight bold :foreground ,gt-white :background ,gt-diff-file-header :extend t))))
    `(diff-context ((,class (:foreground ,gt-white :background ,gt-diff-context :extend t))))
+   `(diff-indicator-added ((,class (:foreground ,gt-white :inherit diff-added))))
+   `(diff-indicator-removed ((,class (:foreground ,gt-white :inherit diff-removed))))
 
    ;; smerge
    `(smerge-lower ((,class (:extend t :inherit diff-added))))
