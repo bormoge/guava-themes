@@ -31,6 +31,7 @@
 
 (require 'face-remap)
 (require 'cl-lib)
+(require 'subr-x)
 
 (unless (version<= "24.4" emacs-version)
   (error "A version of Emacs equal or superior to 24.4 is required"))
@@ -157,19 +158,32 @@ AMOUNT ranges from 0.0 to 1.0."
 
 (defun guava-themes--add-offsets-to-hex (hex red green blue)
   "Add RED, GREEN and BLUE offsets to HEX color.
-HEX color is a string that needs to start with a number sign (#).
+HEX is a string representing a color as a hexadecimal number.
 RED, GREEN and BLUE are integers.
 
 This function returns a new hex color as a string, after adding the offsets."
-  (let* ((r (string-to-number (substring hex 1 3) 16))
-         (g (string-to-number (substring hex 3 5) 16))
-         (b (string-to-number (substring hex 5 7) 16))
+  (let* ((decimal-list (guava-themes--convert-hex-to-rgb-list hex))
          (hex-limiter (lambda (n)
                         (max 0 (min 255 n)))))
     (format "#%02x%02x%02x"
-            (funcall hex-limiter (+ r red))
-            (funcall hex-limiter (+ g green))
-            (funcall hex-limiter (+ b blue)))))
+            (funcall hex-limiter (+ (nth 0 decimal-list) red))
+            (funcall hex-limiter (+ (nth 1 decimal-list) green))
+            (funcall hex-limiter (+ (nth 2 decimal-list) blue)))))
+
+(defun guava-themes--convert-hex-to-rgb-list (hex &optional position)
+  "Convert HEX color to a list of decimal RGB values.
+HEX is a string representing a color as a hexadecimal number.
+POSITION is an integer between 0 and 2.
+
+Given the optional argument POSITION, return the `nth' element of the resulting list."
+  (let* ((normalized-hex (string-remove-prefix "#" hex))
+         (decimal-list (list
+                        (string-to-number (substring normalized-hex 0 2) 16)
+                        (string-to-number (substring normalized-hex 2 4) 16)
+                        (string-to-number (substring normalized-hex 4 6) 16))))
+    (if (and position (and (>= position 0) (< position 3)))
+        (nth position decimal-list)
+      decimal-list)))
 
 
 
