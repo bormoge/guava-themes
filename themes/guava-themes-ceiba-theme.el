@@ -92,7 +92,7 @@
        (gt-bg-1                      "#bab49e")
        (gt-hl-1                      (guava-themes--add-offsets-to-hex gt-bg-1 -15 -15 -15))
        (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line-1 0.25))
-       (gt-shadow                    "#7f7f7f")
+       (gt-shadow                    "#757575")
        (gt-tooltip                   "#ffffe0")
        (gt-region-1                  "#a08c6e")
        (gt-region-2                  "#798585")
