@@ -66,10 +66,10 @@
        (gt-complementary-a-0         "#4680DE")
        (gt-complementary-a-1         "#DE4680")
 
-       (gt-tetradic-a-0              "#F8EDC6")
-       (gt-tetradic-a-1              "#F8C6EA")
-       (gt-tetradic-a-2              "#C6D1F8")
-       (gt-tetradic-a-3              "#C6F8D4")
+       (gt-tetradic-a-0              "#C8FFE4")
+       (gt-tetradic-a-1              "#FFC8E4")
+       (gt-tetradic-a-2              "#C8C8FF")
+       (gt-tetradic-a-3              "#ffffc8")
 
        (gt-tetradic-b-0              "#B54EBC")
        (gt-tetradic-b-1              "#55BC4E")
