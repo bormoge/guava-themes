@@ -51,7 +51,7 @@
 
        (gt-red-orange                "#cd605f")
        (gt-red                       "#c1153b")
-       (gt-pink                      "#F8767C")
+       (gt-pink                      "#eb767c")
 
        (gt-brown                     "#785f46")
 
