@@ -110,9 +110,9 @@
        (gt-bf-warning                "#C39500")
        (gt-bf-success                "#00c333")
        (gt-bf-change                 "#008FC3")
-       (gt-ml-error                  "#faa0a0")
-       (gt-ml-warning                "#FAFAA0")
-       (gt-ml-success                "#A0FAA0")
+       (gt-ml-error                  "#DC8282")
+       (gt-ml-warning                "#dcdc82")
+       (gt-ml-success                "#82DC82")
        ;; (gt-ml-change                 "#2327dc")
 
        (gt-diff-added                "#c8f0c8")
