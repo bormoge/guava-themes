@@ -101,10 +101,14 @@
        (gt-tab-2                     gt-mode-line-1-inactive)
        (gt-tab-3                     "#5d9773")
 
-       (gt-error-1                   "#d70000")
-       (gt-warning-1                 "#f6d911")
-       (gt-success-1                 "#23d723")
-       (gt-change-1                  "#4548e3")
+       (gt-bf-error                  "#d70000")
+       (gt-bf-warning                "#D7D700")
+       (gt-bf-success                "#00D700")
+       (gt-bf-change                 "#006CD7")
+       (gt-ml-error                  "#ffb4dc")
+       (gt-ml-warning                "#FFFDB4")
+       (gt-ml-success                "#B7FFB4")
+       ;; (gt-ml-change                 "#4548e3")
 
        (gt-diff-added                "#5aa05a")
        (gt-diff-removed              "#a05a5a")
@@ -123,7 +127,7 @@
        (gt-fl-function-name          gt-deep-red)
        (gt-fl-variable-name          gt-yellow-subdued)
        (gt-fl-constant               gt-purple)
-       (gt-fl-warning                gt-warning-1)
+       (gt-fl-warning                gt-bf-warning)
        (gt-fl-punctuation            gt-fg-2)
        (gt-fl-negation-char          gt-oceanic-blue))
 
@@ -136,9 +140,9 @@
    `(default ((,class (:foreground ,gt-fg-1 :background ,gt-bg-1))))
 
    ;; error, warning, success
-   `(error ((,class (:foreground ,gt-error-1 :weight bold))))
-   `(warning ((,class (:foreground ,gt-warning-1 :weight bold))))
-   `(success ((,class (:foreground ,gt-success-1 :weight bold))))
+   `(error ((,class (:foreground ,gt-bf-error :weight bold))))
+   `(warning ((,class (:foreground ,gt-bf-warning :weight bold))))
+   `(success ((,class (:foreground ,gt-bf-success :weight bold))))
 
    ;; highlight
    `(highlight ((,class (:background ,gt-hl-1))))
@@ -215,10 +219,10 @@
 
    ;; parentheses
    `(show-paren-match ((,class (:foreground ,gt-bg-1 :background ,gt-paren))))
-   `(show-paren-mismatch ((,class (:background ,gt-error-1 :inherit show-paren-match))))
+   `(show-paren-mismatch ((,class (:background ,gt-bf-error :inherit show-paren-match))))
 
    ;; trailing whitespaces
-   `(trailing-whitespace ((,class (:background ,gt-error-1))))
+   `(trailing-whitespace ((,class (:background ,gt-bf-error))))
 
    ;; links
    `(link ((,class (:foreground ,gt-cyan :underline t :weight bold))))
@@ -268,12 +272,12 @@
 
    ;; completions
    `(completions-highlight ((,class (:weight medium :background ,gt-hl-2 :inherit highlight))))
-   `(completions-common-part ((,class (:foreground ,gt-warning-1 :weight bold))))
-   `(completions-first-difference ((,class (:foreground ,gt-error-1 :weight bold))))
+   `(completions-common-part ((,class (:foreground ,gt-bf-warning :weight bold))))
+   `(completions-first-difference ((,class (:foreground ,gt-bf-error :weight bold))))
 
    ;; org-faces
-   `(org-todo ((,class (:foreground ,gt-error-1 :weight bold))))
-   `(org-done ((,class (:foreground ,gt-success-1 :weight bold))))
+   `(org-todo ((,class (:foreground ,gt-bf-error :weight bold))))
+   `(org-done ((,class (:foreground ,gt-bf-success :weight bold))))
    `(org-hide ((,class (:foreground ,gt-bg-1))))
    `(org-table ((,class (:foreground ,gt-red-sweetango))))
    `(org-table-header ((,class (:inverse-video t :inherit org-table))))
@@ -293,7 +297,7 @@
 
    ;; isearch (use "M-x isearch-forward-regexp foo-\([0-9]+\)\([a-z]+\)\([0-9]+\)" to check the group faces)
    `(isearch ((,class (:foreground ,gt-white :background ,gt-tetradic-b-2))))
-   `(isearch-fail ((,class (:foreground ,gt-white :background ,gt-error-1))))
+   `(isearch-fail ((,class (:foreground ,gt-white :background ,gt-bf-error))))
    `(lazy-highlight ((,class (:foreground ,gt-white :background ,gt-tetradic-b-3))))
    `(isearch-group-1 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-0))))
    `(isearch-group-2 ((,class (:foreground ,gt-white :background ,gt-tetradic-b-1))))
@@ -326,8 +330,8 @@
 
    ;; package
    `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
-   `(package-mark-install-line ((,class (:foreground ,gt-success-1 :background ,gt-hl-2 :extend t))))
-   `(package-mark-delete-line ((,class (:foreground ,gt-error-1 :background ,gt-hl-2 :extend t))))
+   `(package-mark-install-line ((,class (:foreground ,gt-bf-success :background ,gt-hl-2 :extend t))))
+   `(package-mark-delete-line ((,class (:foreground ,gt-bf-error :background ,gt-hl-2 :extend t))))
 
    ;; icomplete
    `(icomplete-first-match ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
@@ -338,13 +342,13 @@
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
    ;; flymake
-   `(flymake-note ((,class (:underline (:style wave :color ,gt-success-1)))))
-   `(flymake-warning ((,class (:underline (:style wave :color ,gt-warning-1)))))
-   `(flymake-error ((,class (:underline (:style wave :color ,gt-error-1)))))
+   `(flymake-note ((,class (:underline (:style wave :color ,gt-bf-success)))))
+   `(flymake-warning ((,class (:underline (:style wave :color ,gt-bf-warning)))))
+   `(flymake-error ((,class (:underline (:style wave :color ,gt-bf-error)))))
 
    ;; eww
-   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-success-1))))
-   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-error-1))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-bf-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-bf-error))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
    `(eww-form-text ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
@@ -366,9 +370,9 @@
    `(guava-themes-visible-bell ((,class (:foreground ,gt-white :background ,gt-bell))))
 
    ;; diff-hl
-   `(diff-hl-change ((,class (:foreground ,gt-white :background ,gt-change-1))))
-   `(diff-hl-insert ((,class (:foreground ,gt-white :background ,gt-success-1))))
-   `(diff-hl-delete ((,class (:foreground ,gt-white :background ,gt-error-1))))
+   `(diff-hl-change ((,class (:foreground ,gt-white :background ,gt-bf-change))))
+   `(diff-hl-insert ((,class (:foreground ,gt-white :background ,gt-bf-success))))
+   `(diff-hl-delete ((,class (:foreground ,gt-white :background ,gt-bf-error))))
 
    ;; elfeed
    `(elfeed-search-tag-face ((,class (:foreground ,gt-blue-subdued))))
@@ -387,13 +391,16 @@
    `(elfeed-show-feed-face ((,class (:inherit elfeed-search-feed-face))))
    `(elfeed-show-tags-face ((,class (:inherit elfeed-search-tag-face))))
 
-   `(elfeed-log-info-level-face ((,class (:foreground ,gt-success-1))))
-   `(elfeed-log-debug-level-face ((,class (:foreground ,gt-change-1))))
-   `(elfeed-log-warn-level-face ((,class (:foreground ,gt-warning-1))))
-   `(elfeed-log-error-level-face ((,class (:foreground ,gt-error-1))))
+   `(elfeed-log-info-level-face ((,class (:foreground ,gt-bf-success))))
+   `(elfeed-log-debug-level-face ((,class (:foreground ,gt-bf-change))))
+   `(elfeed-log-warn-level-face ((,class (:foreground ,gt-bf-warning))))
+   `(elfeed-log-error-level-face ((,class (:foreground ,gt-bf-error))))
 
    ;; doom-modeline
    ;; doom-modeline-buffer-file-name-style
+   `(doom-modeline-info ((,class (:foreground ,gt-ml-success :inherit (doom-modeline success)))))
+   `(doom-modeline-warning ((,class (:foreground ,gt-ml-warning :inherit (doom-modeline warning)))))
+   `(doom-modeline-urgent ((,class (:foreground ,gt-ml-error :inherit (doom-modeline error)))))
    `(doom-modeline-project-name ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold italic)))))
    `(doom-modeline-project-dir ((,class (:foreground ,gt-tetradic-a-3 :inherit (doom-modeline bold)))))
    `(doom-modeline-project-root-dir ((,class (:foreground ,gt-tetradic-a-2 :inherit (doom-modeline bold)))))
