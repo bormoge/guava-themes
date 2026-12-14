@@ -343,6 +343,9 @@
    `(flymake-note ((,class (:underline (:style wave :color ,gt-bf-success)))))
    `(flymake-warning ((,class (:underline (:style wave :color ,gt-bf-warning)))))
    `(flymake-error ((,class (:underline (:style wave :color ,gt-bf-error)))))
+   `(flymake-note-echo ((,class (:foreground ,gt-ml-success :inherit compilation-info))))
+   `(flymake-warning-echo ((,class (:foreground ,gt-ml-warning :inherit compilation-warning))))
+   `(flymake-error-echo ((,class (:foreground ,gt-ml-error :inherit compilation-error))))
 
    ;; eww
    `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-bf-success))))
