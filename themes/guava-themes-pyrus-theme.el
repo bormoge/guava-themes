@@ -106,8 +106,8 @@
        (gt-bf-success                "#2faf00")
        (gt-bf-change                 "#002FFF")
        (gt-ml-error                  "#ff8c8c")
-       (gt-ml-warning                "#FFFF8C")
-       (gt-ml-success                "#8CFF8C")
+       (gt-ml-warning                "#e1e16e")
+       (gt-ml-success                "#82f582")
        ;; (gt-ml-change                 "#2a4ad9")
 
        (gt-diff-added                "#c8f0c8")
