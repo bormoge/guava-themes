@@ -430,11 +430,11 @@
    `(prescient-secondary-highlight ((,class (:foreground ,gt-complementary-a-1 :underline t :weight bold))))
 
    ;; envrc
-   `(envrc-mode-line-error-face ((,class (:inherit error))))
-   `(envrc-mode-line-denied-face ((,class (:inherit warning))))
-   `(envrc-mode-line-on-face ((,class (:inherit success))))
-   `(envrc-mode-line-none-face ((,class (:inherit warning))))
-   `(envrc-mode-line-running-face ((,class (:inherit warning))))
+   `(envrc-mode-line-error-face ((,class (:foreground ,gt-ml-error :inherit error))))
+   `(envrc-mode-line-denied-face ((,class (:foreground ,gt-ml-warning :inherit warning))))
+   `(envrc-mode-line-on-face ((,class (:foreground ,gt-ml-success :inherit success))))
+   `(envrc-mode-line-none-face ((,class (:foreground ,gt-ml-warning :inherit warning))))
+   `(envrc-mode-line-running-face ((,class (:foreground ,gt-ml-warning :inherit warning))))
 
    ;; devdocs
    `(devdocs-code-block ((,class (:weight bold :background ,gt-hl-1 :extend t))))
