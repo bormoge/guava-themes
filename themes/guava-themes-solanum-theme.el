@@ -276,6 +276,9 @@
    `(completions-common-part ((,class (:foreground ,gt-bf-warning :weight bold))))
    `(completions-first-difference ((,class (:foreground ,gt-bf-error :weight bold))))
 
+   ;; completion-preview
+   `(completion-preview-exact ((,class (:underline ,gt-bf-success :inherit completion-preview-common))))
+
    ;; org-faces
    `(org-todo ((,class (:foreground ,gt-bf-error :weight bold))))
    `(org-done ((,class (:foreground ,gt-bf-success :weight bold))))
