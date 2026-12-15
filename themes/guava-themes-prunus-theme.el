@@ -197,6 +197,7 @@
 
    ;; header-line
    `(header-line ((,class (:background ,gt-tab-1 :inherit mode-line))))
+   `(header-line-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit (mode-line-inactive header-line)))))
    `(which-func ((,class (:weight bold :foreground ,gt-mode-line-1-modified))))
 
    ;; tab-bar
