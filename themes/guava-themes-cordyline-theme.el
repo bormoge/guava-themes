@@ -193,6 +193,7 @@
 
    ;; minibuffer
    `(minibuffer-prompt ((,class (:weight bold :foreground ,gt-mode-line-1))))
+   `(minibuffer-nonselected ((,class (:weight bold :foreground ,gt-ml-warning :background ,gt-mode-line-1))))
 
    ;; borders
    `(vertical-border ((,class (:foreground ,gt-mode-line-1))))
