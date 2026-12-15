@@ -44,7 +44,6 @@
        (gt-black                     "#000000")
        (gt-white                     "#FFFFFF")
 
-       (gt-light-brown               "#aa7855")
        (gt-brown                     "#645a50")
        (gt-alt-brown                 "#82786e")
        (gt-coffee                    "#cdafa0")
@@ -52,14 +51,15 @@
        (gt-light-green               "#50a05f")
        (gt-green-forest              "#006e4b")
 
-       (gt-red                       "#963228")
-       (gt-pink                      "#c35a88")
+       (gt-red                       "#aa324b")
+       (gt-pink                      "#cd5a87")
 
        (gt-blue                      "#466eb9")
        (gt-cyan                      "#00b9b9")
        (gt-dark-cyan                 "#006969")
 
-       (gt-purple                    "#7d64aa")
+       (gt-purple                    "#875acd")
+       (gt-purple-pink               "#aa5aaa")
 
        ;; Harmonic colors
        (gt-complementary-a-0         "#46C8A5")
@@ -122,7 +122,7 @@
        (gt-fl-type                   gt-purple)
        (gt-fl-function-name          gt-red)
        (gt-fl-variable-name          gt-pink)
-       (gt-fl-constant               gt-light-brown)
+       (gt-fl-constant               gt-purple-pink)
        (gt-fl-warning                gt-bf-warning)
        (gt-fl-punctuation            gt-fg-2)
        (gt-fl-negation-char          gt-blue))
@@ -379,7 +379,7 @@
    `(diff-hl-delete ((,class (:foreground ,gt-white :background ,gt-bf-error))))
 
    ;; elfeed
-   `(elfeed-search-tag-face ((,class (:foreground ,gt-light-brown))))
+   `(elfeed-search-tag-face ((,class (:foreground ,gt-purple-pink))))
    `(elfeed-search-date-face ((,class (:foreground ,gt-brown))))
    `(elfeed-search-feed-face ((,class (:foreground ,gt-red))))
    `(elfeed-search-title-face ((,class (:foreground ,gt-alt-brown))))
