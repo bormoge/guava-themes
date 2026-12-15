@@ -92,8 +92,8 @@
        (gt-hl-2                      (guava-themes--color-interpolation gt-bg-1 gt-mode-line-1 0.15))
        (gt-shadow                    "#898989")
        (gt-tooltip                   "#ffffe0")
-       (gt-region-1                  "#e78deb")
-       (gt-region-2                  "#64d264")
+       (gt-region-1                  "#eb8deb")
+       (gt-region-2                  (guava-themes--swap-rgb-components gt-region-1 1 2))
        (gt-paren                     gt-mode-line-1)
        (gt-bell                      "#03C013")
 

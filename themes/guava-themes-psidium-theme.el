@@ -90,7 +90,7 @@
        (gt-shadow                    "#7f7f7f")
        (gt-tooltip                   "#ffffe0")
        (gt-region-1                  "#ffbe9b")
-       (gt-region-2                  "#8cb4d1")
+       (gt-region-2                  (guava-themes--swap-rgb-components gt-region-1 0 1))
        (gt-paren                     gt-mode-line-1)
        (gt-bell                      "#76BEF8")
 
