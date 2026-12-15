@@ -148,13 +148,11 @@ AMOUNT ranges from 0.0 to 1.0."
            (lambda (a b)
              (+ a (* amount (- b a))))
            rgb1 rgb2)))
-    (apply
-     #'format
-     "#%02x%02x%02x"
-     (mapcar
-      (lambda (component)
-        (round (* component 255)))
-      interpolated))))
+    (apply #'format "#%02x%02x%02x"
+           (mapcar
+            (lambda (component)
+              (round (* component 255)))
+            interpolated))))
 
 (defun guava-themes--add-offsets-to-hex (hex red green blue)
   "Add RED, GREEN and BLUE offsets to HEX color.
@@ -162,13 +160,13 @@ HEX is a string representing a color as a hexadecimal number.
 RED, GREEN and BLUE are integers.
 
 This function returns a new hex color as a string, after adding the offsets."
-  (let* ((decimal-list (guava-themes--convert-hex-to-rgb-list hex))
+  (let* ((rgb-list (guava-themes--convert-hex-to-rgb-list hex))
          (hex-limiter (lambda (n)
                         (max 0 (min 255 n)))))
-    (format "#%02x%02x%02x"
-            (funcall hex-limiter (+ (nth 0 decimal-list) red))
-            (funcall hex-limiter (+ (nth 1 decimal-list) green))
-            (funcall hex-limiter (+ (nth 2 decimal-list) blue)))))
+    (apply #'format "#%02x%02x%02x"
+           (cl-loop for component in rgb-list
+                    for offset in (list red green blue)
+                    collect (funcall hex-limiter (+ component offset))))))
 
 (defun guava-themes--convert-hex-to-rgb-list (hex &optional position)
   "Convert HEX color to a list of decimal RGB values.
@@ -177,13 +175,27 @@ POSITION is an integer between 0 and 2.
 
 Given the optional argument POSITION, return the `nth' element of the resulting list."
   (let* ((normalized-hex (string-remove-prefix "#" hex))
-         (decimal-list (list
-                        (string-to-number (substring normalized-hex 0 2) 16)
-                        (string-to-number (substring normalized-hex 2 4) 16)
-                        (string-to-number (substring normalized-hex 4 6) 16))))
-    (if (and position (and (>= position 0) (< position 3)))
-        (nth position decimal-list)
-      decimal-list)))
+         (rgb-list (list
+                    (string-to-number (substring normalized-hex 0 2) 16)
+                    (string-to-number (substring normalized-hex 2 4) 16)
+                    (string-to-number (substring normalized-hex 4 6) 16))))
+    (if (and position (<= 0 position 2))
+        (nth position rgb-list)
+      rgb-list)))
+
+(defun guava-themes--swap-rgb-components (hex rgbc1 rgbc2)
+  "Swap the RGB components RGBC1 and RGBC2 of a HEX color.
+
+Note that both RGBC1 and RGBC2 are integers between 0 and 2 that represent,
+respectively, red, green, or blue."
+  (let* ((rgb-list (guava-themes--convert-hex-to-rgb-list hex))
+         (c1 (nth rgbc1 rgb-list))
+         (c2 (nth rgbc2 rgb-list)))
+    (when (and (<= 0 rgbc1 2)
+               (<= 0 rgbc2 2))
+      (setf (nth rgbc1 rgb-list) c2
+            (nth rgbc2 rgb-list) c1))
+    (apply #'format "#%02x%02x%02x" rgb-list)))
 
 
 
