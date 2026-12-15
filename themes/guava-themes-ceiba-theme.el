@@ -181,8 +181,8 @@
    ;; line-number
    `(line-number ((,class (:foreground ,gt-fg-1 :inherit default))))
    `(line-number-current-line ((,class (:foreground ,gt-mode-line-1 :weight bold :inherit (highlight line-number)))))
-   `(line-number-minor-tick ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit line-number))))
-   `(line-number-major-tick ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit line-number))))
+   `(line-number-minor-tick ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit line-number))))
+   `(line-number-major-tick ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit line-number))))
 
    ;; mode-line
    `(mode-line ((,class (:foreground ,gt-white :background ,gt-mode-line-1
