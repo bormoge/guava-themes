@@ -105,7 +105,7 @@
        (gt-bf-warning                "#b99100")
        (gt-bf-success                "#289b00")
        (gt-bf-change                 "#3478b9")
-       (gt-ml-error                  "#ffaadc")
+       (gt-ml-error                  "#ff82a7")
        (gt-ml-warning                "#FFF8AA")
        (gt-ml-success                "#B1FFAA")
        ;; (gt-ml-change                 "#3c3cee")
