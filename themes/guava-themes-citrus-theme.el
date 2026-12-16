@@ -365,8 +365,8 @@
    `(flymake-error-echo ((,class (:foreground ,gt-ml-error :inherit compilation-error))))
 
    ;; eww
-   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-bf-success))))
-   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-bf-error))))
+   `(eww-valid-certificate ((,class (:weight bold :foreground ,gt-ml-success))))
+   `(eww-invalid-certificate ((,class (:weight bold :foreground ,gt-ml-warning))))
    ;; Example of eww-form-text: https://en.wikipedia.org/wiki/Main_Page
    `(eww-form-text ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1)))))
    ;; Example of eww-form-file: https://html.com/input-type-file/
