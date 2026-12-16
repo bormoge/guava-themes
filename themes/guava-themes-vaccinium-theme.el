@@ -343,6 +343,11 @@
    `(bookmark-face ((,class (:foreground ,gt-mode-line-1 :distant-foreground unspecified))))
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
 
+   ;; compilation
+   `(compilation-mode-line-exit ((,class (:weight bold :foreground ,gt-ml-success :inherit compilation-info))))
+   `(compilation-mode-line-fail ((,class (:weight bold :foreground ,gt-ml-error :inherit compilation-error))))
+   `(compilation-mode-line-run ((,class (:weight bold :foreground ,gt-ml-warning :inherit compilation-warning))))
+
    ;; flymake
    `(flymake-note ((,class (:underline (:style wave :color ,gt-bf-success)))))
    `(flymake-warning ((,class (:underline (:style wave :color ,gt-bf-warning)))))
