@@ -339,6 +339,14 @@
    `(icomplete-first-match ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
    `(icomplete-selected-match ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
 
+   ;; ido
+   `(ido-virtual ((,class (:inherit font-lock-function-name-face))))
+   `(ido-subdir ((,class (:foreground unspecified :inherit font-lock-variable-name-face))))
+   `(ido-only-match ((,class (:foreground ,gt-bf-success))))
+   `(ido-indicator ((,class (:width condensed :foreground ,gt-bf-warning :background ,gt-bf-error))))
+   `(ido-incomplete-regexp ((,class (:inherit font-lock-warning-face))))
+   `(ido-first-match ((,class (:weight bold :foreground ,gt-mode-line-1))))
+
    ;; bookmark
    `(bookmark-face ((,class (:foreground ,gt-mode-line-1 :distant-foreground unspecified))))
    `(bookmark-menu-bookmark ((,class (:weight bold :inherit bookmark-face))))
