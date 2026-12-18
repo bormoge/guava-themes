@@ -344,8 +344,11 @@
    `(package-mark-delete-line ((,class (:foreground ,gt-bf-error :background ,gt-hl-2 :extend t))))
 
    ;; icomplete
+   `(icomplete-section ((,class (:slant italic :inherit shadow))))
    `(icomplete-first-match ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
    `(icomplete-selected-match ((,class (:weight medium :background ,gt-hl-2 :extend t :inherit highlight))))
+   `(icomplete-vertical-selected-prefix-indicator-face ((,class (:weight bold :foreground ,gt-mode-line-1 :inherit font-lock-keyword-face))))
+   `(icomplete-vertical-unselected-prefix-indicator-face ((,class (:weight normal :foreground ,gt-shadow :inherit font-lock-keyword-face))))
 
    ;; ido
    `(ido-virtual ((,class (:inherit font-lock-function-name-face))))
