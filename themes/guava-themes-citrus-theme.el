@@ -87,8 +87,8 @@
        ;; Symbolic colors
        (gt-mode-line-1               gt-green-lime)
        (gt-mode-line-2               (guava-themes--add-offsets-to-hex gt-mode-line-1 80 80 80))
-       (gt-mode-line-1-inactive      gt-light-green)
-       (gt-mode-line-1-modified      gt-tetradic-a-0)
+       (gt-mode-line-inactive-1      gt-light-green)
+       (gt-mode-line-modified-1      gt-tetradic-a-0)
 
        (gt-fg-1                      "#000000")
        (gt-fg-2                      "#3c3c3c")
@@ -192,7 +192,7 @@
                                             :box ,(if guava-themes-boxed-mode-line
                                                       '(:line-width -1 :style released-button)
                                                     'unspecified)))))
-   `(mode-line-inactive ((,class (:background ,gt-mode-line-1-inactive :inherit mode-line))))
+   `(mode-line-inactive ((,class (:background ,gt-mode-line-inactive-1 :inherit mode-line))))
    `(mode-line-emphasis ((,class (:weight bold :foreground ,gt-mode-line-2))))
    `(mode-line-buffer-id ((,class (:weight bold))))
    `(mode-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :color "grey40" :style released-button)))))
@@ -207,7 +207,7 @@
    ;; header-line
    `(header-line ((,class (:background ,gt-tab-1 :inherit mode-line))))
    `(header-line-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit (mode-line-inactive header-line)))))
-   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-1-modified))))
+   `(which-func ((,class (:weight bold :foreground ,gt-mode-line-modified-1))))
 
    ;; tab-bar
    `(tab-bar ((,class (:foreground ,gt-white :background ,gt-tab-2 :weight bold :inherit mode-line))))
@@ -220,7 +220,7 @@
    `(tab-line-tab-current ((,class (:foreground ,gt-white :background ,gt-tab-1 :inherit tab-line-tab))))
    `(tab-line-tab-inactive ((,class (:foreground ,gt-white :background ,gt-tab-2 :inherit tab-line-tab))))
    `(tab-line-tab-inactive-alternate ((,class (:foreground ,gt-white :background ,gt-tab-3 :inherit tab-line-tab))))
-   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-1-modified :weight bold))))
+   `(tab-line-tab-modified ((,class (:foreground ,gt-mode-line-modified-1 :weight bold))))
    `(tab-line-tab-special ((,class (:slant italic :weight bold))))
    `(tab-line-highlight ((,class (:foreground unspecified :background unspecified :box (:line-width 2 :style released-button)))))
 
