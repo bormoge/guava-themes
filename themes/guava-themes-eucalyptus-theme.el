@@ -391,6 +391,9 @@
    ;; (setq-local read-symbol-shorthands '(("g-t-" . "guava-themes-")))
    `(elisp-shorthand-font-lock-face ((,class (:foreground ,gt-cyan :inherit font-lock-keyword-face))))
 
+   ;; table
+   `(table-cell ((,class (:foreground ,gt-white :background ,gt-mode-line-1 :inverse-video nil))))
+
 
 
    ;; third-party packages
