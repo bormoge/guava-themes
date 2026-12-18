@@ -131,6 +131,8 @@
   (custom-theme-set-faces
    'guava-themes-vaccinium
 
+
+
    ;; built-in faces
 
    ;; default
@@ -388,6 +390,7 @@
    ;; (setq-local read-symbol-shorthands '(("g-t-" . "guava-themes-")))
    `(elisp-shorthand-font-lock-face ((,class (:foreground ,gt-cyan :inherit font-lock-keyword-face))))
 
+
 
    ;; third-party packages
 
@@ -476,6 +479,10 @@
    ;; nerd-icons
    ;; nerd-icons-completion
    `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
+
+
+
+   ;; community-contributed faces
 
 (provide-theme 'guava-themes-vaccinium)
 
