@@ -376,6 +376,10 @@
    ;; Example of eww-form-textarea: https://en.wikipedia.org/w/index.php?title=Main_Page&action=edit
    `(eww-form-textarea ((,class (:foreground ,gt-fg-1 :background ,gt-tab-3 :box (:line-width 1 :color ,gt-tab-1)))))
 
+   ;; shorthand
+   ;; (setq-local read-symbol-shorthands '(("g-t-" . "guava-themes-")))
+   `(elisp-shorthand-font-lock-face ((,class (:foreground ,gt-cyan :inherit font-lock-keyword-face))))
+
 
    ;; third-party packages
 
