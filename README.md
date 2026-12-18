@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://github.com/bormoge/guava-themes)
 
 # guava-themes
-A few Emacs themes inspired by guavas (and other plants).
+A pack of Emacs themes inspired by guavas (and other plants).
 
 <!-- <img src="https://lh3.googleusercontent.com/d/1ZKZnxku77rHpd4gtwaHQrRSyxvEigEYD=s2000?authuser=0" width="300" height="300" alt="guava-drawing"> -->
 <!-- ![guava-drawing](./img/guava-flower-drawing-2.png) -->

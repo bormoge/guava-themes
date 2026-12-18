@@ -201,11 +201,12 @@ respectively, red, green, or blue."
 
 ;;;###autoload
 (when load-file-name
-  (add-to-list 'custom-theme-load-path
-               (let* ((base (file-name-directory load-file-name))
-                      (dir (expand-file-name "themes/" base)))
-                 (or (and (file-directory-p dir) dir)
-                     base))))
+  (let* ((base (file-name-directory load-file-name))
+         (dir (expand-file-name "themes/" base))
+         (base-or-dir (or (and (file-directory-p dir) dir)
+                          base)))
+    (unless (file-equal-p base-or-dir (expand-file-name "themes/" data-directory))
+      (add-to-list 'custom-theme-load-path base-or-dir))))
 
 (provide 'guava-themes)
 
