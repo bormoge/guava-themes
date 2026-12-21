@@ -44,7 +44,7 @@
        (gt-black                     "#000000")
        (gt-white                     "#FFFFFF")
 
-       (gt-red                       "#b92e33")
+       (gt-red                       "#b93c5a")
        (gt-pink                      "#cb7cd3")
        (gt-orange                    "#ffa07a")
 
@@ -98,7 +98,7 @@
        (gt-tab-2                     gt-mode-line-inactive-1)
        (gt-tab-3                     "#566a84")
 
-       (gt-bf-error                  "#cd003c")
+       (gt-bf-error                  "#cd0000")
        (gt-bf-warning                "#ffba09")
        (gt-bf-success                "#3ccd00")
        (gt-bf-change                 "#0944CD")
