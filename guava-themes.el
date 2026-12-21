@@ -141,18 +141,14 @@ will blink when this function is called."
 
 ORIGINAL-COLOR and TARGET-COLOR are strings representing hexadecimal numbers.
 AMOUNT ranges from 0.0 to 1.0."
-  (let* ((rgb1 (color-name-to-rgb original-color))
-         (rgb2 (color-name-to-rgb target-color))
+  (let* ((rgb1 (guava-themes--convert-hex-to-rgb-list original-color))
+         (rgb2 (guava-themes--convert-hex-to-rgb-list target-color))
          (interpolated
           (cl-mapcar
            (lambda (a b)
              (+ a (* amount (- b a))))
            rgb1 rgb2)))
-    (apply #'format "#%02x%02x%02x"
-           (mapcar
-            (lambda (component)
-              (round (* component 255)))
-            interpolated))))
+    (apply #'format "#%02x%02x%02x" interpolated)))
 
 (defun guava-themes--add-offsets-to-hex (hex red green blue)
   "Add RED, GREEN and BLUE offsets to HEX color.
