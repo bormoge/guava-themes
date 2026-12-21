@@ -25,6 +25,7 @@ A pack of Emacs themes inspired by guavas (and other plants).
 <ul>
 <li><a href="#introduction">Introduction</a></li>
 <li><a href="#installation">Installation</a></li>
+<li><a href="#testing">Testing</a></li>
 <li><a href="#screenshots">Screenshots</a></li>
 <li><a href="#contributions">Contributions</a></li>
 <li><a href="#image-attributions">Image Attributions</a></li>
@@ -40,7 +41,7 @@ So here it is. My first Emacs package / pack of themes.
 
 Originally conceived as a tribute to the [guava fruit](https://en.wikipedia.org/wiki/Guava), this pack of themes ended up being inspired by different types of plants I found eye-catching.  
 
-And so, the package name became an Artifact Title, as is known in the tropes community.  
+And so, the package name became an [Artifact Title](https://tvtropes.org/pmwiki/pmwiki.php/Main/ArtifactTitle), as is known in the tropes community.  
 
 ## Installation
 You can install **guava-themes** from [MELPA](https://snapshots.melpa.org/#/getting-started) using **one** of the following methods: 
@@ -83,6 +84,14 @@ You can install **guava-themes** from [MELPA](https://snapshots.melpa.org/#/gett
 ```
 
 </details>
+
+## Testing
+To test **guava-themes** use the following commands in your Linux terminal:
+
+```shell
+cd /path/to/guava-themes/tests
+emacs --batch -l guava-themes-tests.el
+```
 
 ## Screenshots
 **Note**: these screenshots were taken using tag v0.19.0 / commit 29f3188

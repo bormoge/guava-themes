@@ -1,4 +1,4 @@
-;;; guava-themes-test-visible-bell.el --- Test guava-themes-visible-bell -*- lexical-binding: t; -*-
+;;; guava-themes-test-visible-bell.el --- Test guava-themes-change-visible-bell -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2025-2026
 
@@ -25,7 +25,7 @@
 
 ;;; Commentary:
 ;;
-;; Test `guava-themes-visible-bell'.
+;; Test `guava-themes-change-visible-bell'.
 ;;
 ;; Note: some deftests define `run-with-timer' as a dummy function,
 ;; otherwise Emacs complains with '(error "Selecting deleted buffer")'

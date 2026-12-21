@@ -34,6 +34,8 @@
 (when noninteractive
   (load-file (expand-file-name "guava-themes-test-visible-bell.el"
                                (file-name-directory load-file-name)))
+  (load-file (expand-file-name "guava-themes-test-color-functions.el"
+                               (file-name-directory load-file-name)))
   (let ((stats (ert-run-tests-batch "^guava-themes-test-")))
     (kill-emacs (ert-stats-completed-unexpected stats))))
 
