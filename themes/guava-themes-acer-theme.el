@@ -101,8 +101,8 @@
        (gt-tab-2                     gt-mode-line-inactive-1)
        (gt-tab-3                     "#dca56e")
 
-       (gt-bf-error                  "#96001E")
-       (gt-bf-warning                "#967800")
+       (gt-bf-error                  "#aa001e")
+       (gt-bf-warning                "#a08200")
        (gt-bf-success                "#699600")
        (gt-bf-change                 "#006996")
        (gt-ml-error                  "#ff8cb1")
