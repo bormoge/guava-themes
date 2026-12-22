@@ -100,7 +100,7 @@
 
        (gt-bf-error                  "#cd0000")
        (gt-bf-warning                "#ffba09")
-       (gt-bf-success                "#3ccd00")
+       (gt-bf-success                "#3cc300")
        (gt-bf-change                 "#0944CD")
        (gt-ml-error                  "#ffaad7")
        (gt-ml-warning                "#EFF68B")
