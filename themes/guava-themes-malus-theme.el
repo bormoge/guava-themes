@@ -267,6 +267,18 @@
    ;; help-key-binding
    `(help-key-binding ((,class (:foreground ,gt-cyan :background "grey19" :box (:line-width (-1 . -1) :color "grey35") :inherit fixed-pitch))))
 
+   ;; vc
+   `(vc-state-base ((,class (:weight bold))))
+   `(vc-locked-state ((,class (:strike-through t :inherit vc-state-base))))
+   `(vc-up-to-date-state ((,class (:foreground ,gt-ml-success :inherit vc-state-base))))
+   `(vc-missing-state ((,class (:foreground ,gt-ml-warning :inherit vc-state-base))))
+   `(vc-edited-state ((,class (:foreground ,gt-ml-change :inherit vc-state-base))))
+   `(vc-removed-state ((,class (:foreground ,gt-ml-error :inherit vc-state-base))))
+   `(vc-conflict-state ((,class (:foreground ,gt-ml-error :slant italic :inherit vc-state-base))))
+   `(vc-ignored-state ((,class (:foreground ,gt-ml-warning :slant italic :inherit vc-state-base))))
+   `(vc-needs-update-state ((,class (:foreground ,gt-ml-change :slant italic :inherit vc-state-base))))
+   `(vc-locally-added-state ((,class (:foreground ,gt-ml-success :slant italic :inherit vc-state-base))))
+
    ;; diff
    `(diff-added ((,class (:foreground ,gt-white :background ,gt-diff-added :extend t :inherit diff-changed))))
    `(diff-removed ((,class (:foreground ,gt-white :background ,gt-diff-removed :extend t :inherit diff-changed))))
