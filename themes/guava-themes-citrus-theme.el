@@ -413,6 +413,10 @@
    ;; table
    `(table-cell ((,class (:foreground ,gt-white :background ,gt-mode-line-1 :inverse-video nil))))
 
+   ;; ert
+   `(ert-test-result-expected ((,class (:foreground ,gt-white :background ,gt-bf-success))))
+   `(ert-test-result-unexpected ((,class (:foreground ,gt-white :background ,gt-bf-error))))
+
 
 
    ;; third-party packages
