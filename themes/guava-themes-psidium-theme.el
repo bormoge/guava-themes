@@ -102,9 +102,9 @@
        (gt-bf-warning                "#e1b900")
        (gt-bf-success                "#229f22")
        (gt-bf-change                 "#2a4ad9")
-       (gt-ml-error                  "#c30000")
-       (gt-ml-warning                "#ebc300")
-       (gt-ml-success                "#3c7d00")
+       (gt-ml-error                  "#E60026")
+       (gt-ml-warning                "#ebd700")
+       (gt-ml-success                "#008F39")
        ;; (gt-ml-change                 "#2a4ad9")
 
        (gt-diff-added                "#c8f0c8")
