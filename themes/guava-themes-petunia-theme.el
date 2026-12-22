@@ -408,6 +408,10 @@
    `(ert-test-result-expected ((,class (:foreground ,gt-white :background ,gt-bf-success))))
    `(ert-test-result-unexpected ((,class (:foreground ,gt-white :background ,gt-bf-error))))
 
+   ;; ibuffer
+   `(ibuffer-locked-buffer ((,class (:weight bold :foreground ,gt-bf-change))))
+   `(ibuffer-filter-group-name ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
+
 
 
    ;; third-party packages
