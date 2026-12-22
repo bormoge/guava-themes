@@ -102,10 +102,10 @@
        (gt-bf-warning                "#e1b900")
        (gt-bf-success                "#229f22")
        (gt-bf-change                 "#2a4ad9")
-       (gt-ml-error                  "#E60026")
-       (gt-ml-warning                "#ebd700")
-       (gt-ml-success                "#008F39")
-       (gt-ml-change                 "#6472a3")
+       (gt-ml-error                  "#EBAFCD")
+       (gt-ml-warning                "#ebd7af")
+       (gt-ml-success                "#AFEBAF")
+       (gt-ml-change                 "#AFEBEB")
 
        (gt-diff-added                "#c8f0c8")
        (gt-diff-removed              "#f0c8c8")
@@ -517,7 +517,8 @@
 
    ;; nerd-icons
    ;; nerd-icons-completion
-   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))))
+   `(nerd-icons-completion-dir-face ((,class (:foreground unspecified :inherit font-lock-function-name-face))))
+   ))
 
 
 
@@ -529,4 +530,4 @@
 ;; no-byte-compile: t
 ;; End:
 
-;;; guava-themes-psidium-theme.el ends here
+;;; guava-themes-psidium-theme.el ends
