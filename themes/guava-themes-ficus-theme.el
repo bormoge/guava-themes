@@ -107,7 +107,7 @@
        (gt-ml-error                  "#ff8282")
        (gt-ml-warning                "#FFFF82")
        (gt-ml-success                "#82FF82")
-       ;; (gt-ml-change                 "#144be7")
+       (gt-ml-change                 "#8ccbff")
 
        (gt-diff-added                "#5aa05a")
        (gt-diff-removed              "#a05a5a")
@@ -350,6 +350,10 @@
    `(package-status-dependency ((,class (:inherit (font-lock-string-face)))))
    `(package-mark-install-line ((,class (:foreground ,gt-bf-success :background ,gt-hl-2 :extend t))))
    `(package-mark-delete-line ((,class (:foreground ,gt-bf-error :background ,gt-hl-2 :extend t))))
+   `(package-mode-line-installed ((,class (:foreground ,gt-ml-success))))
+   `(package-mode-line-new ((,class (:foreground ,gt-ml-warning))))
+   `(package-mode-line-total ((,class (:foreground ,gt-ml-change))))
+   `(package-mode-line-to-upgrade ((,class (:foreground ,gt-ml-error))))
 
    ;; icomplete
    `(icomplete-section ((,class (:slant italic :inherit shadow))))
