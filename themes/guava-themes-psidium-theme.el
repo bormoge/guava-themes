@@ -46,12 +46,12 @@
 
        (gt-green                     "#599b48")
        (gt-light-green               "#28bb6b")
-       (gt-guava-green               "#9ab920")
+       (gt-guava-green               "#aecd34")
        (gt-deep-green                "#097d2c")
 
        (gt-red-orange                "#cd605f")
        (gt-red                       "#c1153b")
-       (gt-pink                      "#eb767c")
+       (gt-pink                      "#F8767C")
 
        (gt-brown                     "#785f46")
 
@@ -66,10 +66,10 @@
        (gt-complementary-a-0         "#4680DE")
        (gt-complementary-a-1         "#DE4680")
 
-       (gt-tetradic-a-0              "#C8FFE4")
-       (gt-tetradic-a-1              "#FFC8E4")
-       (gt-tetradic-a-2              "#C8C8FF")
-       (gt-tetradic-a-3              "#ffffc8")
+       (gt-tetradic-a-0              "#A5D2FF")
+       (gt-tetradic-a-1              "#ffd2a5")
+       (gt-tetradic-a-2              "#FFA5FF")
+       (gt-tetradic-a-3              "#A5FFA5")
 
        (gt-tetradic-b-0              "#B54EBC")
        (gt-tetradic-b-1              "#55BC4E")
@@ -96,7 +96,7 @@
 
        (gt-tab-1                     gt-mode-line-1)
        (gt-tab-2                     gt-mode-line-inactive-1)
-       (gt-tab-3                     "#aecd34")
+       (gt-tab-3                     "#9ab920")
 
        (gt-bf-error                  "#e10000")
        (gt-bf-warning                "#e1b900")
