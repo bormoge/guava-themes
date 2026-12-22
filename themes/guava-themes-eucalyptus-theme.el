@@ -127,7 +127,19 @@
        (gt-fl-constant               gt-red)
        (gt-fl-warning                gt-bf-warning)
        (gt-fl-punctuation            gt-fg-2)
-       (gt-fl-negation-char          gt-brown))
+       (gt-fl-negation-char          gt-brown)
+
+       ;; Interpolated colors
+       (gt-interpolated-a-0          gt-mode-line-1)
+       (gt-interpolated-a-1          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 1.00))
+       (gt-interpolated-a-2          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.96))
+       (gt-interpolated-a-3          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.92))
+       (gt-interpolated-a-4          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.88))
+       (gt-interpolated-a-5          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.84))
+       (gt-interpolated-a-6          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.80))
+       (gt-interpolated-a-7          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.76))
+       (gt-interpolated-a-8          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.72))
+       (gt-interpolated-a-9          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.68)))
 
   (custom-theme-set-faces
    'guava-themes-eucalyptus
@@ -479,6 +491,17 @@
    ;; keycast
    `(keycast-command ((,class (:weight bold))))
    `(keycast-key ((,class (:foreground ,gt-white :background ,gt-tab-3 :box (:line-width -3 :style released-button) :inherit fixed-pitch))))
+
+   ;; rainbow-delimiters
+   `(rainbow-delimiters-depth-1-face ((,class (:foreground ,gt-interpolated-a-1 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-2-face ((,class (:foreground ,gt-interpolated-a-2 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-3-face ((,class (:foreground ,gt-interpolated-a-3 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-4-face ((,class (:foreground ,gt-interpolated-a-4 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-5-face ((,class (:foreground ,gt-interpolated-a-5 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-6-face ((,class (:foreground ,gt-interpolated-a-6 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-7-face ((,class (:foreground ,gt-interpolated-a-7 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-8-face ((,class (:foreground ,gt-interpolated-a-8 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-depth-9-face ((,class (:foreground ,gt-interpolated-a-9 :inherit rainbow-delimiters-base-face))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
