@@ -509,6 +509,7 @@
    `(rainbow-delimiters-depth-7-face ((,class (:foreground ,gt-interpolated-a-7 :inherit rainbow-delimiters-base-face))))
    `(rainbow-delimiters-depth-8-face ((,class (:foreground ,gt-interpolated-a-8 :inherit rainbow-delimiters-base-face))))
    `(rainbow-delimiters-depth-9-face ((,class (:foreground ,gt-interpolated-a-9 :inherit rainbow-delimiters-base-face))))
+   `(rainbow-delimiters-base-error-face ((,class (:foreground ,gt-bf-error :inherit rainbow-delimiters-base-face))))
 
    ;; nerd-icons
    ;; nerd-icons-completion
